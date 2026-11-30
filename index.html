@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>WEB ENGINEER STUDY</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1120;--panel:#121c2e;--panel2:#17243a;--line:#26364d;--text:#edf3fc;--muted:#9aabc2;--accent:#69d5c2;--blue:#80aaff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#172b43 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:28px 22px 64px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0 22px}.brand{font-size:14px;letter-spacing:.18em;font-weight:800}.brand span{color:var(--accent)}.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 10px;border-radius:99px}
+.hero{padding:54px 0 38px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.18em}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.15;margin:12px 0}.hero p{color:var(--muted);max-width:680px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 42px}.stat,.card,.lesson{background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);border-radius:16px}.stat{padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:23px;margin-top:4px}
+.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,.8fr);gap:22px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 14px}.section-head h2{font-size:19px;margin:0}.section-head small{color:var(--muted)}
+.lesson{padding:22px;margin-bottom:14px;transition:.2s}.lesson:hover{border-color:#527d91;transform:translateY(-2px)}.meta{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:12px}.pill{color:var(--accent);background:#193b3c;padding:3px 9px;border-radius:99px}.lesson h3{font-size:20px;margin:12px 0 6px}.lesson p{color:var(--muted);margin:0}.read{display:inline-block;color:var(--accent);font-weight:700;margin-top:14px;font-size:13px}
+.side{display:grid;gap:14px;align-content:start}.card{padding:19px}.card h3{font-size:15px;margin:0 0 12px}.roadmap{list-style:none;padding:0;margin:0}.roadmap li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}.roadmap li:last-child{border:0}.roadmap b{color:var(--text);display:block}
+.article{display:none;margin-top:24px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,34px)}.article.active{display:block}.article h2{font-size:clamp(24px,4vw,32px);line-height:1.3;margin:12px 0}.article h3{margin:30px 0 8px;font-size:18px}.article p,.article li{color:#c3d0e1}.article code{background:#091321;border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:#9fe5d8}.code{background:#08111e;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;color:#b9d8ff;font:13px/1.7 ui-monospace,SFMono-Regular,monospace;white-space:pre}
+.back{display:inline-block;color:var(--accent);margin-bottom:12px;font-size:13px;font-weight:700}.note{border-left:3px solid var(--accent);padding:12px 15px;background:#142b32;border-radius:0 9px 9px 0;color:#d2e9e6;margin:18px 0}.footer{margin-top:42px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.wrap{padding:18px 15px 48px}.hero{padding:40px 0 28px}.layout{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:19px}.tag{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 08:00</div></header>
+<section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>01 <span style="font-size:12px;color:var(--muted)">LESSON</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
+<article class="lesson"><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h3>HTTP通信の基本とステータスコード</h3><p>ブラウザとサーバーはどのように会話している？リクエスト・レスポンスの流れと、よく使うステータスコードを整理します。</p><a class="read" href="#day01" onclick="showArticle()">講座を読む →</a></article>
+</main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。確認問題は設けず、仕組みと実務での使いどころを解説します。</p></section></aside></div>
+<section id="day01" class="article"><a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h2>HTTP通信の基本とステータスコード</h2><p>Webアプリケーションの動きを理解するうえで、最初に押さえたいのがHTTP通信です。普段ブラウザで画面を開いたり、画面から検索したりするとき、裏側ではHTTPを使ってブラウザとサーバーが情報をやり取りしています。</p>
+<h3>1. HTTP通信はリクエストとレスポンス</h3><p>基本の流れはシンプルです。クライアント（ブラウザやフロントエンド）が「この情報がほしい」「このデータを登録したい」と要求を送り、サーバーが処理結果を返します。</p><div class="code">ブラウザ / フロントエンド
+        |
+        |  HTTP Request
+        |  GET /api/users/123
+        v
+     Webサーバー / API
+        |
+        |  処理・DBアクセス
+        |
+        |  HTTP Response
+        |  200 OK + JSON
+        v
+ブラウザ / フロントエンド</div>
+<p>リクエストには主に、HTTPメソッド、URL、ヘッダー、必要に応じてボディが含まれます。レスポンスにはステータスコード、ヘッダー、必要に応じてレスポンスボディが含まれます。</p>
+<h3>2. よく使うHTTPメソッド</h3><ul><li><b>GET：</b>データの取得。例：ユーザー情報を表示する。</li><li><b>POST：</b>データの送信・新規作成。例：申込情報を登録する。</li><li><b>PUT：</b>リソース全体の置き換え。</li><li><b>PATCH：</b>リソースの一部を更新する。</li><li><b>DELETE：</b>リソースを削除する。</li></ul><div class="note">実務では、画面操作とAPIのHTTPメソッドを対応づけて考えると、通信ログやAPI仕様書を読みやすくなります。</div>
+<h3>3. ステータスコードの分類</h3><p>ステータスコードは、サーバーがリクエストをどう処理したかを表します。先頭の数字で大まかな意味が分かります。</p><ul><li><b>2xx：成功</b> — 200 OK、201 Created、204 No Content</li><li><b>3xx：リダイレクト</b> — 301 Moved Permanently、302 Found</li><li><b>4xx：クライアント側の問題</b> — 400 Bad Request、401 Unauthorized、403 Forbidden、404 Not Found</li><li><b>5xx：サーバー側の問題</b> — 500 Internal Server Error、502 Bad Gateway、503 Service Unavailable</li></ul>
+<h3>4. 401と403の違い</h3><p>この2つは現場でも混同しやすいコードです。</p><ul><li><b>401 Unauthorized：</b>認証されていない、または認証情報が無効。ログインやトークンの確認が必要。</li><li><b>403 Forbidden：</b>誰であるかは確認できたが、その操作を行う権限がない。</li></ul><p>たとえば、アクセストークンが付いていないAPIリクエストは401、ログイン済みでも管理者限定APIを一般ユーザーが呼び出した場合は403、というイメージです。</p>
+<h3>5. 実務での調査にどう使う？</h3><p>画面でエラーが発生したら、まずブラウザの開発者ツールのNetworkタブで対象リクエストを確認します。URL、メソッド、ステータスコード、Request Headers、Payload、Responseを順に見ると、フロントエンドから送った内容とサーバーの返答を切り分けられます。</p><p>たとえば、400なら送信データや入力形式、401なら認証情報、403なら権限、404ならURLや対象データ、500ならサーバーログを重点的に確認します。ただし、ステータスコードだけで原因を断定せず、レスポンス本文やサーバーログも合わせて確認することが重要です。</p>
+<h3>今回のポイント</h3><ul><li>HTTPはリクエストとレスポンスのやり取り。</li><li>メソッドは「何をしたいか」、ステータスコードは「処理結果」を表す。</li><li>401は認証、403は権限の問題。</li><li>障害調査ではNetworkタブとサーバーログを組み合わせる。</li></ul></section>
+<footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
+</div>
+<script>
+function showArticle(){document.getElementById('home').style.display='none';document.getElementById('day01').classList.add('active');window.scrollTo(0,0)}
+function hideArticle(){document.getElementById('day01').classList.remove('active');document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#day01')showArticle();
+</script>
+</body></html>
