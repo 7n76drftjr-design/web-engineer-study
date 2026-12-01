@@ -22,12 +22,13 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 08:00</div></header>
+<header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>01 <span style="font-size:12px;color:var(--muted)">LESSON</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>02 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
-<article class="lesson"><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h3>HTTP通信の基本とステータスコード</h3><p>ブラウザとサーバーはどのように会話している？リクエスト・レスポンスの流れと、よく使うステータスコードを整理します。</p><a class="read" href="#day01" onclick="showArticle()">講座を読む →</a></article>
-</main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。確認問題は設けず、仕組みと実務での使いどころを解説します。</p></section></aside></div>
+<article class="lesson"><div class="meta"><span class="pill">ネットワーク基礎</span><span>DAY 02</span><span>約7分</span></div><h3>ブラウザからWebサーバーに届くまで</h3><p>DNS・TCP・TLSの役割と通信の順序、接続障害の切り分け方を学びます。</p><a class="read" href="#day02" onclick="showArticle('day02')">講座を読む →</a></article>
+<article class="lesson"><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h3>HTTP通信の基本とステータスコード</h3><p>ブラウザとサーバーはどのように会話している？リクエスト・レスポンスの流れと、よく使うステータスコードを整理します。</p><a class="read" href="#day01" onclick="showArticle('day01')">講座を読む →</a></article>
+</main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を解説し、最後に理解度確認を1問出題します。</p></section></aside></div>
 <section id="day01" class="article"><a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h2>HTTP通信の基本とステータスコード</h2><p>Webアプリケーションの動きを理解するうえで、最初に押さえたいのがHTTP通信です。普段ブラウザで画面を開いたり、画面から検索したりするとき、裏側ではHTTPを使ってブラウザとサーバーが情報をやり取りしています。</p>
 <h3>1. HTTP通信はリクエストとレスポンス</h3><p>基本の流れはシンプルです。クライアント（ブラウザやフロントエンド）が「この情報がほしい」「このデータを登録したい」と要求を送り、サーバーが処理結果を返します。</p><div class="code">ブラウザ / フロントエンド
         |
@@ -48,11 +49,81 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <h3>4. 401と403の違い</h3><p>この2つは現場でも混同しやすいコードです。</p><ul><li><b>401 Unauthorized：</b>認証されていない、または認証情報が無効。ログインやトークンの確認が必要。</li><li><b>403 Forbidden：</b>誰であるかは確認できたが、その操作を行う権限がない。</li></ul><p>たとえば、アクセストークンが付いていないAPIリクエストは401、ログイン済みでも管理者限定APIを一般ユーザーが呼び出した場合は403、というイメージです。</p>
 <h3>5. 実務での調査にどう使う？</h3><p>画面でエラーが発生したら、まずブラウザの開発者ツールのNetworkタブで対象リクエストを確認します。URL、メソッド、ステータスコード、Request Headers、Payload、Responseを順に見ると、フロントエンドから送った内容とサーバーの返答を切り分けられます。</p><p>たとえば、400なら送信データや入力形式、401なら認証情報、403なら権限、404ならURLや対象データ、500ならサーバーログを重点的に確認します。ただし、ステータスコードだけで原因を断定せず、レスポンス本文やサーバーログも合わせて確認することが重要です。</p>
 <h3>今回のポイント</h3><ul><li>HTTPはリクエストとレスポンスのやり取り。</li><li>メソッドは「何をしたいか」、ステータスコードは「処理結果」を表す。</li><li>401は認証、403は権限の問題。</li><li>障害調査ではNetworkタブとサーバーログを組み合わせる。</li></ul></section>
-<footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
+<section id="day02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">ネットワーク基礎</span><span>DAY 02</span><span>約7分</span></div>
+<h2>ブラウザからWebサーバーに届くまで</h2>
+<p>ブラウザでWebサイトにアクセスすると、いきなりHTTPリクエストが送られるわけではありません。接続先を調べ、通信経路を確立し、安全な通信の準備をしてからHTTPのやり取りが始まります。</p>
+<h3>1. 通信全体の流れ</h3>
+<p>例として <code>https://example.com/users</code> にアクセスする場合です。</p>
+<div class="code">① DNS名前解決：example.com → IPアドレス
+        ↓
+② TCP接続：通信経路を確立
+        ↓
+③ TLSハンドシェイク：証明書確認・暗号化の準備
+        ↓
+④ HTTPリクエスト：GET /users などを送信
+        ↓
+⑤ サーバー処理・HTTPレスポンス</div>
+<p>この順序を理解すると、HTTPリクエストの前に起きた問題か、アプリケーション処理中の問題かを切り分けやすくなります。</p>
+<h3>2. DNS名前解決とは？</h3>
+<p>DNS（Domain Name System）は、ドメイン名から接続先のIPアドレスを調べる仕組みです。人間が覚えやすい <code>example.com</code> を、ネットワーク上で接続先を特定するIPアドレスに対応づけます。</p>
+<div class="code">ブラウザ：example.com のIPを知りたい
+        ↓
+DNSリゾルバー：問い合わせ・キャッシュ確認
+        ↓
+IPアドレスを取得 → 接続先へ通信</div>
+<p>DNS設定の誤りや古いDNSキャッシュなどにより、想定と異なるIPアドレスへ接続することがあります。</p>
+<div class="code">nslookup example.com
+dig example.com</div>
+<h3>3. TCP接続とは？</h3>
+<p>TCPは、データを順序立てて確実に届けるための通信プロトコルです。通信開始時には「3ウェイハンドシェイク」と呼ばれる3段階のやり取りを行います。</p>
+<ul><li><b>SYN：</b>クライアントが接続開始を要求する。</li><li><b>SYN-ACK：</b>サーバーが要求を受け取り、応答する。</li><li><b>ACK：</b>クライアントが応答し、接続が確立する。</li></ul>
+<p>JavaアプリケーションからDBへ接続できない場合、DBのホスト名だけでなくIPアドレス・ポート番号へのTCP接続も確認します。</p>
+<div class="code">nc -vz 192.168.1.10 5432</div>
+<ul><li><code>succeeded</code>：TCP接続できた。</li><li><code>Connection refused</code>：接続先から拒否された。待受状態やポート設定などを確認する。</li><li><code>timed out</code>：応答がない。FWやネットワーク経路などを確認する。</li></ul>
+<h3>4. TLSとは？</h3>
+<p>TLSはネットワーク通信を暗号化して保護する仕組みです。HTTPSはHTTPをTLSで保護した通信です。</p>
+<ul><li><b>暗号化：</b>通信内容を第三者に読み取られにくくする。</li><li><b>サーバー認証：</b>証明書を使って接続先が正しいサーバーか確認する。</li><li><b>改ざん検知：</b>通信内容が途中で変更されていないか確認する。</li></ul>
+<p>証明書の期限や接続時のTLSエラーを調べる例です。</p>
+<div class="code">openssl s_client -connect example.com:443 -servername example.com</div>
+<p>証明書の期限切れ、ホスト名の不一致、信頼されていない認証局などが原因でTLS接続に失敗することがあります。</p>
+<h3>5. Java・Springの開発ではどう関係する？</h3>
+<p>Vueの画面からSpringのAPIを呼び出し、Nginxを経由してJavaアプリケーションへ転送する構成例です。</p>
+<div class="code">Vue / ブラウザ
+    |
+    | HTTPS
+    v
+Nginx（リバースプロキシ）
+    |
+    | HTTP（内部通信の構成例）
+    v
+Spring / Java API
+    |
+    v
+データベース</div>
+<p>ブラウザからNginxまではHTTPS、NginxからJavaアプリケーションへは内部ネットワーク上のHTTP、という構成もあります。実際の方式はシステムの設計・セキュリティ要件によって異なります。</p>
+<h3>6. 障害調査での切り分け</h3>
+<ul><li><b>名前解決できない：</b>DNS設定、DNSサーバー、キャッシュを確認。</li><li><b>Connection refused：</b>接続先プロセスの待受状態、ポート番号を確認。</li><li><b>Connection timed out：</b>FW、ネットワーク経路、接続先の応答を確認。</li><li><b>TLSエラー：</b>証明書の期限、ホスト名、信頼チェーンを確認。</li><li><b>HTTP 401 / 403：</b>認証情報や認可設定を確認。</li><li><b>HTTP 500：</b>アプリケーションログやサーバー側の処理を確認。</li></ul>
+<div class="note">重要なのは「HTTPのエラー」なのか「HTTP通信が始まる前のエラー」なのかを区別することです。DNSやTCPで失敗していれば、JavaのControllerやResourceにリクエストが到達していない可能性があります。</div>
+<h3>今日のまとめ</h3>
+<ul><li>DNS：ドメイン名からIPアドレスを調べる。</li><li>TCP：クライアントとサーバーの通信を確立する。</li><li>TLS：通信を暗号化し、証明書でサーバーを確認する。</li><li>HTTP：リクエストとレスポンスをやり取りする。</li></ul>
+<h3>理解度確認</h3>
+<p><b>Q. ブラウザからHTTPSでWebサーバーへアクセスするとき、HTTP/1.1・HTTP/2 over TLSの一般的な通信順序として正しいものはどれ？</b></p>
+<div class="card" style="margin-top:12px">
+<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="a"> A. DNS名前解決 → TCP接続 → TLSハンドシェイク</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="b"> B. TLSハンドシェイク → DNS名前解決 → HTTP送信</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="c"> C. HTTP送信 → DNS名前解決 → TCP接続</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="d"> D. TCP接続 → HTTP送信 → TLSハンドシェイク</label>
+<button type="button" onclick="checkQ02()" style="margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--accent);color:#07151a;font-weight:700">回答を確認する</button>
+<p id="q02result" aria-live="polite" style="margin-top:10px"></p></div>
+</section><footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
 <script>
-function showArticle(){document.getElementById('home').style.display='none';document.getElementById('day01').classList.add('active');window.scrollTo(0,0)}
-function hideArticle(){document.getElementById('day01').classList.remove('active');document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
-if(location.hash==='#day01')showArticle();
+function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+function checkQ02(){const s=document.querySelector('input[name="q02"]:checked');const r=document.getElementById('q02result');if(!s){r.textContent='選択肢を選んでください。';return;}r.textContent=s.value==='a'?'正解！ DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。':'不正解。正解はAです。DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。';}
+if(location.hash==='#day01')showArticle('day01');
+if(location.hash==='#day02')showArticle('day02');
 </script>
 </body></html>
