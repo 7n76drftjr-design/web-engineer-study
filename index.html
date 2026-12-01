@@ -24,11 +24,12 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>02 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>03 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
+<article class="lesson"><div class="meta"><span class="pill">脆弱性対応</span><span>SECURITY 01</span><span>約8分</span></div><h3>脆弱性対応の全体像：検知から修正・検証まで</h3><p>CVE・CVSSの基本、影響調査、優先順位付け、修正と再テストまで、実務での対応フローを学びます。</p><a class="read" href="#security01" onclick="showArticle('security01')">講座を読む →</a></article>
 <article class="lesson"><div class="meta"><span class="pill">ネットワーク基礎</span><span>DAY 02</span><span>約7分</span></div><h3>ブラウザからWebサーバーに届くまで</h3><p>DNS・TCP・TLSの役割と通信の順序、接続障害の切り分け方を学びます。</p><a class="read" href="#day02" onclick="showArticle('day02')">講座を読む →</a></article>
 <article class="lesson"><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h3>HTTP通信の基本とステータスコード</h3><p>ブラウザとサーバーはどのように会話している？リクエスト・レスポンスの流れと、よく使うステータスコードを整理します。</p><a class="read" href="#day01" onclick="showArticle('day01')">講座を読む →</a></article>
-</main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を解説し、最後に理解度確認を1問出題します。</p></section></aside></div>
+</main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>07 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を解説し、最後に理解度確認を1問出題します。</p></section></aside></div>
 <section id="day01" class="article"><a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span>約5分</span></div><h2>HTTP通信の基本とステータスコード</h2><p>Webアプリケーションの動きを理解するうえで、最初に押さえたいのがHTTP通信です。普段ブラウザで画面を開いたり、画面から検索したりするとき、裏側ではHTTPを使ってブラウザとサーバーが情報をやり取りしています。</p>
 <h3>1. HTTP通信はリクエストとレスポンス</h3><p>基本の流れはシンプルです。クライアント（ブラウザやフロントエンド）が「この情報がほしい」「このデータを登録したい」と要求を送り、サーバーが処理結果を返します。</p><div class="code">ブラウザ / フロントエンド
         |
@@ -117,13 +118,95 @@ Spring / Java API
 <label style="display:block;margin:8px 0"><input type="radio" name="q02" value="d"> D. TCP接続 → HTTP送信 → TLSハンドシェイク</label>
 <button type="button" onclick="checkQ02()" style="margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--accent);color:#07151a;font-weight:700">回答を確認する</button>
 <p id="q02result" aria-live="polite" style="margin-top:10px"></p></div>
-</section><footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
+</section>
+<section id="security01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">脆弱性対応</span><span>SECURITY 01</span><span>約8分</span></div>
+<h2>脆弱性対応の全体像：検知から修正・検証まで</h2>
+<p>脆弱性対応は、ツールで検出されたライブラリを更新するだけではありません。「何が問題か」「自分たちのシステムに影響するか」「どの順番で直すか」「修正で問題が解消したか」を確認する一連の作業です。</p>
+<h3>1. 脆弱性対応の基本フロー</h3>
+<div class="code">① 検知：スキャナー・ベンダー情報・診断で発見
+        ↓
+② 特定：対象製品・ライブラリ・バージョンを確認
+        ↓
+③ 影響調査：実際に利用しているか、攻撃条件を満たすか
+        ↓
+④ 優先順位付け：深刻度・公開状況・業務影響で判断
+        ↓
+⑤ 対応：アップデート・設定変更・回避策を適用
+        ↓
+⑥ 検証：再スキャン・テスト・ログ確認
+        ↓
+⑦ 記録：対応内容・根拠・残リスクを記録</div>
+<p>検出結果をそのまま修正対象と決めつけず、対象バージョンと実際の利用状況を確認することが重要です。</p>
+<h3>2. CVEとCVSSとは？</h3>
+<ul>
+<li><b>CVE：</b>公開された脆弱性を識別するための番号。例：CVE-YYYY-NNNNN。</li>
+<li><b>CVSS：</b>脆弱性の深刻度を評価する共通のスコア・基準。一般に0.0〜10.0で表されます。</li>
+<li><b>ベンダーアドバイザリ：</b>製品提供元が、影響バージョン・修正版・回避策などを案内する情報。</li>
+</ul>
+<p>CVSSの数値は重要ですが、数値だけで対応順を決めるのは不十分です。インターネットから到達可能か、認証が必要か、攻撃コードが公開されているか、実際に該当機能を使っているかも確認します。</p>
+<div class="note">例：CVSSが高くても、影響する機能を利用しておらず外部から到達できない場合と、インターネット公開APIで攻撃可能な場合では、実際の優先度は異なります。</div>
+<h3>3. Java・Webシステムでの影響調査</h3>
+<p>Javaのプロジェクトなら、まず依存関係と実際に利用しているバージョンを確認します。Mavenでは次のコマンドで依存関係ツリーを確認できます。</p>
+<div class="code">mvn dependency:tree</div>
+<p>確認する観点は次のとおりです。</p>
+<ul>
+<li>脆弱性が指摘されたライブラリ名と影響バージョン。</li>
+<li>直接依存か、別ライブラリ経由の推移的依存か。</li>
+<li>実際にビルド成果物や実行環境に含まれているか。</li>
+<li>脆弱な機能・コードパスをアプリケーションが使用しているか。</li>
+<li>修正版へ上げた場合、JavaやSpringなど他の依存関係に互換性問題がないか。</li>
+</ul>
+<p>依存関係スキャン（SCA）はライブラリと既知の脆弱性情報を照合するのに役立ちます。ただし、検出されたことだけで悪用可能と断定せず、公式アドバイザリや構成・利用状況を確認します。</p>
+<h3>4. 対応方針を決める</h3>
+<ul>
+<li><b>修正版へ更新：</b>提供元が修正版を公開している場合の基本方針。</li>
+<li><b>設定変更・機能停止：</b>該当機能を無効化するなど、攻撃経路を減らす。</li>
+<li><b>回避策：</b>すぐに更新できない場合、ベンダーが案内する暫定策を適用する。</li>
+<li><b>リスク受容：</b>すぐに対応できない場合、理由・期限・代替策・承認者を明確にして管理する。</li>
+</ul>
+<p>更新時は、変更範囲を把握し、単体テスト・結合テスト・主要画面/APIの回帰テストを行います。コンテナを利用している場合は、イメージを再ビルドし、実際に稼働するイメージへ修正が反映されたかも確認します。</p>
+<h3>5. 対応完了の確認ポイント</h3>
+<ul>
+<li>修正版のバージョンが成果物・稼働環境に反映されている。</li>
+<li>再スキャンで該当の検出が解消した、または残存理由が説明できる。</li>
+<li>アプリケーションのテストが成功し、ログに新たなエラーがない。</li>
+<li>暫定対応や未対応リスクがある場合、期限と担当が記録されている。</li>
+</ul>
+<h3>6. 実務で使える調査メモ</h3>
+<div class="code">脆弱性ID：
+対象ライブラリ／製品：
+検出バージョン：
+影響を受けるバージョン：
+修正版：
+自システムへの影響：
+外部からの到達性・攻撃条件：
+対応方針／優先度：
+修正内容：
+テスト・再スキャン結果：
+残課題・対応期限：</div>
+<h3>今日のまとめ</h3>
+<ul><li>脆弱性対応は、検知・影響調査・優先順位付け・修正・検証の流れで進める。</li><li>CVEは識別番号、CVSSは深刻度評価の基準。</li><li>スキャン結果だけで判断せず、バージョン・利用状況・攻撃条件を確認する。</li><li>修正後は成果物や稼働環境への反映と再スキャンまで確認する。</li></ul>
+<h3>理解度確認</h3>
+<p><b>Q. 脆弱性スキャナーでライブラリの脆弱性が検出された。最初に確認すべきこととして最も適切なのは？</b></p>
+<div class="card" style="margin-top:12px">
+<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="a"> A. CVSSが高ければ、影響調査をせず即時に本番更新する</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="b"> B. 対象ライブラリのバージョンと、自システムでの利用・影響範囲を確認する</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="c"> C. スキャナーの結果は誤検知が多いので無視する</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="d"> D. ライブラリ名だけを記録して対応を完了する</label>
+<button type="button" onclick="checkQSec01()" style="margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--accent);color:#07151a;font-weight:700">回答を確認する</button>
+<p id="qsec01result" aria-live="polite" style="margin-top:10px"></p></div>
+</section>
+<footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
 <script>
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+function checkQSec01(){const s=document.querySelector('input[name="qsec01"]:checked');const r=document.getElementById('qsec01result');if(!s){r.textContent='選択肢を選んでください。';return;}r.textContent=s.value==='b'?'正解！ 対象バージョンと利用・影響範囲を確認してから、優先度と対応方針を決めます。':'不正解。正解はBです。まず対象バージョンと自システムでの利用・影響範囲を確認します。';}
 function checkQ02(){const s=document.querySelector('input[name="q02"]:checked');const r=document.getElementById('q02result');if(!s){r.textContent='選択肢を選んでください。';return;}r.textContent=s.value==='a'?'正解！ DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。':'不正解。正解はAです。DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。';}
 if(location.hash==='#day01')showArticle('day01');
 if(location.hash==='#day02')showArticle('day02');
+if(location.hash==='#security01')showArticle('security01');
 </script>
 </body></html>
