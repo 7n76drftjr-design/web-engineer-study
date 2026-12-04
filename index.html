@@ -302,15 +302,6 @@ Spring / Java API
 <div class="note">重要なのは「HTTPのエラー」なのか「HTTP通信が始まる前のエラー」なのかを区別することです。DNSやTCPで失敗していれば、JavaのControllerやResourceにリクエストが到達していない可能性があります。</div>
 <h3>今日のまとめ</h3>
 <ul><li>DNS：ドメイン名からIPアドレスを調べる。</li><li>TCP：クライアントとサーバーの通信を確立する。</li><li>TLS：通信を暗号化し、証明書でサーバーを確認する。</li><li>HTTP：リクエストとレスポンスをやり取りする。</li></ul>
-<h3>理解度確認</h3>
-<p><b>Q. ブラウザからHTTPSでWebサーバーへアクセスするとき、HTTP/1.1・HTTP/2 over TLSの一般的な通信順序として正しいものはどれ？</b></p>
-<div class="card" style="margin-top:12px">
-<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="a"> A. DNS名前解決 → TCP接続 → TLSハンドシェイク</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="b"> B. TLSハンドシェイク → DNS名前解決 → HTTP送信</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="c"> C. HTTP送信 → DNS名前解決 → TCP接続</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="q02" value="d"> D. TCP接続 → HTTP送信 → TLSハンドシェイク</label>
-<button type="button" onclick="checkQ02()" style="margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--accent);color:#07151a;font-weight:700">回答を確認する</button>
-<p id="q02result" aria-live="polite" style="margin-top:10px"></p></div>
 </section>
 <section id="security01" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
@@ -381,15 +372,6 @@ Spring / Java API
 残課題・対応期限：</div>
 <h3>今日のまとめ</h3>
 <ul><li>脆弱性対応は、検知・影響調査・優先順位付け・修正・検証の流れで進める。</li><li>CVEは識別番号、CVSSは深刻度評価の基準。</li><li>スキャン結果だけで判断せず、バージョン・利用状況・攻撃条件を確認する。</li><li>修正後は成果物や稼働環境への反映と再スキャンまで確認する。</li></ul>
-<h3>理解度確認</h3>
-<p><b>Q. 脆弱性スキャナーでライブラリの脆弱性が検出された。最初に確認すべきこととして最も適切なのは？</b></p>
-<div class="card" style="margin-top:12px">
-<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="a"> A. CVSSが高ければ、影響調査をせず即時に本番更新する</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="b"> B. 対象ライブラリのバージョンと、自システムでの利用・影響範囲を確認する</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="c"> C. スキャナーの結果は誤検知が多いので無視する</label>
-<label style="display:block;margin:8px 0"><input type="radio" name="qsec01" value="d"> D. ライブラリ名だけを記録して対応を完了する</label>
-<button type="button" onclick="checkQSec01()" style="margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--accent);color:#07151a;font-weight:700">回答を確認する</button>
-<p id="qsec01result" aria-live="polite" style="margin-top:10px"></p></div>
 </section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
@@ -397,22 +379,6 @@ Spring / Java API
 <script>
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
-function checkQSec01(){const s=document.querySelector('input[name="qsec01"]:checked');const r=document.getElementById('qsec01result');if(!s){r.textContent='選択肢を選んでください。';return;}r.textContent=s.value==='b'?'正解！ 対象バージョンと利用・影響範囲を確認してから、優先度と対応方針を決めます。':'不正解。正解はBです。まず対象バージョンと自システムでの利用・影響範囲を確認します。';}
-function checkQ02(){const s=document.querySelector('input[name="q02"]:checked');const r=document.getElementById('q02result');if(!s){r.textContent='選択肢を選んでください。';return;}r.textContent=s.value==='a'?'正解！ DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。':'不正解。正解はAです。DNS → TCP → TLSの順で準備し、その後HTTPリクエストを送信します。';}
-
-function filterLessons(){
- const q=(document.getElementById('lessonSearch')?.value||'').trim().toLowerCase();
- const category=document.getElementById('categoryFilter')?.value||'';
- const date=document.getElementById('dateFilter')?.value||'';
- const cards=[...document.querySelectorAll('main .lesson')];let shown=0;
- cards.forEach(card=>{const matches=(!q||card.innerText.toLowerCase().includes(q))&&(!category||card.dataset.category===category)&&(!date||card.dataset.date===date);card.hidden=!matches;if(matches)shown++;});
- const count=document.getElementById('resultCount');if(count)count.textContent=shown+'件のレッスンを表示中';
- const empty=document.getElementById('emptyState');if(empty)empty.style.display=shown?'none':'block';
-}
-document.getElementById('lessonSearch')?.addEventListener('input',filterLessons);
-document.getElementById('categoryFilter')?.addEventListener('change',filterLessons);
-document.getElementById('dateFilter')?.addEventListener('change',filterLessons);
-
 if(location.hash==='#security02')showArticle('security02');
 if(location.hash==='#day03')showArticle('day03');
 if(location.hash==='#day01')showArticle('day01');
