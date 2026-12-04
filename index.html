@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>05 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>06 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
 </div><div class="result-count" id="resultCount" aria-live="polite">全5件のレッスン</div>
+<article class="lesson" data-category="infra" data-date="2026-12-05"><div class="meta"><span class="pill">Docker・コンテナ</span><span>DAY 04</span><span class="date">2026.12.05</span><span>約10分</span></div><h3>Dockerイメージの中身とは？ Payaraはどこで動く？</h3><p>WAR・アプリケーションサーバー・コンテナイメージの関係を整理し、ビルドからPod起動までを理解します。</p><a class="read" href="#day04" onclick="showArticle('day04')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-04"><div class="meta"><span class="pill">セキュリティ・DB</span><span>SECURITY 02</span><span class="date">2026.12.04</span><span>約10分</span></div><h3>SQLインジェクションとは？ Java・Springで防ぐ方法</h3><p>攻撃の仕組み、PreparedStatement・パラメータバインドによる対策、実務での調査ポイントを学びます。</p><a class="read" href="#security02" onclick="showArticle('security02')">講座を読む →</a></article>
 <article class="lesson" data-category="web" data-date="2026-12-03"><div class="meta"><span class="pill">HTTP・セキュリティ</span><span>DAY 03</span><span class="date">2026.12.03</span><span>約10分</span></div><h3>CORSとは？ VueからJava APIを呼び出すときの仕組み</h3><p>同一オリジンポリシー、プリフライトリクエスト、Springでの設定、実務での調査方法を学びます。</p><a class="read" href="#day03" onclick="showArticle('day03')">講座を読む →</a></article>
 
@@ -47,6 +48,55 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 </main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>06 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>07 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を中心に、問題や確認テストなしで解説します。</p></section></aside></div>
 
 
+<section id="day04" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Docker・コンテナ</span><span>DAY 04</span><span>2026.12.05</span><span>約10分</span></div>
+<h2>Dockerイメージの中身とは？ Payaraはどこで動く？</h2>
+<p>WARからコンテナイメージを作ると聞くと、「WARだけを圧縮しているのか」「Payaraのようなサーバーソフトはどこにあるのか」と疑問になるかもしれません。ポイントは、コンテナイメージにはアプリだけでなく、アプリを動かすために必要な実行環境も含められることです。</p>
+<h3>1. まず役割を分ける</h3>
+<ul><li><b>WAR：</b>JavaのWebアプリケーションを配布する形式。クラス、ライブラリ、設定ファイル、Webリソースなどをまとめたもの。</li><li><b>Payara：</b>WARを読み込み、ServletなどのWebアプリケーションを実行するアプリケーションサーバー。</li><li><b>Dockerイメージ：</b>アプリを動かすためのファイルシステムや起動設定をまとめた、読み取り専用のテンプレート。</li><li><b>コンテナ：</b>イメージをもとに起動した、プロセスが動く実行環境。</li></ul>
+<h3>2. イメージには何が入っている？</h3>
+<p>例えばPayaraでアプリを動かすイメージは、概念的には次のような構成です。</p>
+<div class="code">コンテナイメージ
+├── Linux系のベースファイル
+├── Java実行環境（JRE/JDK）
+├── Payara Server
+│   ├── 起動スクリプト
+│   ├── サーバー設定
+│   └── ライブラリ
+├── アプリケーション
+│   └── application.war
+└── 起動時の設定（ENTRYPOINTなど）</div>
+<p>つまり、Payaraというサーバーソフト自体をイメージの中に含めます。コンテナが起動すると、その中のPayaraプロセスが起動し、WARをデプロイしてリクエストを受け付けます。実際のファイル配置や構成は使用するベースイメージ・Dockerfileによって異なります。</p>
+<h3>3. Dockerfileで組み立てるイメージ</h3>
+<p>Dockerfileは、イメージをどのように作るかを記述する設計図です。例えば、PayaraのベースイメージにWARを配置する構成は次のようなイメージです。</p>
+<div class="code">FROM payara/server-full:使用するバージョン
+COPY target/myapp.war $DEPLOY_DIR/</div>
+<p><code>FROM</code>でPayaraを含むベースイメージを選び、<code>COPY</code>でWARをイメージ内へ配置します。ベースイメージにJavaやPayaraがすでに含まれているため、WARだけを追加すればよい構成です。タグや配置先は採用するPayaraイメージの仕様に合わせます。</p>
+<h3>4. WARからPod起動までの流れ</h3>
+<div class="code">① Javaソースをビルド
+   ↓ Mavenなど
+② WARを生成
+   ↓ Docker build
+③ Payara + Java + WARを含むイメージを作成
+   ↓ RegistryへPush
+④ KubernetesがイメージをPull
+   ↓ Podを作成
+⑤ コンテナ内でPayaraが起動
+   ↓
+⑥ PayaraがWARをデプロイしてAPIを提供</div>
+<p>このため、KubernetesのPodに入ってNode.jsやJavaのバージョンを確認する場合、実際に稼働しているコンテナの中身を確認していることになります。イメージを作り直さない限り、元のイメージに含まれるソフトウェアのバージョンは基本的に変わりません。</p>
+<h3>5. イメージとコンテナは同じではない</h3>
+<ul><li><b>イメージ：</b>起動前のテンプレート。アプリや実行環境、起動設定を含む。</li><li><b>コンテナ：</b>イメージから作られ、実際にプロセスが動いているもの。</li></ul>
+<p>例えるなら、イメージはソフトウェア一式をインストール済みのディスクイメージ、コンテナはそれを使って起動した実行中の環境に近いイメージです。ただしDockerイメージは単一の圧縮ファイルというより、複数の読み取り専用レイヤーと設定情報から構成されます。</p>
+<h3>6. レイヤー構造と変更</h3>
+<p>Dockerイメージは、ベースOS、Java、Payara、アプリなどの変更をレイヤーとして積み重ねて構成できます。ビルド時の各命令がレイヤーの作成に関係し、キャッシュによって再ビルドを効率化できます。コンテナ起動後の書き込みは、イメージそのものではなくコンテナの書き込み可能レイヤーに記録されます。</p>
+<div class="note">コンテナ内で手作業でファイルを変更しても、元のイメージは更新されません。Podを作り直すと変更が失われることがあります。恒久的な変更はDockerfileやビルド設定へ反映し、新しいイメージを作成・配布するのが基本です。</div>
+<h3>7. 実務で確認するポイント</h3>
+<ul><li>Dockerfileの<code>FROM</code>で何をベースにしているか。</li><li>Java・Payaraのバージョンはどのイメージに含まれているか。</li><li>WARがどのパスへ配置され、どうデプロイされるか。</li><li>イメージのタグやダイジェストが、KubernetesのDeploymentで指定したものと一致するか。</li><li>設定値や秘密情報をイメージへ焼き込まず、環境変数・Secret等で適切に渡しているか。</li></ul>
+<h3>今日のまとめ</h3>
+<ul><li>WARはアプリケーション、Payaraはそれを動かすサーバーソフト。</li><li>DockerイメージにはJava・Payara・WARなど実行に必要なものを含められる。</li><li>コンテナはイメージから起動した実行環境。</li><li>Podの中で動くPayaraは、コンテナイメージに含まれたPayaraが起動したもの。</li><li>変更を恒久化するには、Dockerfileやビルド設定を直してイメージを再作成する。</li></ul>
+</section>
 <section id="security02" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">セキュリティ・DB</span><span>SECURITY 02</span><span>2026.12.04</span><span>約10分</span></div>
@@ -379,6 +429,7 @@ Spring / Java API
 <script>
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#day04')showArticle('day04');
 if(location.hash==='#security02')showArticle('security02');
 if(location.hash==='#day03')showArticle('day03');
 if(location.hash==='#day01')showArticle('day01');
