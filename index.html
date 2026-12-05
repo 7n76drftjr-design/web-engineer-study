@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>07 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>08 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全7件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全8件のレッスン</div>
+<article class="lesson" data-category="infra" data-date="2026-12-06"><div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span class="date">2026.12.06</span><span>約12分</span></div><h3>KubernetesのProbeとは？ readiness・liveness・startupの違い</h3><p>Podが起動したか、通信を受け付けられるか、再起動が必要かをKubernetesが判断する仕組みを、Java・Payaraの実務例で解説します。</p><a class="read" href="#k8s-probes" onclick="showArticle('k8s-probes')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-05"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 01</span><span class="date">2026.12.05</span><span>約12分</span></div><h3>ネットワークはなぜつながる？通信の全体像</h3><p>物理的な信号からMAC・IP・ルーター・TCP・DNS・HTTPまで、ネットワークを構成する技術の役割とつながりを体系的に整理します。</p><a class="read" href="#network01" onclick="showArticle('network01')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-05"><div class="meta"><span class="pill">Docker・コンテナ</span><span>DAY 04</span><span class="date">2026.12.05</span><span>約10分</span></div><h3>Dockerイメージの中身とは？ Payaraはどこで動く？</h3><p>WAR・アプリケーションサーバー・コンテナイメージの関係を整理し、ビルドからPod起動までを理解します。</p><a class="read" href="#day04" onclick="showArticle('day04')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-04"><div class="meta"><span class="pill">セキュリティ・DB</span><span>SECURITY 02</span><span class="date">2026.12.04</span><span>約10分</span></div><h3>SQLインジェクションとは？ Java・Springで防ぐ方法</h3><p>攻撃の仕組み、PreparedStatement・パラメータバインドによる対策、実務での調査ポイントを学びます。</p><a class="read" href="#security02" onclick="showArticle('security02')">講座を読む →</a></article>
@@ -49,7 +50,65 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 </main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · ネットワーク</b>IP / サブネット / ルーティング / TCP / DNS / Kubernetesネットワーク</li><li><b>06 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>07 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>08 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を中心に、問題や確認テストなしで解説します。</p></section></aside></div>
 
 
-<section id="network01" class="article">
+<section id="k8s-probes" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span>2026.12.06</span><span>約12分</span></div>
+<h2>KubernetesのProbeとは？ readiness・liveness・startupの違い</h2>
+<p>Kubernetesでは、コンテナのプロセスが起動しているだけでは、アプリケーションが正常に利用できるとは限りません。JavaやPayaraの起動直後は、設定読み込みやWARのデプロイ、DB接続プールの初期化などに時間がかかることがあります。そこでKubernetesはProbe（ヘルスチェック）を使い、アプリケーションの状態を定期的に確認します。</p>
+<h3>1. 3種類のProbeの役割</h3>
+<ul><li><strong>readinessProbe：</strong>このPodにリクエストを流してよいかを判定する。失敗中は通常Serviceの転送先エンドポイントから外される。</li><li><strong>livenessProbe：</strong>アプリケーションが正常に動作し続けているかを判定する。失敗が規定回数続くと、コンテナが再起動される。</li><li><strong>startupProbe：</strong>起動に時間がかかるアプリケーション向け。起動完了までlivenessProbeやreadinessProbeの判定開始を待たせる。</li></ul>
+<p>覚え方は「readiness＝通信を受けてよい？」「liveness＝生きている？」「startup＝起動しきった？」です。readinessが失敗しても、それだけでコンテナが再起動されるわけではありません。</p>
+<h3>2. リクエストがどう扱われるか</h3>
+<p>例えば、Payaraコンテナは起動しているものの、WARのデプロイがまだ終わっていないとします。この状態でreadinessProbeが失敗すれば、KubernetesはそのPodをServiceの通常の転送先から外します。準備ができてreadinessProbeが成功すると、再び転送先に加わります。</p>
+<p>一方、アプリケーションがデッドロックなどで応答不能になり、livenessProbeが失敗し続ける場合は、Kubernetesがコンテナを再起動して復旧を試みます。再起動は原因そのものを直すわけではないため、ログやメトリクスによる調査も必要です。</p>
+<h3>3. HTTP GETによる設定例</h3>
+<p>アプリケーションがヘルスチェック用のHTTPエンドポイントを提供している場合、次のように設定できます。パスやポートは実際のアプリケーションに合わせて変更します。</p>
+<div class="code">containers:
+  - name: app
+    image: harbor.example.local/team/app:1.2.3
+    ports:
+      - containerPort: 8080
+    startupProbe:
+      httpGet:
+        path: /health/started
+        port: 8080
+      periodSeconds: 10
+      failureThreshold: 30
+    readinessProbe:
+      httpGet:
+        path: /health/ready
+        port: 8080
+      periodSeconds: 5
+      timeoutSeconds: 2
+      failureThreshold: 3
+    livenessProbe:
+      httpGet:
+        path: /health/live
+        port: 8080
+      periodSeconds: 10
+      timeoutSeconds: 2
+      failureThreshold: 3</div>
+<p>この例ではstartupProbeが最大で概ね300秒（periodSeconds × failureThreshold）を起動猶予として見込みます。startupProbeが成功するまでは、livenessProbeとreadinessProbeは実行されません。実際のタイミングには初回実行や応答時間なども関係します。</p>
+<h3>4. Spring Bootの場合</h3>
+<p>Spring Boot Actuatorを利用している構成では、ヘルス情報を公開し、Kubernetes向けのliveness・readiness状態を利用できます。代表的なパスは次のとおりです。</p>
+<div class="code">/actuator/health/liveness
+/actuator/health/readiness</div>
+<p>ただし、Actuatorの依存関係、公開設定、management port、認証・ネットワーク制御などを環境に合わせて設定する必要があります。ヘルスチェック用エンドポイントを無条件に外部公開しないように注意します。Payara上のJakarta EEアプリケーションでは、Spring Boot Actuatorが自動的に使えるわけではないため、アプリ側で適切なヘルスチェックAPIを用意するか、採用している監視機構を確認します。</p>
+<h3>5. 実務でありがちな設定ミス</h3>
+<ul><li><strong>起動猶予が短すぎる：</strong>Payaraの起動やWARデプロイ中にlivenessが失敗し、起動と再起動を繰り返す。</li><li><strong>readinessとlivenessを同じ重い処理にする：</strong>DBなど一時的な依存先の不調でlivenessまで失敗し、全Podが再起動することがある。</li><li><strong>チェック対象が不適切：</strong>存在しないパス、誤ったポート、認証で403になるURLを指定してしまう。</li><li><strong>timeoutが短すぎる：</strong>一時的な負荷やGCなどで応答が間に合わず、誤検知する。</li></ul>
+<p>特にlivenessは、外部DBや外部APIの一時的な障害だけで失敗する設計にしないことが重要です。依存先が落ちただけで全アプリケーションを再起動すると、復旧を悪化させる場合があります。readinessで新規リクエストの受け入れ可否を判断するなど、役割を分けます。</p>
+<h3>6. Podの状態を実務で確認する</h3>
+<div class="code">kubectl describe pod &lt;pod名&gt; -n &lt;namespace&gt;
+kubectl get pod &lt;pod名&gt; -n &lt;namespace&gt; -w
+kubectl logs &lt;pod名&gt; -n &lt;namespace&gt; --previous</div>
+<p>describeのEventsには、Probe failed、Unhealthy、Killingなどのイベントが表示されることがあります。再起動が起きている場合はRESTARTSの増加や、--previousで直前のコンテナログも確認します。PodがRunningでもREADYが0/1なら、readinessProbeが通っていない可能性があります。</p>
+<h3>7. 調査の進め方</h3>
+<ol><li>kubectl get podでREADY、STATUS、RESTARTSを確認する。</li><li>kubectl describe podでProbeの失敗理由とEventsを確認する。</li><li>Probeのpath、port、timeout、failureThresholdをDeploymentの設定と照合する。</li><li>コンテナログでPayara起動、WARデプロイ、アプリケーション初期化の状況を確認する。</li><li>Pod内または許可された経路からヘルスチェックURLへアクセスし、HTTPステータスと応答時間を確認する。</li></ol>
+<h3>今日のまとめ</h3>
+<ul><li>readinessProbeは、リクエストを受け付けてよい状態かを判断する。</li><li>livenessProbeは、動作不能になったコンテナを再起動する判断に使う。</li><li>startupProbeは、起動に時間がかかるアプリケーションを保護する。</li><li>Probeの失敗は、設定ミス・起動遅延・アプリケーション障害など原因を分けて調査する。</li></ul>
+<p>実務では「PodがRunningか」だけでなく、「READYになっているか」「再起動していないか」「どのProbeが失敗したか」をセットで見ると、Kubernetes上の障害調査が進めやすくなります。</p>
+</section>
+\n<section id="network01" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 01</span><span>2026.12.05</span><span>約12分</span></div>
 <h2>ネットワークはなぜつながる？通信の全体像</h2>
