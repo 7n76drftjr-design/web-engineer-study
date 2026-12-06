@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>08 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>09 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全8件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全9件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-07"><div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span class="date">2026.12.07</span><span>約12分</span></div><h3>APIの冪等性とは？ 二重送信・リトライに強い設計</h3><p>通信失敗時の再送で注文や申込が二重登録されないようにする考え方を、HTTP・Vue・Java/Springの具体例で解説します。</p><a class="read" href="#api-idempotency" onclick="showArticle('api-idempotency')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-06"><div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span class="date">2026.12.06</span><span>約12分</span></div><h3>KubernetesのProbeとは？ readiness・liveness・startupの違い</h3><p>Podが起動したか、通信を受け付けられるか、再起動が必要かをKubernetesが判断する仕組みを、Java・Payaraの実務例で解説します。</p><a class="read" href="#k8s-probes" onclick="showArticle('k8s-probes')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-05"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 01</span><span class="date">2026.12.05</span><span>約12分</span></div><h3>ネットワークはなぜつながる？通信の全体像</h3><p>物理的な信号からMAC・IP・ルーター・TCP・DNS・HTTPまで、ネットワークを構成する技術の役割とつながりを体系的に整理します。</p><a class="read" href="#network01" onclick="showArticle('network01')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-05"><div class="meta"><span class="pill">Docker・コンテナ</span><span>DAY 04</span><span class="date">2026.12.05</span><span>約10分</span></div><h3>Dockerイメージの中身とは？ Payaraはどこで動く？</h3><p>WAR・アプリケーションサーバー・コンテナイメージの関係を整理し、ビルドからPod起動までを理解します。</p><a class="read" href="#day04" onclick="showArticle('day04')">講座を読む →</a></article>
@@ -50,6 +51,62 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 </main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · ネットワーク</b>IP / サブネット / ルーティング / TCP / DNS / Kubernetesネットワーク</li><li><b>06 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>07 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>08 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を中心に、問題や確認テストなしで解説します。</p></section></aside></div>
 
 
+<section id="api-idempotency" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span>2026.12.07</span><span>約12分</span></div>
+<h2>APIの冪等性とは？ 二重送信・リトライに強い設計</h2>
+<p>Web APIでは、リクエストを送った側が結果を受け取れないことがあります。サーバーでは処理が成功しているのに、レスポンスがネットワーク途中で失われたケースです。そこでクライアントが同じリクエストを再送すると、設計によっては申込や決済が二重に実行されます。今日は、この問題を防ぐ「冪等性（べきとうせい）」を学びます。</p>
+<h3>1. 冪等性とは何か</h3>
+<p>同じ操作を複数回実行しても、最終的な結果が1回実行した場合と同じになる性質です。例えば「会員番号123の住所を福岡市に変更する」という更新は、同じ値を何度設定しても最終状態は変わりません。一方、「口座から1万円引き落とす」を2回実行すると、通常は2万円引き落とされるため冪等ではありません。</p>
+<h3>2. なぜ二重実行が起きる？</h3>
+<ol><li>Vue画面から申込APIを送信する。</li><li>サーバーは申込データをDBに登録する。</li><li>レスポンスがネットワーク障害などでブラウザに届かない。</li><li>画面や通信ライブラリがタイムアウトと判断して再送する。</li><li>サーバーが別の申込として受け付けると、二重登録になる。</li></ol>
+<p>クライアントから見ると「失敗した」のか「サーバーでは成功したが返事だけ届かなかった」のか区別できない場合があります。タイムアウトは、サーバー側の処理が実行されなかった証拠ではありません。</p>
+<h3>3. HTTPメソッドの性質</h3>
+<table><thead><tr><th>メソッド</th><th>一般的な性質</th><th>注意点</th></tr></thead><tbody><tr><td>GET</td><td>安全・冪等</td><td>取得に使い、状態変更をさせない</td></tr><tr><td>PUT</td><td>冪等</td><td>指定したリソース状態への置き換え</td></tr><tr><td>DELETE</td><td>冪等</td><td>2回目も最終的に削除済みという状態</td></tr><tr><td>POST</td><td>通常は冪等ではない</td><td>作成や処理実行で重複に注意</td></tr><tr><td>PATCH</td><td>操作内容による</td><td>加算などの相対変更は重複に弱い</td></tr></tbody></table>
+<p>これはHTTPの一般的な意味上の性質です。実際のAPIが仕様どおりに実装されているかは別途確認が必要です。</p>
+<h3>4. Idempotency-Keyで重複を防ぐ</h3>
+<p>決済・申込などPOSTで一度だけ実行したい処理では、クライアントが一意なキーを発行し、リクエストヘッダーに付ける設計があります。</p>
+<div class="code">POST /api/applications
+Idempotency-Key: 8f2d...unique-value
+Content-Type: application/json</div>
+<p>サーバーはキーと処理結果を保存します。同じキーのリクエストが再度届いた場合、新規登録をせず、保存済みの結果を返します。キーは「この操作の再送」を識別するためのもので、ユーザー認証や認可の代わりにはなりません。</p>
+<h3>5. Java / Springでの実装イメージ</h3>
+<p>実装では、キーをDBに一意制約付きで保存し、業務データの登録と同じトランザクションで管理する方法が考えられます。</p>
+<div class="code">@Transactional
+public ApplicationResult submit(
+    String key, ApplicationRequest request) {
+  var existing = repository.findByKey(key);
+  if (existing.isPresent()) {
+    return existing.get().toResult();
+  }
+
+  var application = createApplication(request);
+  repository.saveWithKey(key, application);
+  return ApplicationResult.from(application);
+}</div>
+<p>これは考え方を示す簡略例です。実務では、同じキーが同時に届く競合を考慮し、DBのUNIQUE制約などで重複登録を防ぐ必要があります。事前SELECTだけでは、2つのリクエストが同時に「未登録」と判断する競合を防げません。キーにはユーザーや操作の範囲を含め、別ユーザーのキー再利用やリクエスト内容の違いも検証します。</p>
+<h3>6. Vue側でできること・できないこと</h3>
+<p>送信ボタンを処理中に無効化することは、利用者の連続クリックを減らすのに有効です。</p>
+<div class="code">const submitting = ref(false);
+
+async function submit() {
+  if (submitting.value) return;
+  submitting.value = true;
+  try {
+    await api.post('/applications', form.value);
+  } finally {
+    submitting.value = false;
+  }
+}</div>
+<p>ただし、これは画面上の二重クリック対策にすぎません。通信再送、ブラウザ再読み込み、複数タブ、別端末からの送信までは防げません。重要な登録処理はサーバー側でも重複を防止します。</p>
+<h3>7. 実務で確認するポイント</h3>
+<ul><li>タイムアウト後に同じリクエストを再送する仕様か。</li><li>POSTの再送で申込・決済・通知が重複しないか。</li><li>冪等キーにDBの一意制約があるか。</li><li>同じキーで異なるリクエスト本文が届いた場合の扱いが決まっているか。</li><li>業務データ保存とキー保存が整合するトランザクション設計か。</li><li>外部決済やメッセージ送信など、DB外の副作用も重複しない設計か。</li></ul>
+<p>外部サービスへの連携では、DBトランザクションだけで全体を一括管理できないことがあります。外部サービス側の冪等キー、送信状態の記録、再試行可能な設計なども検討します。</p>
+<h3>8. 修正後の確認方法</h3>
+<ol><li>同じキーで同じリクエストを複数回送信する。</li><li>DBに業務データが1件だけ登録されることを確認する。</li><li>再送時に初回と整合する結果が返ることを確認する。</li><li>同時に複数リクエストを送っても重複しないことを確認する。</li><li>異なるキーなら別操作として扱われることを確認する。</li><li>途中で処理が失敗した場合に、キーだけ・業務データだけが残らないことを確認する。</li></ol>
+<h3>今日のまとめ</h3>
+<ul><li>タイムアウトは、サーバー処理が失敗したことを意味しない。</li><li>POSTの再送は二重登録につながる可能性がある。</li><li>重要な処理は冪等キーとDB一意制約などでサーバー側から守る。</li><li>Vueの送信ボタン無効化だけでは、二重実行対策として不十分。</li></ul>
+</section>
 <section id="k8s-probes" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span>2026.12.06</span><span>約12分</span></div>
