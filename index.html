@@ -36,8 +36,9 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全9件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全10件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-08"><div class="meta"><span class="pill">認証・認可</span><span>DAY 07</span><span class="date">2026.12.08</span><span>約12分</span></div><h3>OAuth 2.0とOpenID Connectの違い</h3><p>アクセストークン・IDトークン・認可コード・PKCEの役割を整理し、VueとJava APIのログイン連携を理解します。</p><a class="read" href="#oauth-oidc" onclick="showArticle('oauth-oidc')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-07"><div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span class="date">2026.12.07</span><span>約12分</span></div><h3>APIの冪等性とは？ 二重送信・リトライに強い設計</h3><p>通信失敗時の再送で注文や申込が二重登録されないようにする考え方を、HTTP・Vue・Java/Springの具体例で解説します。</p><a class="read" href="#api-idempotency" onclick="showArticle('api-idempotency')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-06"><div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span class="date">2026.12.06</span><span>約12分</span></div><h3>KubernetesのProbeとは？ readiness・liveness・startupの違い</h3><p>Podが起動したか、通信を受け付けられるか、再起動が必要かをKubernetesが判断する仕組みを、Java・Payaraの実務例で解説します。</p><a class="read" href="#k8s-probes" onclick="showArticle('k8s-probes')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-05"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 01</span><span class="date">2026.12.05</span><span>約12分</span></div><h3>ネットワークはなぜつながる？通信の全体像</h3><p>物理的な信号からMAC・IP・ルーター・TCP・DNS・HTTPまで、ネットワークを構成する技術の役割とつながりを体系的に整理します。</p><a class="read" href="#network01" onclick="showArticle('network01')">講座を読む →</a></article>
@@ -51,7 +52,40 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 </main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · ネットワーク</b>IP / サブネット / ルーティング / TCP / DNS / Kubernetesネットワーク</li><li><b>06 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>07 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>08 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を中心に、問題や確認テストなしで解説します。</p></section></aside></div>
 
 
-<section id="api-idempotency" class="article">
+<section id="oauth-oidc" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">認証・認可</span><span>DAY 07</span><span>2026.12.08</span><span>約12分</span></div>
+<h2>OAuth 2.0とOpenID Connectの違い</h2>
+<p>WebアプリケーションのログインやAPIアクセスで「OAuth」「OIDC」「アクセストークン」「IDトークン」という言葉が登場します。似ていますが役割は異なります。今日はVueの画面とJava APIを使う構成を例に整理します。</p>
+<h3>1. OAuth 2.0は何を解決する？</h3>
+<p>OAuth 2.0は、ユーザーのパスワードを別のアプリケーションに渡さずに、限定された権限でAPIへアクセスさせるための認可フレームワークです。例えば、写真サービスのデータを外部アプリに読み取らせるとき、パスワードそのものではなく、許可された範囲のアクセストークンを渡します。</p>
+<p>つまりOAuth 2.0の中心は「このクライアントに、どのリソースへのアクセスを許すか」です。OAuth 2.0だけでは、ユーザーが誰なのかを認証する標準仕様にはなりません。</p>
+<h3>2. OpenID Connect（OIDC）は何を追加する？</h3>
+<p>OIDCはOAuth 2.0を土台に、ユーザー認証の仕組みを標準化したものです。認証結果を表すIDトークンや、ユーザー情報を取得するUserInfoエンドポイントなどを定義します。</p>
+<table><thead><tr><th>項目</th><th>主な役割</th></tr></thead><tbody><tr><td>OAuth 2.0</td><td>APIへのアクセス権限を委譲する</td></tr><tr><td>OIDC</td><td>ユーザー認証の情報を標準化する</td></tr><tr><td>Access Token</td><td>APIにアクセスするための資格情報</td></tr><tr><td>ID Token</td><td>認証されたユーザーに関する情報を伝えるトークン</td></tr></tbody></table>
+<h3>3. Authorization Code Flowの流れ</h3>
+<p>ブラウザを使うWebアプリでは、一般にAuthorization Code Flowを利用します。大まかな流れは次のとおりです。</p>
+<ol><li>Vueアプリから認証基盤のAuthorizationエンドポイントへ遷移する。</li><li>ユーザーが認証し、必要なアクセスを許可する。</li><li>認証基盤が登録済みRedirect URIへ認可コードを返す。</li><li>クライアント側の適切な構成で、認可コードをトークンエンドポイントでトークンに交換する。</li><li>Access Tokenを使ってJava APIを呼び出す。</li></ol>
+<p>認可コードは短時間だけ使う一時的な値です。Access TokenそのものをブラウザのURLに載せて受け渡す設計にはしません。</p>
+<h3>4. PKCEはなぜ必要？</h3>
+<p>SPAやモバイルアプリのように、クライアントシークレットを安全に隠せないクライアントではPKCE（Proof Key for Code Exchange）を使います。認証開始時にcode_verifierからcode_challengeを作り、トークン交換時に元のcode_verifierを提示します。認可コードだけを盗んだ第三者が、そのコードを自分のトークンに交換することを難しくします。</p>
+<p>現在の公開クライアントでは、Authorization Code FlowとPKCEを組み合わせる構成が基本です。Implicit Flowを新規設計で安易に選ばないようにします。</p>
+<h3>5. Java API側では何を確認する？</h3>
+<p>VueからAPIを呼ぶとき、通常はAuthorizationヘッダーにAccess Tokenを付けます。</p>
+<div class="code">GET /api/applications
+Authorization: Bearer &lt;access_token&gt;</div>
+<p>Java/Spring側はトークンの署名、issuer、audience、有効期限などを検証し、必要なスコープやロールを確認します。署名が正しいことだけで、すべてのAPI操作を許可してはいけません。例えば申込情報の参照では、トークンの利用者がその申込を閲覧できる本人かどうかという認可も必要です。</p>
+<h3>6. Access TokenとID Tokenを混同しない</h3>
+<ul><li>Access Token：リソースサーバー（API）に提示する。</li><li>ID Token：クライアントが認証結果を確認するために使う。</li><li>APIがID TokenをAccess Tokenの代わりに受け入れる設計にしない。</li><li>トークンの形式がJWTとは限らない。発行者の仕様に従って検証する。</li></ul>
+<h3>7. 実務でのセキュリティ確認</h3>
+<ul><li>Redirect URIを完全一致に近い形で登録し、任意URLへのリダイレクトを許さない。</li><li>stateを使って認証応答と開始セッションを関連付け、CSRFを防ぐ。</li><li>OIDCではnonceを使い、ID Tokenのリプレイ等への対策を行う。</li><li>PKCEを有効にし、code_verifierを漏えいさせない。</li><li>トークンをログ、URL、分析ツールに出力しない。</li><li>有効期限・更新・失効・保管方法を設計する。</li><li>APIごとに認可を行い、ユーザー本人のデータかも検証する。</li></ul>
+<p>ブラウザでのトークン保管にはXSSなどのリスクが関係します。Local Storageに置けば安全、Cookieに置けば安全という単純な話ではありません。SPA構成かBFF構成か、Cookieを使う場合のHttpOnly・Secure・SameSiteやCSRF対策を含めて設計します。</p>
+<h3>8. 実務での調査ポイント</h3>
+<p>ログインできない、APIが401になる場合は、ブラウザのNetworkタブで認証リダイレクトとトークン交換の成否を確認します。APIが403を返す場合は、トークン自体の検証だけでなく、scope・role・対象データへのアクセス権を調べます。401は認証情報がない・無効、403は認証済みでも許可されないケースが典型です。</p>
+<h3>今日のまとめ</h3>
+<ul><li>OAuth 2.0は主に認可、OIDCはその上に認証情報を追加する。</li><li>Access TokenはAPIアクセス用、ID Tokenは認証結果の情報。</li><li>ブラウザアプリではAuthorization Code FlowとPKCEを基本に考える。</li><li>トークン検証とAPIごとの認可は別々に必要。</li></ul>
+</section>
+\n<section id="api-idempotency" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span>2026.12.07</span><span>約12分</span></div>
 <h2>APIの冪等性とは？ 二重送信・リトライに強い設計</h2>
@@ -624,7 +658,7 @@ Spring / Java API
 <script>
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
-if(location.hash==='#network01')showArticle('network01');
+if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');\nif(location.hash==='#network01')showArticle('network01');
 if(location.hash==='#day04')showArticle('day04');
 if(location.hash==='#security02')showArticle('security02');
 if(location.hash==='#day03')showArticle('day03');
