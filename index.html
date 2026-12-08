@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>09 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>11 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全10件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全11件のレッスン</div>
+<article class="lesson" data-category="security" data-date="2026-12-09"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 03</span><span class="date">2026.12.09</span><span>約12分</span></div><h3>クロスサイトスクリプティング（XSS）とは？ Vue・Javaで防ぐ方法</h3><p>攻撃の仕組み、Stored・Reflected・DOM-based XSSの違い、出力時のエスケープやCSP、実務での確認方法を解説します。</p><a class="read" href="#xss03" onclick="showArticle('xss03')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-08"><div class="meta"><span class="pill">認証・認可</span><span>DAY 07</span><span class="date">2026.12.08</span><span>約12分</span></div><h3>OAuth 2.0とOpenID Connectの違い</h3><p>アクセストークン・IDトークン・認可コード・PKCEの役割を整理し、VueとJava APIのログイン連携を理解します。</p><a class="read" href="#oauth-oidc" onclick="showArticle('oauth-oidc')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-07"><div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span class="date">2026.12.07</span><span>約12分</span></div><h3>APIの冪等性とは？ 二重送信・リトライに強い設計</h3><p>通信失敗時の再送で注文や申込が二重登録されないようにする考え方を、HTTP・Vue・Java/Springの具体例で解説します。</p><a class="read" href="#api-idempotency" onclick="showArticle('api-idempotency')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-06"><div class="meta"><span class="pill">Kubernetes・運用</span><span>DAY 05</span><span class="date">2026.12.06</span><span>約12分</span></div><h3>KubernetesのProbeとは？ readiness・liveness・startupの違い</h3><p>Podが起動したか、通信を受け付けられるか、再起動が必要かをKubernetesが判断する仕組みを、Java・Payaraの実務例で解説します。</p><a class="read" href="#k8s-probes" onclick="showArticle('k8s-probes')">講座を読む →</a></article>
@@ -51,6 +52,63 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <article class="lesson" data-category="web" data-date="2026-12-02"><div class="meta"><span class="pill">HTTP・通信</span><span>DAY 01</span><span class="date">2026.12.02</span><span>約5分</span></div><h3>HTTP通信の基本とステータスコード</h3><p>ブラウザとサーバーはどのように会話している？リクエスト・レスポンスの流れと、よく使うステータスコードを整理します。</p><a class="read" href="#day01" onclick="showArticle('day01')">講座を読む →</a></article>
 </main><aside class="side"><section class="card"><h3>学習ロードマップ</h3><ul class="roadmap"><li><b>01 · Webの基礎</b>HTTP / HTTPS / DNS / Cookie</li><li><b>02 · フロントエンド</b>ブラウザ / JavaScript / API</li><li><b>03 · バックエンド</b>REST / 認証 / 非同期処理</li><li><b>04 · データベース</b>SQL / トランザクション / Index</li><li><b>05 · ネットワーク</b>IP / サブネット / ルーティング / TCP / DNS / Kubernetesネットワーク</li><li><b>06 · インフラ・クラウド</b>Linux / Docker / Kubernetes / AWS</li><li><b>07 · セキュリティ</b>脆弱性 / CVE・CVSS / OWASP / 依存関係管理</li><li><b>08 · 開発・運用</b>テスト / CI/CD / 監視 / 障害調査</li></ul></section><section class="card"><h3>このサイトについて</h3><p style="color:var(--muted);font-size:13px;margin:0">Java専門の学習コンテンツとは分けて、Webエンジニアに共通する技術領域を扱います。仕組み・実務例・調査方法を中心に、問題や確認テストなしで解説します。</p></section></aside></div>
 
+
+<section id="xss03" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 03</span><span>2026.12.09</span><span>約12分</span></div>
+<h2>クロスサイトスクリプティング（XSS）とは？ Vue・Javaで防ぐ方法</h2>
+<p>XSS（Cross-Site Scripting）は、Webページに攻撃者が意図したスクリプトを実行させる脆弱性です。利用者のブラウザ上で不正なJavaScriptが実行されると、画面の改ざんや利用者の権限を悪用した操作につながる可能性があります。</p>
+<h3>1. なぜ発生するのか</h3>
+<p>Webアプリケーションが、利用者から受け取った文字列を安全に処理せずHTMLとして画面に出力すると発生します。例えば、掲示板の投稿内容をそのままHTMLに埋め込む実装です。</p>
+<div class="code">// 危険な例：入力値をHTMLとして挿入する
+element.innerHTML = userComment;</div>
+<p>入力値にHTMLやスクリプトとして解釈される内容が含まれていると、ブラウザは単なる文章ではなくマークアップとして処理してしまいます。</p>
+<h3>2. XSSの主な種類</h3>
+<ul>
+<li><b>Stored XSS（蓄積型）：</b>攻撃内容がDBなどに保存され、投稿一覧などを閲覧した利用者のブラウザで実行される。</li>
+<li><b>Reflected XSS（反射型）：</b>リクエストの値が十分に処理されず、そのままエラーメッセージや検索結果ページに反映される。</li>
+<li><b>DOM-based XSS：</b>サーバーのレスポンスだけでなく、フロントエンドJavaScriptがURLなどの値を危険なDOM操作へ渡すことで発生する。</li>
+</ul>
+<h3>3. どのような影響がある？</h3>
+<ul><li>偽のログイン画面や誘導表示による情報窃取。</li><li>ログイン中の利用者の権限を悪用した画面操作やリクエスト送信。</li><li>ページ内容の改ざん、利用者への偽情報表示。</li><li>Cookieなどの情報へのアクセス。HttpOnly CookieはJavaScriptから直接読み取れないが、XSSによる不正操作そのものを防ぐわけではない。</li></ul>
+<p>影響はCookieの設定、アプリケーションの権限、ブラウザの制約などによって異なります。</p>
+<h3>4. 基本対策：出力先に応じたエスケープ</h3>
+<p>最も重要なのは、利用者の入力をHTMLとして実行させず、文字列として扱うことです。HTML本文、属性値、JavaScript、URLなど、出力する場所に応じた適切なエンコードが必要です。</p>
+<p>Vueでは通常のMustache構文はテキストとしてエスケープされます。</p>
+<div class="code">&lt;!-- 通常はこちら：テキストとして表示 --&gt;
+&lt;p&gt;{{ userComment }}&lt;/p&gt;
+
+&lt;!-- 注意：HTMLとして解釈される --&gt;
+&lt;div v-html="userComment"&gt;&lt;/div&gt;</div>
+<p><code>v-html</code>に信頼できない入力を直接渡さないでください。リッチテキスト表示などでHTMLが必要なら、用途に合った実績のあるサニタイザーで許可する要素・属性を限定し、サニタイズ後の値だけを使います。</p>
+<h3>5. Java・Spring側の対策</h3>
+<p>Spring MVCやテンプレートエンジンを使う場合も、テンプレートの自動エスケープを基本とし、無効化しないことが重要です。JSPや独自HTML生成では、出力コンテキストに適したエスケープを行います。</p>
+<div class="code">// 原則：入力値をHTML文字列へ直接連結しない
+model.addAttribute("comment", comment);
+
+// テンプレート側は通常のテキスト出力を使う
+// HTMLとして解釈させる出力機能は慎重に扱う</div>
+<p>入力値検証も大切ですが、入力時に禁止文字を取り除くだけでは十分ではありません。保存済みデータや外部連携データも含め、最終的な出力箇所で安全に処理します。</p>
+<h3>6. Content Security Policy（CSP）</h3>
+<p>CSPはブラウザに対し、どの送信元からスクリプトなどを読み込んでよいかを制限するセキュリティ機能です。例えば、信頼できるスクリプトの読み込み元を制限することで、XSSが発生した場合の影響を軽減できることがあります。</p>
+<div class="code">Content-Security-Policy:
+  default-src 'self';
+  script-src 'self' 'nonce-ランダム値';
+  object-src 'none';
+  base-uri 'self';</div>
+<p>これは考え方を示す例です。実際のVueのビルド構成、外部スクリプト、インラインスクリプトの有無に合わせて調整します。CSPは出力エスケープの代わりではなく、多層防御の一つです。</p>
+<h3>7. 実務での確認方法</h3>
+<ol>
+<li>画面に表示される検索語、氏名、コメント、エラーメッセージなど、外部入力が表示される箇所を洗い出す。</li>
+<li>Vueの<code>v-html</code>、JavaScriptの<code>innerHTML</code>、テンプレートの非エスケープ出力を検索する。</li>
+<li>入力値がHTML・属性・URL・JavaScriptのどの文脈に出力されるか確認する。</li>
+<li>許可されたテスト環境で、HTMLとして解釈されず文字列として表示されることを確認する。</li>
+<li>ブラウザの開発者ツールでCSPヘッダーや違反レポートを確認する。</li>
+</ol>
+<p>修正後は、通常の日本語・記号・改行・絵文字などが正しく表示されることも回帰確認します。セキュリティ対策によって画面表示が壊れていないかも重要です。</p>
+<h3>今日のまとめ</h3>
+<ul><li>XSSは、信頼できないデータがブラウザでスクリプトとして実行される脆弱性。</li><li>Stored・Reflected・DOM-basedの3種類を区別する。</li><li>Vueでは通常のテキストバインディングを使い、v-htmlに未信頼データを渡さない。</li><li>Java・テンプレートでも出力コンテキストに応じたエスケープを行う。</li><li>CSPは多層防御であり、エスケープの代替ではない。</li></ul>
+</section>
 
 <section id="oauth-oidc" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
@@ -658,6 +716,7 @@ Spring / Java API
 <script>
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#xss03')showArticle('xss03');
 if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');\nif(location.hash==='#network01')showArticle('network01');
 if(location.hash==='#day04')showArticle('day04');
 if(location.hash==='#security02')showArticle('security02');
