@@ -717,7 +717,10 @@ Spring / Java API
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
 if(location.hash==='#xss03')showArticle('xss03');
-if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');\nif(location.hash==='#network01')showArticle('network01');
+if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');
+if(location.hash==='#api-idempotency')showArticle('api-idempotency');
+if(location.hash==='#k8s-probes')showArticle('k8s-probes');
+if(location.hash==='#network01')showArticle('network01');
 if(location.hash==='#day04')showArticle('day04');
 if(location.hash==='#security02')showArticle('security02');
 if(location.hash==='#day03')showArticle('day03');
