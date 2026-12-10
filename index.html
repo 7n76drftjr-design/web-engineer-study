@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>12 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>13 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
 <select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全12件のレッスン</div>
+</div><div class="result-count" id="resultCount" aria-live="polite">全13件のレッスン</div>
+<article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 03</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>サブネットマスクとは？ ネットワーク部とホスト部</h3><p>サブネットマスクとCIDR表記、2進数によるネットワークアドレスの求め方、同じネットワークかどうかの判定を解説します。</p><a class="read" href="#network03" onclick="showArticle('network03')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h3><p>IPアドレスの役割と構造、IPv4・IPv6、グローバルIPとプライベートIP、割り当ての仕組み、自宅や会社のネットワークでの使われ方を解説します。</p><a class="read" href="#network02" onclick="showArticle('network02')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-09"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 03</span><span class="date">2026.12.09</span><span>約12分</span></div><h3>クロスサイトスクリプティング（XSS）とは？ Vue・Javaで防ぐ方法</h3><p>攻撃の仕組み、Stored・Reflected・DOM-based XSSの違い、出力時のエスケープやCSP、実務での確認方法を解説します。</p><a class="read" href="#xss03" onclick="showArticle('xss03')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-08"><div class="meta"><span class="pill">認証・認可</span><span>DAY 07</span><span class="date">2026.12.08</span><span>約12分</span></div><h3>OAuth 2.0とOpenID Connectの違い</h3><p>アクセストークン・IDトークン・認可コード・PKCEの役割を整理し、VueとJava APIのログイン連携を理解します。</p><a class="read" href="#oauth-oidc" onclick="showArticle('oauth-oidc')">講座を読む →</a></article>
@@ -258,7 +259,76 @@ kubectl logs &lt;pod名&gt; -n &lt;namespace&gt; --previous</div>
 <ul><li>readinessProbeは、リクエストを受け付けてよい状態かを判断する。</li><li>livenessProbeは、動作不能になったコンテナを再起動する判断に使う。</li><li>startupProbeは、起動に時間がかかるアプリケーションを保護する。</li><li>Probeの失敗は、設定ミス・起動遅延・アプリケーション障害など原因を分けて調査する。</li></ul>
 <p>実務では「PodがRunningか」だけでなく、「READYになっているか」「再起動していないか」「どのProbeが失敗したか」をセットで見ると、Kubernetes上の障害調査が進めやすくなります。</p>
 </section>
-\n<section id="network02" class="article">
+\n<section id="network03" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 03</span><span>2026.12.11</span><span>約15分</span></div>
+<h2>サブネットマスクとは？ ネットワーク部とホスト部</h2>
+<p>サブネットマスクは、IPv4アドレスのどこまでがネットワークを表し、どこからが端末（ホスト）を表すのかを示す情報です。IPアドレスだけではネットワークの範囲を判断できないため、端末はサブネットマスクを使って通信相手が同じネットワーク内にいるかを判定します。</p>
+<h3>1. IPアドレスをネットワーク部とホスト部に分ける</h3>
+<p>例として、次の設定を考えます。</p>
+<div class="code">IPアドレス      192.168.1.10
+サブネットマスク 255.255.255.0
+CIDR表記        192.168.1.10/24</div>
+<p>この設定では、先頭24ビットがネットワーク部、残り8ビットがホスト部です。ネットワーク部は所属するネットワークを表し、ホスト部はそのネットワーク内の端末を区別します。</p>
+<h3>2. なぜ255.255.255.0が/24なのか</h3>
+<p>IPv4アドレスは32ビットです。サブネットマスクでは、ネットワーク部に対応するビットを1、ホスト部に対応するビットを0で表します。</p>
+<div class="code">255.255.255.0 を2進数にすると
+
+11111111.11111111.11111111.00000000
+|------ 24個の1 ------| |-- 8個の0 --|
+
+1が24個あるため /24 と表記する</div>
+<p>このように、CIDR表記の「/24」は、サブネットマスクの先頭から1が24ビット続くことを意味します。</p>
+<h3>3. ネットワークアドレスを求める仕組み</h3>
+<p>端末はIPアドレスとサブネットマスクをビット単位のAND演算にかけて、ネットワークアドレスを求めます。両方のビットが1のときだけ結果が1になります。</p>
+<div class="code">IPアドレス       192.168.1.10
+                 11000000.10101000.00000001.00001010
+
+サブネットマスク 255.255.255.0
+                 11111111.11111111.11111111.00000000
+                 ----------------------------------- AND
+ネットワーク     192.168.1.0
+                 11000000.10101000.00000001.00000000</div>
+<p>つまり、192.168.1.10/24が所属するネットワークは192.168.1.0/24です。一般的なIPv4のサブネットでは、.0がネットワークアドレス、.255がブロードキャストアドレスになるため、通常の端末には割り当てません。</p>
+<h3>4. 同じネットワークかどうかを判定する</h3>
+<p>次の3つの端末が、すべて/24（255.255.255.0）で設定されているとします。</p>
+<div class="table-wrap"><table><thead><tr><th>端末</th><th>IPアドレス</th><th>ネットワークアドレス</th><th>判定</th></tr></thead><tbody>
+<tr><td>PC A</td><td>192.168.1.10/24</td><td>192.168.1.0</td><td>基準</td></tr>
+<tr><td>PC B</td><td>192.168.1.20/24</td><td>192.168.1.0</td><td>同じ</td></tr>
+<tr><td>PC C</td><td>192.168.2.20/24</td><td>192.168.2.0</td><td>別</td></tr>
+</tbody></table></div>
+<p>PC Aから見ると、PC Bは同じネットワーク内、PC Cは別ネットワークです。同じネットワーク内の相手には、通常ルーターを経由せず直接届けようとします。別ネットワークの相手には、デフォルトゲートウェイ（通常はルーター）へ送ります。実際に同一リンク上で届ける際には、IPv4ではARPで相手のMACアドレスを調べます。</p>
+<h3>5. /24と/16では何が違う？</h3>
+<p>「/」の後ろの数字が大きいほどネットワーク部が長くなり、1つのネットワークに含められるアドレス数は少なくなります。</p>
+<div class="table-wrap"><table><thead><tr><th>CIDR</th><th>サブネットマスク</th><th>ホスト部</th><th>アドレス数</th><th>一般的な利用可能数</th></tr></thead><tbody>
+<tr><td>/24</td><td>255.255.255.0</td><td>8ビット</td><td>256</td><td>254</td></tr>
+<tr><td>/16</td><td>255.255.0.0</td><td>16ビット</td><td>65,536</td><td>65,534</td></tr>
+<tr><td>/26</td><td>255.255.255.192</td><td>6ビット</td><td>64</td><td>62</td></tr>
+</tbody></table></div>
+<p>利用可能数は、一般的なIPv4サブネットでネットワークアドレスとブロードキャストアドレスを除いた値です。/31や/32などには例外的な使い方があります。</p>
+<h3>6. 実務ではどこで登場する？</h3>
+<ul>
+<li><b>PC・サーバーのネットワーク設定：</b>IPアドレスと一緒にサブネットマスクを設定します。</li>
+<li><b>クラウドのVPC：</b>VPCやサブネットをCIDRで定義し、IPアドレスの範囲を分割します。</li>
+<li><b>Docker：</b>DockerネットワークにもIPアドレス範囲（サブネット）が設定されます。</li>
+<li><b>Kubernetes：</b>PodやServiceに割り当てるアドレス範囲を設計するとき、CIDRの理解が必要です。</li>
+<li><b>障害調査：</b>サブネットマスクの設定が違うと、同じ場所にいる端末でも別ネットワークと誤認し、通信できない原因になります。</li>
+</ul>
+<h3>7. Windowsで設定を確認する</h3>
+<p>Windowsでは、コマンドプロンプトで次を実行すると、IPv4アドレス・サブネットマスク・デフォルトゲートウェイを確認できます。</p>
+<div class="code">ipconfig /all</div>
+<p>例えば、IPアドレスが192.168.1.10、サブネットマスクが255.255.255.0、デフォルトゲートウェイが192.168.1.1なら、端末は192.168.1.0/24のネットワークに所属し、別ネットワークへの通信は通常192.168.1.1へ送ります。</p>
+<h3>今回のまとめ</h3>
+<ul>
+<li>サブネットマスクはIPアドレスのネットワーク部とホスト部を区別する。</li>
+<li>255.255.255.0は2進数で1が24個並ぶため/24と表す。</li>
+<li>IPアドレスとサブネットマスクのAND演算でネットワークアドレスを求められる。</li>
+<li>宛先が同じネットワークか別ネットワークかによって、端末が送信先を判断する。</li>
+</ul>
+<p>次回は、CIDR表記からネットワーク範囲・利用可能なIPアドレス数を具体的に求める「サブネット計算」を扱います。</p>
+</section>
+
+<section id="network02" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span>2026.12.11</span><span>約15分</span></div>
 <h2>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h2>
@@ -814,6 +884,7 @@ if(location.hash==='#xss03')showArticle('xss03');
 if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');
 if(location.hash==='#api-idempotency')showArticle('api-idempotency');
 if(location.hash==='#k8s-probes')showArticle('k8s-probes');
+if(location.hash==='#network03')showArticle('network03');
 if(location.hash==='#network02')showArticle('network02');
 if(location.hash==='#network01')showArticle('network01');
 if(location.hash==='#day04')showArticle('day04');
