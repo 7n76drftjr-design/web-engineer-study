@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>11 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>12 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全11件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全12件のレッスン</div>
+<article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h3><p>IPアドレスの役割と構造、IPv4・IPv6、グローバルIPとプライベートIP、割り当ての仕組み、自宅や会社のネットワークでの使われ方を解説します。</p><a class="read" href="#network02" onclick="showArticle('network02')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-09"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 03</span><span class="date">2026.12.09</span><span>約12分</span></div><h3>クロスサイトスクリプティング（XSS）とは？ Vue・Javaで防ぐ方法</h3><p>攻撃の仕組み、Stored・Reflected・DOM-based XSSの違い、出力時のエスケープやCSP、実務での確認方法を解説します。</p><a class="read" href="#xss03" onclick="showArticle('xss03')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-08"><div class="meta"><span class="pill">認証・認可</span><span>DAY 07</span><span class="date">2026.12.08</span><span>約12分</span></div><h3>OAuth 2.0とOpenID Connectの違い</h3><p>アクセストークン・IDトークン・認可コード・PKCEの役割を整理し、VueとJava APIのログイン連携を理解します。</p><a class="read" href="#oauth-oidc" onclick="showArticle('oauth-oidc')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-07"><div class="meta"><span class="pill">API設計・バックエンド</span><span>DAY 06</span><span class="date">2026.12.07</span><span>約12分</span></div><h3>APIの冪等性とは？ 二重送信・リトライに強い設計</h3><p>通信失敗時の再送で注文や申込が二重登録されないようにする考え方を、HTTP・Vue・Java/Springの具体例で解説します。</p><a class="read" href="#api-idempotency" onclick="showArticle('api-idempotency')">講座を読む →</a></article>
@@ -257,7 +258,100 @@ kubectl logs &lt;pod名&gt; -n &lt;namespace&gt; --previous</div>
 <ul><li>readinessProbeは、リクエストを受け付けてよい状態かを判断する。</li><li>livenessProbeは、動作不能になったコンテナを再起動する判断に使う。</li><li>startupProbeは、起動に時間がかかるアプリケーションを保護する。</li><li>Probeの失敗は、設定ミス・起動遅延・アプリケーション障害など原因を分けて調査する。</li></ul>
 <p>実務では「PodがRunningか」だけでなく、「READYになっているか」「再起動していないか」「どのProbeが失敗したか」をセットで見ると、Kubernetes上の障害調査が進めやすくなります。</p>
 </section>
-\n<section id="network01" class="article">
+\n<section id="network02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span>2026.12.11</span><span>約15分</span></div>
+<h2>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h2>
+<p>IPアドレスは、IPネットワーク上で通信先を指定するための論理的なアドレスです。前回は「どこへ届けるか」を判断するために使うと学びました。今回はIPアドレスの構造、種類、割り当て方法を整理し、自宅や会社、クラウドのネットワークでどう使われるかを理解します。</p>
+<h3>1. IPアドレスは何を表す？</h3>
+<p>IPアドレスはネットワークインターフェースに設定され、IP通信の送信元や宛先を示します。ネットワーク上の住所に例えられますが、住所そのものが機器に永久固定されているわけではありません。ネットワーク構成や接続場所が変われば、別のIPアドレスが設定されることがあります。</p>
+<div class="code">PC A：192.168.1.10
+Webサーバー：192.168.1.20
+DBサーバー：192.168.1.30
+
+PC AがWebサーバーへ送信
+宛先IPアドレス：192.168.1.20</div>
+<p>IPアドレスは「どのホスト・ネットワークに届けるか」を示します。一方、同じホスト上のどのアプリケーションに渡すかは、TCP/UDPのポート番号で区別します。</p>
+<h3>2. IPv4の構造</h3>
+<p>IPv4アドレスは32ビットです。通常は8ビットずつ4つに区切り、10進数で表記します。</p>
+<div class="code">192.168.1.10
+
+192       . 168      . 1        . 10
+11000000 . 10101000 . 00000001 . 00001010
+  8 bit      8 bit      8 bit      8 bit
+
+合計：32 bit</div>
+<p>8ビットで表現できる値は0〜255です。そのためIPv4は4つの数値をドットで区切って表します。IPv4のアドレス空間は2の32乗、約43億個ですが、予約用途などもあるため、すべてを一般の機器に自由に割り当てられるわけではありません。</p>
+<h3>3. ネットワーク部とホスト部</h3>
+<p>IPアドレスは、サブネットマスク（またはCIDRプレフィックス長）と組み合わせて、ネットワーク部とホスト部に分けて解釈します。例えば <code>192.168.1.10/24</code> の <code>/24</code> は先頭24ビットがネットワーク部であることを示します。</p>
+<div class="code">IPアドレス：192.168.1.10/24
+ネットワーク部：192.168.1
+ホスト部      ：10
+
+同じ /24 の例
+192.168.1.10
+192.168.1.20
+
+異なる /24 の例
+192.168.2.30</div>
+<p>この例では192.168.1.10と192.168.1.20は同じネットワーク、192.168.2.30は別のネットワークです。実際の判定は、IPアドレスとサブネットマスクをビット単位のAND演算で比較します。次回はこの仕組みをサブネットマスクとCIDRを使って詳しく学びます。</p>
+<h3>4. グローバルIPアドレスとプライベートIPアドレス</h3>
+<p>IPv4では、インターネット上で経路制御されるグローバルIPアドレスと、組織内・家庭内などのネットワークで使うプライベートIPアドレスを区別します。プライベートIPはインターネット上で通常の宛先としてルーティングされません。</p>
+<ul><li><b>グローバルIP：</b>インターネット上でルーティング可能なアドレス。ISPやクラウド事業者などを通じて割り当てられる。</li><li><b>プライベートIP：</b>家庭や会社などの内部ネットワークで利用する。別々の組織が同じ範囲を再利用できる。</li></ul>
+<p>プライベートIPv4アドレスとして予約されている範囲は次の3つです。</p>
+<div class="code">10.0.0.0/8       10.0.0.0 ～ 10.255.255.255
+172.16.0.0/12   172.16.0.0 ～ 172.31.255.255
+192.168.0.0/16  192.168.0.0 ～ 192.168.255.255</div>
+<p>例えば、自宅LANと会社LANの両方で <code>192.168.1.10</code> を使っていても、ネットワークが分離されていれば問題ありません。同じプライベートIPアドレスを異なる内部ネットワークで再利用できることが特徴です。</p>
+<h3>5. 自宅PCからインターネットへ出るとき</h3>
+<p>自宅のPCやスマートフォンにはプライベートIPアドレスが設定され、家庭用ルーターがインターネット側のグローバルIPアドレスを持つ構成が一般的です。ルーターはNAPT（IPマスカレード）を使い、複数の端末の通信を1つのグローバルIPアドレスで共有します。</p>
+<div class="code">スマートフォン
+192.168.1.11
+       |
+PC
+192.168.1.10
+       |
+       v
+家庭用ルーター
+LAN側：192.168.1.1
+WAN側：グローバルIP（例）203.0.113.10
+       |
+       v
+インターネット
+       |
+       v
+Webサーバー</div>
+<p>※図の203.0.113.10は説明用に予約されたアドレス例で、実際のグローバルIPではありません。</p>
+<p>ルーターは通信ごとに送信元ポートなどを対応付けて記録し、戻ってきた応答を元の端末へ振り分けます。このため、家庭内の複数端末が同じグローバルIPを共有してWebサイトへアクセスできます。</p>
+<div class="note">NATとNAPTは厳密には異なります。NATはIPアドレスを変換する仕組みの総称で、NAPTはIPアドレスに加えてポート番号も変換し、多数の端末でグローバルIPを共有する方式です。</div>
+<h3>6. IPアドレスは誰が割り当てる？</h3>
+<p>IPアドレスの割り当ては、ネットワークの範囲によって管理主体が異なります。</p>
+<ul><li><b>家庭：</b>家庭用ルーターのDHCP機能が、接続端末へプライベートIPを自動配布することが多い。</li><li><b>会社：</b>社内DHCPサーバーやネットワーク管理者が、端末・サーバーへ割り当てる。固定IPを設定する場合もある。</li><li><b>インターネット接続：</b>ISPが契約者のルーターなどへグローバルIPを割り当てる。固定の場合と動的に変わる場合がある。</li><li><b>クラウド：</b>AWSやGCPなどのクラウド基盤で、VPCやサブネットに応じてプライベートIPを割り当てる。必要に応じてパブリックIPも関連付ける。</li></ul>
+<p>DHCP（Dynamic Host Configuration Protocol）は、IPアドレス、サブネットマスク、デフォルトゲートウェイ、DNSサーバーなどのネットワーク設定を自動配布する仕組みです。IPv4のDHCPでは一般にUDP 67番・68番ポートを使います。</p>
+<h3>7. IPv6とは？</h3>
+<p>IPv4のアドレス数には限りがあるため、より大きなアドレス空間を持つIPv6が設計されました。IPv6は128ビットで、16進数をコロンで区切って表します。</p>
+<div class="code">IPv4：192.168.1.10
+
+IPv6：2001:0db8:0000:0000:0000:0000:0000:0001
+短縮表記：2001:db8::1</div>
+<p>IPv6ではアドレス空間が大幅に広がり、アドレスの省略表記も使えます。IPv6にはIPv4のプライベートアドレスと同じ考え方のULA（Unique Local Address）などもあります。また、IPv6では通常のブロードキャストを使わず、マルチキャストなどを利用します。</p>
+<p>IPv6が導入されても、IPv4がすぐになくなるわけではありません。現在はIPv4とIPv6を併用するデュアルスタックや、移行技術を使う環境が多くあります。</p>
+<h3>8. 実務でIPアドレスを確認する</h3>
+<p>自分の端末にどのIPアドレスが設定されているかを確認するコマンドです。</p>
+<div class="code">Windows：ipconfig /all
+Linux：ip addr
+macOS：ifconfig</div>
+<p>デフォルトゲートウェイやDNSサーバーも合わせて確認します。Windowsでは <code>ipconfig /all</code> にDHCPの有効状態やリース情報も表示されます。</p>
+<p>外部から見えるグローバルIPアドレスは、端末に設定されたプライベートIPと同じとは限りません。会社や家庭のルーター、VPN、プロキシ、キャリア側のNATなどを経由するためです。</p>
+<h3>9. Java・Kubernetes・クラウドとのつながり</h3>
+<ul><li><b>Javaアプリケーション：</b>接続先DBや外部APIのホスト名をIPアドレスへ解決して通信する。</li><li><b>Docker：</b>コンテナに独立したネットワークインターフェースやIPアドレスが割り当てられる構成がある。</li><li><b>Kubernetes：</b>Podごとにクラスター内で通信可能なIPアドレスが割り当てられる。Serviceは安定した仮想IPや名前でPod群へのアクセスを提供する。</li><li><b>クラウドVPC：</b>仮想ネットワークとサブネットにIPアドレス範囲を割り当て、通信経路やアクセス制御を設計する。</li></ul>
+<p>つまり、IPアドレスは自宅PCだけでなく、Pod・Node・仮想マシン・ロードバランサーなど、システムを構成する多くの要素に関係します。</p>
+<h3>今日のまとめ</h3>
+<ul><li>IPアドレスはIPネットワーク上の送信元・宛先を示す。</li><li>IPv4は32ビット、IPv6は128ビット。</li><li>グローバルIPはインターネット上でルーティングされ、プライベートIPは内部ネットワークで再利用できる。</li><li>家庭や会社ではDHCPによってIPアドレスなどを自動配布することが多い。</li><li>NAT/NAPTにより、複数の内部端末がグローバルIPを共有できる。</li><li>クラウドやKubernetesでもIPアドレスとネットワーク範囲の設計が重要。</li></ul>
+<div class="note">次回は「サブネットマスク」を学びます。IPアドレスのどこまでがネットワーク部なのか、なぜ同じネットワークかどうかを判定できるのかを、2進数とAND演算で理解します。</div>
+</section>
+
+<section id="network01" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 01</span><span>2026.12.05</span><span>約12分</span></div>
 <h2>ネットワークはなぜつながる？通信の全体像</h2>
@@ -720,6 +814,7 @@ if(location.hash==='#xss03')showArticle('xss03');
 if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');
 if(location.hash==='#api-idempotency')showArticle('api-idempotency');
 if(location.hash==='#k8s-probes')showArticle('k8s-probes');
+if(location.hash==='#network02')showArticle('network02');
 if(location.hash==='#network01')showArticle('network01');
 if(location.hash==='#day04')showArticle('day04');
 if(location.hash==='#security02')showArticle('security02');
