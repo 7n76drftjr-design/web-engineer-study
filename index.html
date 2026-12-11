@@ -36,8 +36,9 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
 </div><div class="result-count" id="resultCount" aria-live="polite">全13件のレッスン</div>
+<article class="lesson" data-category="security" data-date="2026-12-12"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 04</span><span class="date">2026.12.12</span><span>約15分</span></div><h3>CSRFとは？ Cookie認証の仕組みとJava/Springでの対策</h3><p>ログイン状態を悪用した不正リクエストの仕組み、SameSite Cookie、CSRFトークン、Spring Securityでの防御と確認方法を解説します。</p><a class="read" href="#csrf04" onclick="showArticle('csrf04')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 03</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>サブネットマスクとは？ ネットワーク部とホスト部</h3><p>サブネットマスクとCIDR表記、2進数によるネットワークアドレスの求め方、同じネットワークかどうかの判定を解説します。</p><a class="read" href="#network03" onclick="showArticle('network03')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h3><p>IPアドレスの役割と構造、IPv4・IPv6、グローバルIPとプライベートIP、割り当ての仕組み、自宅や会社のネットワークでの使われ方を解説します。</p><a class="read" href="#network02" onclick="showArticle('network02')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-09"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 03</span><span class="date">2026.12.09</span><span>約12分</span></div><h3>クロスサイトスクリプティング（XSS）とは？ Vue・Javaで防ぐ方法</h3><p>攻撃の仕組み、Stored・Reflected・DOM-based XSSの違い、出力時のエスケープやCSP、実務での確認方法を解説します。</p><a class="read" href="#xss03" onclick="showArticle('xss03')">講座を読む →</a></article>
@@ -874,12 +875,142 @@ Spring / Java API
 <h3>今日のまとめ</h3>
 <ul><li>脆弱性対応は、検知・影響調査・優先順位付け・修正・検証の流れで進める。</li><li>CVEは識別番号、CVSSは深刻度評価の基準。</li><li>スキャン結果だけで判断せず、バージョン・利用状況・攻撃条件を確認する。</li><li>修正後は成果物や稼働環境への反映と再スキャンまで確認する。</li></ul>
 </section>
+<section id="csrf04" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 04</span><span>2026.12.12</span><span>約15分</span></div>
+<h2>CSRFとは？ Cookie認証の仕組みとJava/Springでの対策</h2>
+<p>今日のテーマはCSRF（Cross-Site Request Forgery：クロスサイト・リクエスト・フォージェリ）です。CSRFは、ユーザーがログイン済みであることを悪用し、本人が意図していないリクエストをWebアプリケーションに送らせる攻撃です。</p>
+<p>例えば、クレジットカード申込サイトにログインしたまま、別のWebサイトを閲覧したとします。その別サイトに細工があると、ユーザーのブラウザから申込情報の変更やメールアドレス変更などのリクエストが送られてしまう可能性があります。</p>
+<h3>1. CSRFが成立する理由</h3>
+<p>ポイントはCookieがブラウザによって自動的に送信されることです。Cookie認証では、ブラウザが対象ドメインへのリクエストにセッションCookieを付けます。攻撃者がユーザーのCookieの値を直接読み取れなくても、ブラウザにリクエストを送らせることができる場合があります。</p>
+<div class="code">① ユーザーが正規サイトにログイン
+   ブラウザにセッションCookieが保存される
+
+② ユーザーが攻撃者のサイトを開く
+
+③ 攻撃者のサイトが正規サイト向けのリクエストを誘導
+
+④ ブラウザがCookieを付けてリクエストを送る
+   （Cookieの送信条件を満たす場合）
+
+⑤ サーバーが正規ユーザーの操作と誤認するおそれ</div>
+<p>つまり、サーバーが「有効なセッションCookieが付いている」ことだけで更新処理を許可していると、本人の意思による操作かを区別できない場合があります。</p>
+<div class="note">CSRFは、主にブラウザが認証Cookieを自動送信する性質を悪用します。攻撃者がレスポンス内容を読み取れなくても、状態変更リクエストを送らせるだけで被害が成立することがあります。</div>
+<h3>2. どのような操作が狙われる？</h3>
+<ul>
+<li>登録メールアドレスや住所の変更</li>
+<li>パスワード変更やアカウント設定の変更</li>
+<li>申込内容の更新・取り消し</li>
+<li>送金や購入などの重要な処理</li>
+<li>管理画面でのユーザー作成・権限変更</li>
+</ul>
+<p>特に、GETリクエストでデータを更新する設計は避けます。GETは参照用とし、状態を変更する処理にはPOST・PUT・PATCH・DELETEなどを使います。ただし、HTTPメソッドを変更するだけではCSRF対策として不十分です。</p>
+<h3>3. CSRFトークンによる対策</h3>
+<p>代表的な対策がCSRFトークンです。サーバーが予測困難なトークンを発行し、状態変更リクエストに含めることを要求します。攻撃者の別サイトは通常、そのトークンを正規サイトから読み取れないため、不正リクエストを成立させにくくなります。</p>
+<div class="code">正規画面を表示
+  ↓
+サーバーがCSRFトークンを発行
+  ↓
+Vueがトークンを保持
+  ↓
+状態変更APIにトークンを付ける
+
+POST /api/applications/123
+Cookie: SESSION=...
+X-CSRF-TOKEN: unpredictable-token
+Content-Type: application/json</div>
+<p>サーバーはセッションなどに紐づく期待値と、リクエストのトークンを検証します。欠落・不一致なら403 Forbiddenなどで拒否します。</p>
+<h3>4. Spring Securityでの対策</h3>
+<p>Spring SecurityはCSRF保護機能を備えています。ブラウザからCookieなどで認証するアプリケーションでは、原則としてCSRF保護を有効にし、状態変更リクエストにトークンを要求する設計を検討します。</p>
+<div class="code">http
+    .csrf(csrf -> csrf
+        // デフォルトのCSRF保護を利用する
+    );</div>
+<p>上記は概念を示す設定例です。実際にはSpring Securityのバージョン、セッション方式、SPA構成に応じてトークンの取得・保存・送信方法を構成します。CSRF保護を無効化する設定を安易に追加しないでください。</p>
+<p>VueなどのSPAでは、サーバーからCSRFトークンを取得し、更新APIのリクエストヘッダーへ付ける構成がよく使われます。Spring SecurityのCookieCsrfTokenRepositoryなどを利用する方式もありますが、Cookieの読み取り可能範囲やトークンの公開方法を含めて設計します。</p>
+<div class="code">fetch('/api/applications/123', {
+  method: 'PATCH',
+  credentials: 'same-origin',
+  headers: {
+    'Content-Type': 'application/json',
+    'X-CSRF-TOKEN': csrfToken
+  },
+  body: JSON.stringify({
+    status: 'CANCELLED'
+  })
+});</div>
+<p>この例ではCSRFトークンをヘッダーで送っています。トークンの取得方法・ヘッダー名はサーバー側の設定と一致させる必要があります。</p>
+<h3>5. SameSite Cookieも組み合わせる</h3>
+<p>CookieにはSameSite属性があり、クロスサイトのリクエストでCookieを送信する条件を制御できます。</p>
+<ul>
+<li><b>Strict：</b>クロスサイトのリクエストでは原則Cookieを送らない。</li>
+<li><b>Lax：</b>一部のトップレベルナビゲーションではCookieを送るが、クロスサイトのサブリソース要求などでは制限する。</li>
+<li><b>None：</b>クロスサイトでも送信を許可する。通常Secure属性も必要。</li>
+</ul>
+<div class="code">Set-Cookie: SESSION=...; Secure; HttpOnly; SameSite=Lax</div>
+<p>SameSiteは有効な防御層ですが、すべてのCSRFを単独で防ぐ万能策ではありません。業務要件、外部サイトからの遷移、サブドメイン構成などを考慮し、CSRFトークンやOrigin検証などと組み合わせます。</p>
+<h3>6. Bearerトークン方式ならCSRFは不要？</h3>
+<p>AuthorizationヘッダーにBearerトークンを付ける方式では、ブラウザが別サイトへのリクエストにそのトークンを自動で付けるわけではないため、一般にCookie認証よりCSRFリスクは低くなります。</p>
+<p>ただし、トークンをCookieに保存して自動送信させている場合は、Cookie認証と同様のCSRF対策が必要です。また、localStorageなどに保存したトークンはXSSで盗まれるリスクがあるため、CSRFだけを見て保存方式を決めてはいけません。</p>
+<h3>7. 実務での確認方法</h3>
+<ol>
+<li>ブラウザの開発者ツールで、ログイン後の状態変更APIを確認する。</li>
+<li>Cookie認証か、Authorizationヘッダーによる認証かを確認する。</li>
+<li>Cookie認証なら、CSRFトークンが取得・送信されているか確認する。</li>
+<li>検証環境でトークンを付けずに状態変更リクエストを送り、拒否されることを確認する。</li>
+<li>トークンを不正な値に変更しても拒否されることを確認する。</li>
+<li>CookieのSecure・HttpOnly・SameSite属性と、Origin/Referer検証の設計を確認する。</li>
+</ol>
+<p>例えば、CSRFトークンを外したPATCHリクエストが成功してしまう場合は、保護が適切に適用されていない可能性があります。テストは必ず許可された検証環境とテスト用アカウントで実施します。</p>
+<h3>8. 実務での設計チェックポイント</h3>
+<ul>
+<li>状態変更APIをGETで実装していないか。</li>
+<li>Cookie認証の状態変更リクエストにCSRF保護があるか。</li>
+<li>トークンがセッションやユーザーに適切に結び付いているか。</li>
+<li>ログイン・ログアウト・セッション更新時のトークン再発行を考慮しているか。</li>
+<li>SameSiteだけに依存せず、認証方式に応じた多層防御になっているか。</li>
+<li>CSRF対策とは別に、API側で認証・認可と入力値検証を実施しているか。</li>
+</ul>
+<h3>今日のまとめ</h3>
+<ul>
+<li>CSRFはログイン済みブラウザに意図しないリクエストを送らせる攻撃。</li>
+<li>Cookieが自動送信される性質が攻撃成立の重要な要因。</li>
+<li>CSRFトークン、SameSite Cookie、Origin検証などを組み合わせる。</li>
+<li>Spring SecurityにはCSRF保護機能がある。安易に無効化しない。</li>
+<li>Bearerトークン方式でも、保存・送信方法によってはCSRF対策が必要。</li>
+<li>CSRF対策と認証・認可は別々に確認する。</li>
+</ul>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
 <script>
+
+function filterLessons(){
+ const q=document.getElementById('lessonSearch').value.trim().toLowerCase();
+ const category=document.getElementById('categoryFilter').value;
+ const date=document.getElementById('dateFilter').value;
+ const cards=[...document.querySelectorAll('.lesson')];
+ let visible=0;
+ cards.forEach(card=>{
+  const matchText=!q||card.textContent.toLowerCase().includes(q);
+  const matchCategory=!category||card.dataset.category===category;
+  const matchDate=!date||card.dataset.date===date;
+  const show=matchText&&matchCategory&&matchDate;
+  card.hidden=!show;
+  if(show)visible++;
+ });
+ document.getElementById('resultCount').textContent='全'+visible+'件のレッスン';
+ document.getElementById('emptyState').style.display=visible?'none':'block';
+}
+['lessonSearch','categoryFilter','dateFilter'].forEach(id=>{
+ document.getElementById(id).addEventListener('input',filterLessons);
+ document.getElementById(id).addEventListener('change',filterLessons);
+});
+
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#csrf04')showArticle('csrf04');
 if(location.hash==='#xss03')showArticle('xss03');
 if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');
 if(location.hash==='#api-idempotency')showArticle('api-idempotency');
