@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>13 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>14 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全13件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全14件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-13"><div class="meta"><span class="pill">データベース</span><span>DATABASE 01</span><span class="date">2026.12.13</span><span>約15分</span></div><h3>データベースのインデックスとは？ 検索が速くなる仕組みと実務での注意点</h3><p>インデックスの構造、B-tree、複合インデックス、EXPLAINによる実行計画の確認、更新コストや設計時の注意点をJava・Springの実務例で解説します。</p><a class="read" href="#db-index01" onclick="showArticle('db-index01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-12"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 04</span><span class="date">2026.12.12</span><span>約15分</span></div><h3>CSRFとは？ Cookie認証の仕組みとJava/Springでの対策</h3><p>ログイン状態を悪用した不正リクエストの仕組み、SameSite Cookie、CSRFトークン、Spring Securityでの防御と確認方法を解説します。</p><a class="read" href="#csrf04" onclick="showArticle('csrf04')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 03</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>サブネットマスクとは？ ネットワーク部とホスト部</h3><p>サブネットマスクとCIDR表記、2進数によるネットワークアドレスの求め方、同じネットワークかどうかの判定を解説します。</p><a class="read" href="#network03" onclick="showArticle('network03')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 02</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>IPアドレスとは？ IPv4・グローバルIP・プライベートIP</h3><p>IPアドレスの役割と構造、IPv4・IPv6、グローバルIPとプライベートIP、割り当ての仕組み、自宅や会社のネットワークでの使われ方を解説します。</p><a class="read" href="#network02" onclick="showArticle('network02')">講座を読む →</a></article>
@@ -875,6 +876,106 @@ Spring / Java API
 <h3>今日のまとめ</h3>
 <ul><li>脆弱性対応は、検知・影響調査・優先順位付け・修正・検証の流れで進める。</li><li>CVEは識別番号、CVSSは深刻度評価の基準。</li><li>スキャン結果だけで判断せず、バージョン・利用状況・攻撃条件を確認する。</li><li>修正後は成果物や稼働環境への反映と再スキャンまで確認する。</li></ul>
 </section>
+<section id="db-index01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">データベース</span><span>DATABASE 01</span><span>2026.12.13</span><span>約15分</span></div>
+<h2>データベースのインデックスとは？ 検索が速くなる仕組みと実務での注意点</h2>
+<p>今日のテーマはデータベースのインデックス（Index）です。JavaのAPIでDB検索が遅いとき、SQLそのものだけでなく、テーブルに適切なインデックスがあるか、DBがそれを利用しているかを確認することがあります。インデックスは検索を速くするための仕組みですが、作れば作るほどよいわけではありません。</p>
+<h3>1. インデックスがないと何が起こる？</h3>
+<p>例えば、申込テーブルに100万件のデータがあり、申込IDで1件を検索するとします。インデックスがなければ、DBは条件に一致する行を探すため、多くの行を順番に確認する必要があるかもしれません。このようなアクセス方法をフルテーブルスキャンと呼びます。</p>
+<div class="code">SELECT *
+FROM applications
+WHERE application_id = 12345;</div>
+<p>テーブルが小さければ全件走査でも問題にならない場合があります。しかし、件数が増えると読み取るデータ量が増え、ディスクI/OやCPU負荷、応答時間に影響します。</p>
+<h3>2. インデックスの基本的な仕組み</h3>
+<p>インデックスは、本の巻末にある索引に似ています。本の全ページを最初から探す代わりに、索引から目的のページを探すように、DBはインデックスから該当行の位置をたどります。</p>
+<p>多くのリレーショナルDBでは、一般的な検索用インデックスにB-tree系の構造が使われます。値を一定の順序で管理し、木構造をたどって目的のキーを探します。データ件数が増えても、全行を一つずつ確認するより少ない探索で見つけられることが期待できます。</p>
+<div class="code">インデックス（概念図）
+          [ 50 ]
+         /      \
+    [ 20 ]      [ 80 ]
+    /   \       /   \
+  10    30     60    90
+
+キーをたどって該当する行の位置を探す</div>
+<p>実際のB-treeのノード構造やページ配置はDB製品によって異なります。インデックスは通常、検索キーとテーブル行を特定するための情報を別に保持するため、テーブル本体とは別のストレージ領域も使用します。</p>
+<h3>3. インデックスを作成する例</h3>
+<p>例えば、申込IDで頻繁に検索するなら、その列にインデックスを作成することを検討します。</p>
+<div class="code">CREATE INDEX idx_applications_application_id
+ON applications (application_id);</div>
+<p>DB製品やスキーマ設計によっては、主キーやUNIQUE制約を作成した時点で対応するインデックスが自動作成されることがあります。すでに同等のインデックスがないか確認してから追加します。</p>
+<p>インデックスが利用されれば、条件に一致する行を効率的に探せる可能性があります。ただし、オプティマイザはテーブル件数、統計情報、検索条件、取得する列、データの偏りなどを考慮してアクセス方法を選びます。インデックスを作ったから必ず使用されるわけではありません。</p>
+<h3>4. 複合インデックスとは？</h3>
+<p>複数の列を組み合わせて作成するインデックスを複合インデックスと呼びます。例えば、ユーザーIDごとに申込履歴を検索し、作成日時の新しい順に取得するAPIを考えます。</p>
+<div class="code">SELECT application_id, status, created_at
+FROM applications
+WHERE user_id = 100
+ORDER BY created_at DESC;</div>
+<p>この検索では、次のような複合インデックスが候補になります。</p>
+<div class="code">CREATE INDEX idx_applications_user_created
+ON applications (user_id, created_at);</div>
+<p>複合インデックスでは列の順序が重要です。一般に、先頭列を使う検索条件との相性がよく、後ろの列だけを条件にした検索では期待どおり利用されない場合があります。DB製品や実行計画によって挙動は異なるため、実際のSQLで検証します。</p>
+<div class="note">「WHEREに登場する列を全部まとめてインデックス化する」という考え方は危険です。検索条件、並び替え、データの分布、既存インデックスを確認し、実行計画と実測値で判断します。</div>
+<h3>5. EXPLAINで実行計画を確認する</h3>
+<p>SQLが遅いときは、DBがどのようにデータを取得する予定なのか、または実際に取得したのかを実行計画で確認します。多くのDBではEXPLAINを利用できます。</p>
+<div class="code">EXPLAIN
+SELECT *
+FROM applications
+WHERE application_id = 12345;</div>
+<p>実行計画には、テーブルスキャンやインデックススキャン、結合方法、推定行数、コストなどの情報が表示されます。例えばPostgreSQLではEXPLAIN ANALYZEを使うと、SQLを実際に実行して実測時間や実際の行数を確認できます。</p>
+<div class="code">EXPLAIN ANALYZE
+SELECT *
+FROM applications
+WHERE application_id = 12345;</div>
+<p>EXPLAIN ANALYZEはクエリを実行するため、更新系SQLではデータ変更が起きる可能性があります。検証環境で実施するか、トランザクションやロールバックを含めて安全に確認してください。DB製品によって構文・表示内容は異なります。</p>
+<h3>6. インデックスを増やしすぎるとどうなる？</h3>
+<p>インデックスは検索を速くする一方、INSERT・UPDATE・DELETEのたびにインデックスも更新する必要があります。そのため、インデックスが多すぎると書き込み処理が遅くなったり、ストレージを多く使ったりすることがあります。</p>
+<ul>
+<li><b>INSERT：</b>新しい行だけでなく、関連する各インデックスにもキーを追加する。</li>
+<li><b>UPDATE：</b>インデックス対象列の値が変わると、インデックスの更新が必要になる。</li>
+<li><b>DELETE：</b>行の削除に伴い、インデックス上の情報も更新される。</li>
+</ul>
+<p>ほとんど使われていないインデックスや、似た列構成の重複インデックスは、更新コストだけを増やしている可能性があります。利用状況を確認し、削除は影響調査と承認を経て慎重に行います。</p>
+<h3>7. Java・Springの実務ではどう関係する？</h3>
+<p>例えばSpring Data JPAで次のような検索を行うとします。</p>
+<div class="code">@Repository
+public interface ApplicationRepository
+        extends JpaRepository&lt;Application, Long&gt; {
+
+    List&lt;Application&gt; findByUserIdOrderByCreatedAtDesc(
+        Long userId
+    );
+}</div>
+<p>Java側のメソッドが簡潔でも、実際にはSQLが発行され、DBの実行計画に従ってデータが取得されます。アプリケーションコードだけ見ていても、検索が遅い原因を特定できないことがあります。</p>
+<p>調査では、次の順番で確認すると整理しやすくなります。</p>
+<ol>
+<li>APMやログで遅いAPI・SQLを特定する。</li>
+<li>実際に発行されたSQLとバインド値、取得件数を確認する。</li>
+<li>DBの実行計画でフルスキャンやインデックス利用状況を確認する。</li>
+<li>統計情報、検索条件、複合インデックスの列順を確認する。</li>
+<li>検証環境でインデックス追加前後の実行時間と更新性能を比較する。</li>
+</ol>
+<p>JPAのN+1問題や大量データの一括取得、ページング不足などは、インデックスだけでは解決できません。SQLの発行回数・取得行数・ネットワーク転送量も合わせて確認します。</p>
+<h3>8. 実務での確認ポイント</h3>
+<ul>
+<li>WHERE句・JOIN条件・ORDER BYで使われる列は何か。</li>
+<li>主キーやUNIQUE制約によるインデックスがすでに存在しないか。</li>
+<li>複合インデックスの列順が実際の検索パターンに合っているか。</li>
+<li>EXPLAINで想定したアクセス方法になっているか。</li>
+<li>テーブルの統計情報が古くないか、データの偏りがないか。</li>
+<li>インデックス追加によるINSERT・UPDATE・DELETEへの影響を測定したか。</li>
+<li>本番相当のデータ量で性能を比較したか。</li>
+</ul>
+<h3>今日のまとめ</h3>
+<ul>
+<li>インデックスは検索対象の行を効率的に見つけるための補助データ構造。</li>
+<li>B-tree系のインデックスは多くのDBで一般的に利用される。</li>
+<li>複合インデックスは列の順序と実際の検索条件が重要。</li>
+<li>EXPLAINでDBの実行計画を確認し、推測ではなく根拠を持って改善する。</li>
+<li>インデックスは書き込み・ストレージにもコストがあるため、増やしすぎない。</li>
+</ul>
+<div class="note">APIのレスポンスが遅いときは、Javaの処理時間だけでなく、発行SQL・DB実行計画・取得件数まで追いかけると原因を切り分けやすくなります。</div>
+</section>
 <section id="csrf04" class="article">
 <a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
 <div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 04</span><span>2026.12.12</span><span>約15分</span></div>
@@ -1010,6 +1111,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#db-index01')showArticle('db-index01');
 if(location.hash==='#csrf04')showArticle('csrf04');
 if(location.hash==='#xss03')showArticle('xss03');
 if(location.hash==='#oauth-oidc')showArticle('oauth-oidc');
