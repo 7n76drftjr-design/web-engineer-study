@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>14 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>15 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全14件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全15件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-14"><div class="meta"><span class="pill">API設計・運用</span><span>API 01</span><span class="date">2026.12.14</span><span>約15分</span></div><h3>APIのレートリミットとは？ 429エラーと過負荷・不正利用への対策</h3><p>アクセス回数を制限する仕組み、HTTP 429・Retry-After、Springでの実装方針、KubernetesやAPI Gatewayでの制御、監視とセキュリティ上の注意点を解説します。</p><a class="read" href="#rate-limit01" onclick="showArticle('rate-limit01')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-13"><div class="meta"><span class="pill">データベース</span><span>DATABASE 01</span><span class="date">2026.12.13</span><span>約15分</span></div><h3>データベースのインデックスとは？ 検索が速くなる仕組みと実務での注意点</h3><p>インデックスの構造、B-tree、複合インデックス、EXPLAINによる実行計画の確認、更新コストや設計時の注意点をJava・Springの実務例で解説します。</p><a class="read" href="#db-index01" onclick="showArticle('db-index01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-12"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 04</span><span class="date">2026.12.12</span><span>約15分</span></div><h3>CSRFとは？ Cookie認証の仕組みとJava/Springでの対策</h3><p>ログイン状態を悪用した不正リクエストの仕組み、SameSite Cookie、CSRFトークン、Spring Securityでの防御と確認方法を解説します。</p><a class="read" href="#csrf04" onclick="showArticle('csrf04')">講座を読む →</a></article>
 <article class="lesson" data-category="network" data-date="2026-12-11"><div class="meta"><span class="pill">ネットワーク基礎</span><span>NETWORK 03</span><span class="date">2026.12.11</span><span>約15分</span></div><h3>サブネットマスクとは？ ネットワーク部とホスト部</h3><p>サブネットマスクとCIDR表記、2進数によるネットワークアドレスの求め方、同じネットワークかどうかの判定を解説します。</p><a class="read" href="#network03" onclick="showArticle('network03')">講座を読む →</a></article>
@@ -1082,6 +1083,92 @@ Content-Type: application/json</div>
 <li>CSRF対策と認証・認可は別々に確認する。</li>
 </ul>
 </section>
+
+<section id="rate-limit01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">API設計・運用</span><span>API 01</span><span>2026.12.14</span><span>約15分</span></div>
+<h2>APIのレートリミットとは？ 429エラーと過負荷・不正利用への対策</h2>
+<p>今日のテーマはAPIのレートリミット（Rate Limiting）です。レートリミットは、一定時間内に受け付けるリクエスト数を制限する仕組みです。アクセス集中によるサービス停止を防いだり、特定の利用者による過剰なAPI利用を抑えたりするために使われます。</p>
+<h3>1. なぜレートリミットが必要なのか</h3>
+<p>例えば申込状況を取得するAPIに、通常は1秒あたり数十件のアクセスがあるとします。キャンペーンや障害時の再試行によって、短時間に数千件のリクエストが集中すると、Javaアプリケーションのスレッド、DBコネクション、CPUなどを使い切る可能性があります。</p>
+<p>また、ログインAPIやパスワード再設定APIを無制限に公開すると、自動化された大量試行やメール送信の悪用につながることがあります。レートリミットは可用性とセキュリティの両面で重要です。</p>
+<h3>2. 制限を超えたらHTTP 429を返す</h3>
+<p>クライアントが許可された回数を超えた場合、サーバーは通常HTTP 429 Too Many Requestsを返します。</p>
+<div class="code">HTTP/1.1 429 Too Many Requests
+Content-Type: application/json
+Retry-After: 30
+
+{
+  "code": "RATE_LIMIT_EXCEEDED",
+  "message": "リクエスト回数が上限を超えました。時間をおいて再試行してください。"
+}</div>
+<p>Retry-Afterは、再試行まで待つ時間や日時をクライアントに伝えるためのヘッダーです。上の例では30秒待つことを示しています。API仕様で429のレスポンス形式と再試行方針を明確にしておくと、Vueなどのクライアント側も適切に動作できます。</p>
+<h3>3. どの単位で制限するのか</h3>
+<ul>
+<li><b>IPアドレス単位：</b>同じ送信元からの大量アクセスを抑える。NATや社内プロキシでは複数ユーザーが同じIPに見える点に注意する。</li>
+<li><b>ユーザー・アカウント単位：</b>ログイン済み利用者ごとの利用量を制御する。</li>
+<li><b>APIキー単位：</b>外部連携先や契約プランごとの上限を設定する。</li>
+<li><b>エンドポイント単位：</b>負荷の高い検索APIや認証APIだけ厳しく制限する。</li>
+</ul>
+<p>単一の識別方法だけに依存せず、未認証アクセスではIP、認証後はユーザーIDやAPIキーなど、処理の性質に合わせて組み合わせます。クライアントから送られるX-Forwarded-Forなどのヘッダーを無条件に信用すると、送信元を偽装される可能性があるため、信頼するプロキシを明確に設定します。</p>
+<h3>4. 代表的なアルゴリズム</h3>
+<p><b>Fixed Window（固定ウィンドウ）</b>は、例えば1分ごとにカウンターをリセットし、その1分間の回数を数える方式です。実装が簡単ですが、ウィンドウの境界付近でアクセスが集中すると、短時間に想定以上のリクエストが通ることがあります。</p>
+<p><b>Sliding Window（スライディングウィンドウ）</b>は、直近の一定時間に発生したリクエスト数を基準にする方式です。固定ウィンドウより時間的な偏りを抑えられますが、正確な履歴を管理するとメモリや処理コストが増えます。</p>
+<p><b>Token Bucket（トークンバケット）</b>は、一定速度で補充されるトークンをリクエストごとに消費する方式です。バケットに余裕がある間は一時的なバーストを許しつつ、長期的な平均レートを制御できます。</p>
+<h3>5. Java・Springでの実装場所</h3>
+<p>レートリミットは、必ずしも各Controllerに個別実装する必要はありません。API Gateway、ロードバランサー、リバースプロキシ、アプリケーションのFilterなど、複数の配置場所があります。</p>
+<ul>
+<li><b>API Gateway / Ingress：</b>アプリケーションに到達する前に制限でき、全Podにまたがる入口の制御に向く。</li>
+<li><b>Spring Filter / HandlerInterceptor：</b>ユーザー情報やAPIごとの業務ルールを利用しやすい。</li>
+<li><b>共有ストア：</b>Redisなどを使い、複数Podでカウンターを共有する。</li>
+</ul>
+<p>Kubernetes上でPodごとにメモリ内カウンターを持つだけでは、Pod AとPod Bで制限が別々になります。ロードバランサーの振り分け先が変わると、利用者が実質的に複数の上限を使えてしまうことがあります。クラスタ全体で一貫した制限が必要なら、共有ストアやゲートウェイ側の制御を検討します。</p>
+<div class="code">// Controllerで429を返す考え方の例
+return ResponseEntity.status(429)
+    .header("Retry-After", "30")
+    .body(Map.of(
+        "code", "RATE_LIMIT_EXCEEDED",
+        "message", "時間をおいて再試行してください"
+    ));</div>
+<p>これはレスポンスの形を示す例であり、実際の回数カウントや同時更新の排他制御は別途必要です。複数リクエストが同時に到着しても上限を超えないよう、Redisの原子的な操作やLuaスクリプトなどを利用します。</p>
+<h3>6. Vue側で気を付けること</h3>
+<p>429を受け取ったVueアプリケーションが、即座に同じリクエストを何度も再送すると、負荷をさらに悪化させます。Retry-Afterを尊重し、利用者に待機を案内するか、適切なバックオフを行います。</p>
+<div class="code">if (response.status === 429) {
+  const retryAfter = response.headers.get('Retry-After');
+  // 指定された待機時間を画面に案内する
+  // 同じリクエストを即時に繰り返さない
+}</div>
+<p>自動再試行を行う場合は、指数バックオフやランダムな待ち時間（jitter）を組み合わせ、クライアント全体が同時に再試行する状況を避けます。更新系APIでは、再試行による二重登録を防ぐために冪等性キーなども必要です。</p>
+<h3>7. セキュリティと運用上の注意</h3>
+<ul>
+<li>ログイン・認証コード送信・パスワード再設定など、悪用されやすいAPIに適切な上限を設ける。</li>
+<li>IPだけでなく、アカウントや端末など複数の観点で異常な試行を検知する。</li>
+<li>429の発生数、対象API、ユーザー区分、待機時間をメトリクス化する。</li>
+<li>認証失敗やレート制限のログにパスワード、アクセストークン、個人情報を記録しない。</li>
+<li>上限値を厳しくしすぎて、正規利用者や社内NAT配下の利用者を誤って遮断しないよう検証する。</li>
+</ul>
+<p>レートリミットはDoS攻撃を完全に防ぐものではありません。ネットワーク帯域や接続数への攻撃には、CDN・WAF・ロードバランサーなどネットワーク入口での防御も必要です。</p>
+<h3>8. 実務での確認方法</h3>
+<ol>
+<li>API仕様書で、制限単位・上限・時間窓・429レスポンスを確認する。</li>
+<li>検証環境で許可回数を超えるリクエストを送り、429が返ることを確認する。</li>
+<li>Retry-Afterに従って再試行したとき、適切に処理が再開されることを確認する。</li>
+<li>複数Podへリクエストを分散させても、クラスタ全体の上限が守られるか確認する。</li>
+<li>JMeterなどで同時アクセスを発生させ、DB接続数・CPU・応答時間・429件数を観測する。</li>
+<li>認証済み・未認証、異なるユーザー、異なるIPで制限が意図どおり分離されるか確認する。</li>
+</ol>
+<h3>今日のまとめ</h3>
+<ul>
+<li>レートリミットは一定時間内のAPIリクエスト数を制限する仕組み。</li>
+<li>上限を超えたときはHTTP 429とRetry-Afterで再試行方針を伝える。</li>
+<li>IP・ユーザー・APIキー・エンドポイントなど、目的に合った単位で制御する。</li>
+<li>Kubernetesで複数Podを使う場合、Pod間でカウンターを共有する設計が必要になることがある。</li>
+<li>クライアントは429を受けたら即時連打せず、待機やバックオフを行う。</li>
+<li>レートリミットに加え、WAF・監視・認証・冪等性などを組み合わせる。</li>
+</ul>
+<div class="note">負荷試験でHTTP 500や応答遅延が発生した場合、単に性能不足と判断せず、429による制限、Podごとの制御差、DBコネクション枯渇、再試行の集中も合わせて確認すると原因を切り分けやすくなります。</div>
+</section>
+
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1111,6 +1198,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#rate-limit01')showArticle('rate-limit01');
 if(location.hash==='#db-index01')showArticle('db-index01');
 if(location.hash==='#csrf04')showArticle('csrf04');
 if(location.hash==='#xss03')showArticle('xss03');
