@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>17 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>18 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全17件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全18件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-16"><div class="meta"><span class="pill">Java・バックエンド</span><span>JAVA 01</span><span class="date">2026.12.16</span><span>約15分</span></div><h3>Javaのスレッドプールとは？ Webリクエストを処理する仕組み</h3><p>Servletコンテナのリクエストスレッド、ExecutorService、キュー、スレッド枯渇の原因、タイムアウトや監視の考え方をSpring・Payaraの実務例で解説します。</p><a class="read" href="#thread-pool01" onclick="showArticle('thread-pool01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-15"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 05</span><span class="date">2026.12.15</span><span>約15分</span></div><h3>SSRFとは？ サーバーを踏み台にする攻撃とJava/Springでの対策</h3><p>ユーザー指定URLをサーバーが取得する機能に潜むSSRFの原因、内部ネットワークやクラウドメタデータへの影響、URL検証・送信先制限・通信制御と実務での確認方法を解説します。</p><a class="read" href="#ssrf05" onclick="showArticle('ssrf05')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-14"><div class="meta"><span class="pill">API設計・運用</span><span>API 01</span><span class="date">2026.12.14</span><span>約15分</span></div><h3>APIのレートリミットとは？ 429エラーと過負荷・不正利用への対策</h3><p>アクセス回数を制限する仕組み、HTTP 429・Retry-After、Springでの実装方針、KubernetesやAPI Gatewayでの制御、監視とセキュリティ上の注意点を解説します。</p><a class="read" href="#rate-limit01" onclick="showArticle('rate-limit01')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-13"><div class="meta"><span class="pill">データベース</span><span>DATABASE 01</span><span class="date">2026.12.13</span><span>約15分</span></div><h3>データベースのインデックスとは？ 検索が速くなる仕組みと実務での注意点</h3><p>インデックスの構造、B-tree、複合インデックス、EXPLAINによる実行計画の確認、更新コストや設計時の注意点をJava・Springの実務例で解説します。</p><a class="read" href="#db-index01" onclick="showArticle('db-index01')">講座を読む →</a></article>
@@ -1249,6 +1250,75 @@ return ResponseEntity.status(429)
 <div class="note">負荷試験でHTTP 500や応答遅延が発生した場合、単に性能不足と判断せず、429による制限、Podごとの制御差、DBコネクション枯渇、再試行の集中も合わせて確認すると原因を切り分けやすくなります。</div>
 </section>
 
+<section id="thread-pool01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Java・バックエンド</span><span>JAVA 01</span><span>2026.12.16</span><span>約15分</span></div>
+<h2>Javaのスレッドプールとは？ Webリクエストを処理する仕組み</h2>
+<p>Webアプリケーションは、複数の利用者から同時にリクエストを受け取ります。その処理を担当する実行単位がスレッドです。リクエストのたびにスレッドを無制限に作るのではなく、一定数のスレッドを用意して再利用する仕組みをスレッドプールと呼びます。スレッド数を適切に管理することは、Java・SpringやPayaraなどのサーバーを安定稼働させるうえで重要です。</p>
+<h3>1. スレッドとは何か</h3>
+<p>プロセスが実行中のプログラム全体の単位だとすると、スレッドはそのプロセス内で処理を進める実行経路です。Javaアプリケーションでは、複数のスレッドが同じヒープメモリ上のオブジェクトを共有しながら、それぞれの処理を進めます。一方、各スレッドは独自のスタックを持ち、メソッド呼び出しやローカル変数などを管理します。</p>
+<p>例えば、利用者Aの申込照会と利用者Bの申込照会を同時に処理する場合、サーバーは異なるスレッドで処理を並行して進められます。スレッドを使えば同時処理が可能になりますが、CPUやメモリなどの資源は有限です。</p>
+<h3>2. スレッドプールの仕組み</h3>
+<div class="code">リクエスト到着
+   ↓
+待ち行列（Queue）
+   ↓
+スレッドプール
+   ├─ Thread 1 → リクエストA
+   ├─ Thread 2 → リクエストB
+   └─ Thread 3 → リクエストC
+   ↓
+処理完了後、スレッドを再利用</div>
+<p>スレッドプールは、あらかじめ確保したスレッドを複数のタスクで使い回します。毎回スレッドを生成・破棄するコストを抑え、同時実行数を制御できます。プールの上限を超えるタスクが来た場合、設定に応じてキューで待たせたり、拒否したりします。</p>
+<h3>3. Webサーバーではどこが管理する？</h3>
+<p>Spring MVCのようなServletベースのWebアプリケーションでは、HTTPリクエストを受け付けるスレッドは、通常TomcatやPayaraなどのServletコンテナが管理します。リクエストが到着すると、コンテナのワーカースレッドがFilter、Servlet、Controllerなどを通って処理します。</p>
+<p>つまり、Controllerのメソッドを呼び出すたびに、自分で新しいスレッドを作っているわけではありません。アプリケーションサーバー側のスレッドプール設定が、同時に処理できるリクエスト数に影響します。具体的な設定名や既定値は、Payara・Tomcatなどの製品やバージョンによって異なります。</p>
+<h3>4. スレッド枯渇はなぜ起きる？</h3>
+<p>例えば、リクエストスレッドが50本しかない環境で、50件のリクエストすべてが応答の遅い外部APIを待っていると、新しいリクエストを処理するスレッドが残らなくなります。スレッド自体がCPU処理をしていなくても、外部通信やDB応答を待つ間、そのスレッドは使用中のままです。</p>
+<ul>
+<li>DB接続取得やSQL実行が長時間かかる。</li>
+<li>外部APIにタイムアウトが設定されておらず、応答を待ち続ける。</li>
+<li>ロック競合や同期処理でスレッドが待たされる。</li>
+<li>スレッドプールの上限やキュー容量が、負荷に対して適切でない。</li>
+<li>処理時間の長いタスクをリクエストスレッド上で実行している。</li>
+</ul>
+<p>この状態では、利用者から見ると画面が読み込み中のままになり、最終的にタイムアウトやエラーにつながります。CPU使用率が低いのに応答しない場合でも、スレッドがI/O待ちやロック待ちになっている可能性があります。</p>
+<h3>5. ExecutorServiceを使う場合</h3>
+<p>アプリケーション独自のバックグラウンド処理を実行するときは、JavaのExecutorServiceなどを利用できます。固定サイズのプールを作る基本例は次のとおりです。</p>
+<div class="code">ExecutorService executor =
+    Executors.newFixedThreadPool(4);
+
+executor.submit(() -> {
+    // バックグラウンドで実行する処理
+});</div>
+<p>これは基本概念を示す例です。実務では、プールのサイズだけでなく、タスクをためるキューの上限、拒否時の動作、スレッド名、終了処理も設計します。無制限にタスクをためるキューは、負荷が続いたときにメモリを圧迫する可能性があります。</p>
+<p>SpringではTaskExecutorや@Asyncを利用する構成もあります。@Asyncを使う場合も、実際にどのExecutorが使われるのか、プールサイズやキュー容量がどう設定されているかを確認します。また、非同期化したからといって処理能力が無限に増えるわけではありません。</p>
+<h3>6. スレッド数を増やせば解決する？</h3>
+<p>必ずしもそうではありません。スレッドを増やすと同時に処理できる数は増える可能性がありますが、各スレッドのスタックメモリやコンテキストスイッチの負荷も増えます。DBコネクションプールが小さいままWebスレッドだけ増やすと、多数のスレッドがDB接続待ちになるだけの場合もあります。</p>
+<p>例えば、Web側の同時処理数が100でDB接続数が20なら、DBアクセスが必要な処理の多くは接続待ちになります。Webスレッド、DB接続プール、外部APIの同時接続数、CPU数などを合わせて設計することが重要です。</p>
+<h3>7. 実務での調査・監視方法</h3>
+<ol>
+<li>APMやアクセスログで、遅延が発生しているAPIと時間帯を特定する。</li>
+<li>アプリケーションサーバーのアクティブスレッド数、最大数、待ちキューを確認する。</li>
+<li>Javaのスレッドダンプを取得し、RUNNABLE、WAITING、BLOCKEDなどの状態やスタックトレースを調べる。</li>
+<li>DBコネクションプールの使用中・待機中・最大数を確認する。</li>
+<li>外部HTTP通信、DB接続、ロック取得に適切なタイムアウトがあるか確認する。</li>
+<li>JMeterなどで段階的に負荷を上げ、スループット・応答時間・エラー率・スレッド数の変化を比較する。</li>
+</ol>
+<p>スレッドダンプは1回だけでなく、数秒間隔で複数回取得すると、同じ場所で待ち続けているスレッドを見つけやすくなります。取得には本番環境の運用ルールに従い、機密情報を含むスタックトレースの取り扱いにも注意します。</p>
+<h3>8. Kubernetesとの関係</h3>
+<p>KubernetesでPodを増やすと、アプリケーション全体の処理能力を増やせる場合があります。ただし、Podごとのスレッド数を単純に増やすだけでは、DBなど共有リソースへの負荷が先に限界に達することがあります。例えばPodを3台に増やして各Podが最大50接続を使う設定なら、DB側には最大150接続が発生し得ます。Pod数、スレッド数、DB接続数の合計を見て設計する必要があります。</p>
+<h3>今日のまとめ</h3>
+<ul>
+<li>スレッドはJavaプログラムの処理を進める実行単位。</li>
+<li>スレッドプールはスレッドを再利用し、同時実行数を制御する。</li>
+<li>ServletベースのWebアプリでは、通常コンテナがリクエストスレッドを管理する。</li>
+<li>外部APIやDBの待ち時間が長いと、スレッド枯渇につながる。</li>
+<li>スレッド数だけでなく、キュー容量・タイムアウト・DB接続数も合わせて設計する。</li>
+<li>スレッドダンプとメトリクスを組み合わせると、遅延原因を調査しやすい。</li>
+</ul>
+<div class="note">JMeterで負荷をかけたとき、CPUが高くないのに応答時間が伸びる場合は、スレッドがDB・外部API・ロックなどを待っていないか確認すると、原因を絞り込みやすくなります。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1278,6 +1348,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#thread-pool01')showArticle('thread-pool01');
 if(location.hash==='#ssrf05')showArticle('ssrf05');
 if(location.hash==='#rate-limit01')showArticle('rate-limit01');
 if(location.hash==='#db-index01')showArticle('db-index01');
