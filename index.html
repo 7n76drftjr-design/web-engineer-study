@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>18 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>19 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全18件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全19件のレッスン</div>
+<article class="lesson" data-category="web" data-date="2026-12-17"><div class="meta"><span class="pill">HTTP・キャッシュ</span><span>WEB 02</span><span class="date">2026.12.17</span><span>約15分</span></div><h3>HTTPキャッシュとは？ Cache-Control・ETagでWebを高速化する仕組み</h3><p>ブラウザやCDNがレスポンスを再利用する仕組み、Freshness・Validation、Cache-Control・ETag・304の関係、APIや個人情報を扱う画面での注意点をJava・Springの実務例で解説します。</p><a class="read" href="#http-cache02" onclick="showArticle('http-cache02')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-16"><div class="meta"><span class="pill">Java・バックエンド</span><span>JAVA 01</span><span class="date">2026.12.16</span><span>約15分</span></div><h3>Javaのスレッドプールとは？ Webリクエストを処理する仕組み</h3><p>Servletコンテナのリクエストスレッド、ExecutorService、キュー、スレッド枯渇の原因、タイムアウトや監視の考え方をSpring・Payaraの実務例で解説します。</p><a class="read" href="#thread-pool01" onclick="showArticle('thread-pool01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-15"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 05</span><span class="date">2026.12.15</span><span>約15分</span></div><h3>SSRFとは？ サーバーを踏み台にする攻撃とJava/Springでの対策</h3><p>ユーザー指定URLをサーバーが取得する機能に潜むSSRFの原因、内部ネットワークやクラウドメタデータへの影響、URL検証・送信先制限・通信制御と実務での確認方法を解説します。</p><a class="read" href="#ssrf05" onclick="showArticle('ssrf05')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-14"><div class="meta"><span class="pill">API設計・運用</span><span>API 01</span><span class="date">2026.12.14</span><span>約15分</span></div><h3>APIのレートリミットとは？ 429エラーと過負荷・不正利用への対策</h3><p>アクセス回数を制限する仕組み、HTTP 429・Retry-After、Springでの実装方針、KubernetesやAPI Gatewayでの制御、監視とセキュリティ上の注意点を解説します。</p><a class="read" href="#rate-limit01" onclick="showArticle('rate-limit01')">講座を読む →</a></article>
@@ -1319,6 +1320,87 @@ executor.submit(() -> {
 </ul>
 <div class="note">JMeterで負荷をかけたとき、CPUが高くないのに応答時間が伸びる場合は、スレッドがDB・外部API・ロックなどを待っていないか確認すると、原因を絞り込みやすくなります。</div>
 </section>
+<section id="http-cache02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">HTTP・キャッシュ</span><span>WEB 02</span><span>2026.12.17</span><span>約15分</span></div>
+<h2>HTTPキャッシュとは？ Cache-Control・ETagでWebを高速化する仕組み</h2>
+<p>HTTPキャッシュは、一度取得したレスポンスをブラウザや中継サーバーに保存し、次回以降の通信で再利用する仕組みです。毎回サーバーやDBまでアクセスしなくて済むため、表示速度の向上、通信量の削減、サーバー負荷の軽減につながります。一方、設定を誤ると更新前の情報が表示されたり、個人情報を共有キャッシュに保存してしまったりするため、仕組みと制御方法を理解する必要があります。</p>
+<h3>1. キャッシュがない場合・ある場合</h3>
+<p>例えばVueの画面が商品一覧APIを呼び出すとします。キャッシュがなければ画面を開くたびにブラウザからAPIへ通信し、Java/SpringがDBを検索してレスポンスを返します。キャッシュが有効なら、まだ利用可能な保存済みレスポンスをブラウザが使えるため、通信自体を省略できる場合があります。</p>
+<div class="code">キャッシュなし：Browser → API → Java/Spring → DB
+キャッシュあり：Browser → 保存済みレスポンスを再利用
+期限切れ：Browser → 条件付きリクエスト → Server</div>
+<p>キャッシュはブラウザだけでなく、CDN、リバースプロキシ、API Gatewayなどにも配置できます。どこに保存され、誰が再利用するかによって、設定の意味が変わります。</p>
+<h3>2. Cache-Controlで保存・再利用を制御する</h3>
+<p>サーバーはCache-Controlレスポンスヘッダーで、キャッシュ可能か、どの程度の期間新鮮とみなすかを指定します。</p>
+<div class="code">Cache-Control: public, max-age=3600
+
+Cache-Control: private, max-age=60
+
+Cache-Control: no-store</div>
+<ul>
+<li><b>max-age=3600：</b>レスポンスを受け取ってから3600秒間、新鮮なものとして再利用できる。</li>
+<li><b>public：</b>共有キャッシュにも保存可能であることを示す。</li>
+<li><b>private：</b>共有キャッシュではなく、主に利用者個人のブラウザキャッシュ向け。</li>
+<li><b>no-store：</b>キャッシュに保存しない。機密性の高いレスポンスなどで検討する。</li>
+<li><b>no-cache：</b>保存を禁止する意味ではなく、再利用前にサーバーで検証することを求める。</li>
+</ul>
+<p>特にno-cacheとno-storeは名前が似ていますが意味が異なります。no-cacheは保存自体を禁止せず、再利用時の検証を要求します。no-storeは保存しないよう指示します。</p>
+<h3>3. ETagと条件付きリクエスト</h3>
+<p>一定時間が経過した後も、保存したデータが最新なら全データを再送する必要はありません。そこで使われるのがETagです。サーバーはリソースのバージョンを表す識別子をETagとして返します。</p>
+<div class="code">HTTP/1.1 200 OK
+ETag: "app-list-v12"
+Cache-Control: private, no-cache
+
+[レスポンス本文]</div>
+<p>次回、ブラウザはIf-None-Matchに保存済みETagを指定して問い合わせます。</p>
+<div class="code">GET /api/applications
+If-None-Match: "app-list-v12"</div>
+<p>サーバー側で内容が変わっていなければ、本文を再送せず304 Not Modifiedを返せます。ブラウザは保存済みの本文を再利用します。内容が変わっていれば、新しいETagと本文を含む200 OKを返します。</p>
+<p>ETagは必ずしもファイルのハッシュである必要はなく、更新番号などを使うこともできます。重要なのは、内容が変わったときに検証子も確実に変わることです。</p>
+<h3>4. Last-ModifiedとIf-Modified-Since</h3>
+<p>ETagの代わりに、最終更新日時を使う方式もあります。サーバーがLast-Modifiedを返し、次回はIf-Modified-Sinceで問い合わせます。変更がなければ304を返します。日時の精度やサーバー間の時計差などの事情があるため、ETagの方が細かく変更を識別できるケースがあります。両方を併用する構成もあります。</p>
+<h3>5. Java・Spring APIで考える</h3>
+<p>Spring MVCではレスポンスヘッダーを設定できます。例えば公開されている更新頻度の低いマスターデータなら、要件に応じてCache-Controlを付ける設計が考えられます。</p>
+<div class="code">@GetMapping("/api/public/categories")
+public ResponseEntity<List<Category>> categories() {
+    return ResponseEntity.ok()
+        .cacheControl(CacheControl.maxAge(
+            Duration.ofMinutes(10)))
+        .body(categoryService.findAll());
+}</div>
+<p>これはヘッダー設定の概念例です。実際には更新頻度、利用者ごとの差、CDNやプロキシの有無、認証情報の扱いを踏まえて設定します。Springの静的リソース配信では、ビルド時にファイル名へハッシュを付ける方式もよく使われます。内容が変わればURLも変わるため、長期間キャッシュしやすくなります。</p>
+<h3>6. 個人情報・認証情報をキャッシュするときの注意</h3>
+<p>申込状況や顧客情報のように利用者ごとに異なるレスポンスを、public指定で共有キャッシュへ保存すると、別ユーザーに情報が渡る危険があります。認証済みAPIでは、単に高速化だけを考えてpublicや長いmax-ageを付けてはいけません。</p>
+<ul>
+<li>個人情報や機密情報は、要件に応じてCache-Control: no-storeを検討する。</li>
+<li>利用者ごとに異なるデータを共有キャッシュへ保存しない。</li>
+<li>CookieやAuthorizationヘッダーの有無と、キャッシュキーの設計を確認する。</li>
+<li>ログアウト後や権限変更後に古い画面・データが再利用されないか検証する。</li>
+<li>ブラウザキャッシュだけでなく、CDN・プロキシの設定も確認する。</li>
+</ul>
+<p>キャッシュ制御は認可の代わりにはなりません。API側では毎回適切な認証・認可を行い、キャッシュされたデータが別ユーザーへ漏れない構成にします。</p>
+<h3>7. 実務での確認方法</h3>
+<ol>
+<li>ブラウザの開発者ツールでNetworkを開き、レスポンスヘッダーのCache-Control、ETag、Last-Modifiedを確認する。</li>
+<li>同じURLを再読み込みし、通信が省略されるか、304が返るか、200で再取得されるかを確認する。</li>
+<li>レスポンス本文を更新した後、ETagなどの検証子が変わることを確認する。</li>
+<li>ログインユーザーA・Bで異なるデータを取得し、キャッシュ経由で混ざらないことを確認する。</li>
+<li>CDNやリバースプロキシを利用している場合、キャッシュキー・TTL・パージ手順を確認する。</li>
+<li>更新直後に古い情報が表示される場合、ブラウザ・CDN・アプリケーションのどの層にキャッシュがあるか切り分ける。</li>
+</ol>
+<h3>今日のまとめ</h3>
+<ul>
+<li>HTTPキャッシュはレスポンスを再利用し、表示速度とサーバー負荷を改善する。</li>
+<li>Cache-Controlで保存先や再利用期間を制御する。</li>
+<li>no-cacheは再検証を要求し、no-storeは保存を禁止する。</li>
+<li>ETagとIf-None-Matchを使うと、変更がない場合に304で本文の再送を省ける。</li>
+<li>個人情報やユーザー別APIでは共有キャッシュによる情報漏えいに注意する。</li>
+<li>ブラウザだけでなくCDN・プロキシも含めてキャッシュの場所とTTLを確認する。</li>
+</ul>
+<div class="note">APIが古い情報を返す障害では、DBやJavaの処理だけでなく、ブラウザ・CDN・リバースプロキシのキャッシュが原因になっていないかを確認すると、調査範囲を正しく絞れます。</div>
+</section>
+
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1348,6 +1430,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#http-cache02')showArticle('http-cache02');
 if(location.hash==='#thread-pool01')showArticle('thread-pool01');
 if(location.hash==='#ssrf05')showArticle('ssrf05');
 if(location.hash==='#rate-limit01')showArticle('rate-limit01');
