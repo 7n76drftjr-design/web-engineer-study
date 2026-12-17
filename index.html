@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>19 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>20 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全19件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全20件のレッスン</div>
+<article class="lesson" data-category="infra" data-date="2026-12-18"><div class="meta"><span class="pill">Kubernetes・運用</span><span>K8S 01</span><span class="date">2026.12.18</span><span>約15分</span></div><h3>Kubernetesのrequests・limitsとは？ CPU制限とOOMKilledの仕組み</h3><p>PodのCPU・メモリを予約・制限するrequestsとlimits、CPU throttling、OOMKilled、JVMヒープとの関係、kubectlや監視での調査方法をJavaアプリの実務例で解説します。</p><a class="read" href="#k8s-resources01" onclick="showArticle('k8s-resources01')">講座を読む →</a></article>
 <article class="lesson" data-category="web" data-date="2026-12-17"><div class="meta"><span class="pill">HTTP・キャッシュ</span><span>WEB 02</span><span class="date">2026.12.17</span><span>約15分</span></div><h3>HTTPキャッシュとは？ Cache-Control・ETagでWebを高速化する仕組み</h3><p>ブラウザやCDNがレスポンスを再利用する仕組み、Freshness・Validation、Cache-Control・ETag・304の関係、APIや個人情報を扱う画面での注意点をJava・Springの実務例で解説します。</p><a class="read" href="#http-cache02" onclick="showArticle('http-cache02')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-16"><div class="meta"><span class="pill">Java・バックエンド</span><span>JAVA 01</span><span class="date">2026.12.16</span><span>約15分</span></div><h3>Javaのスレッドプールとは？ Webリクエストを処理する仕組み</h3><p>Servletコンテナのリクエストスレッド、ExecutorService、キュー、スレッド枯渇の原因、タイムアウトや監視の考え方をSpring・Payaraの実務例で解説します。</p><a class="read" href="#thread-pool01" onclick="showArticle('thread-pool01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-15"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 05</span><span class="date">2026.12.15</span><span>約15分</span></div><h3>SSRFとは？ サーバーを踏み台にする攻撃とJava/Springでの対策</h3><p>ユーザー指定URLをサーバーが取得する機能に潜むSSRFの原因、内部ネットワークやクラウドメタデータへの影響、URL検証・送信先制限・通信制御と実務での確認方法を解説します。</p><a class="read" href="#ssrf05" onclick="showArticle('ssrf05')">講座を読む →</a></article>
@@ -1401,6 +1402,77 @@ public ResponseEntity<List<Category>> categories() {
 <div class="note">APIが古い情報を返す障害では、DBやJavaの処理だけでなく、ブラウザ・CDN・リバースプロキシのキャッシュが原因になっていないかを確認すると、調査範囲を正しく絞れます。</div>
 </section>
 
+<section id="k8s-resources01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Kubernetes・運用</span><span>K8S 01</span><span>2026.12.18</span><span>約15分</span></div>
+<h2>Kubernetesのrequests・limitsとは？ CPU制限とOOMKilledの仕組み</h2>
+<p>KubernetesでJavaアプリケーションを運用するとき、PodのCPUやメモリにrequestsとlimitsを設定します。これは単なる数字の指定ではありません。スケジューラーがPodの配置先を決める材料になり、コンテナが利用できる資源の上限にも関係します。設定が適切でないと、CPU throttlingによる応答遅延や、メモリ不足によるOOMKilledが発生します。</p>
+<h3>1. requestsとlimitsの役割</h3>
+<p><b>requests</b>はコンテナが必要とする資源量の目安です。Kubernetesスケジューラーは主にrequestsを使って、配置先Nodeに十分な割り当て可能資源があるか判断します。<b>limits</b>はコンテナが使用できる資源の上限です。CPUとメモリでは、上限に達したときの挙動が異なります。</p>
+<div class="code">resources:
+  requests:
+    cpu: "500m"
+    memory: "512Mi"
+  limits:
+    cpu: "1"
+    memory: "1Gi"</div>
+<p>この例ではCPU requestsは0.5コア、CPU limitは1コアです。メモリはrequestsが512MiB、limitが1GiBです。requestsは必ずその量が専用に予約されるという意味ではなく、スケジューリングと資源管理の基準になります。</p>
+<h3>2. CPUの単位とCPU throttling</h3>
+<p>KubernetesのCPUはコア数を基準に表します。1000mが1 CPU、500mが0.5 CPUです。CPU limitを設定すると、Linuxのcgroupによる制御で一定期間に利用できるCPU時間が制限されます。上限に達したコンテナは、その期間の残りでCPU実行を抑制されます。これがCPU throttlingです。</p>
+<p>CPU throttlingが起きると、処理が失敗するとは限りませんが、リクエスト処理が遅くなったり、レイテンシが不安定になったりします。CPU使用率の平均だけでは見えにくい場合があるため、throttled timeやthrottled periodsも監視対象にします。</p>
+<h3>3. メモリlimitとOOMKilled</h3>
+<p>メモリはCPUと違い、上限を超えた分を少しずつ待たせる動きにはなりません。コンテナがメモリlimitを超えると、LinuxのOOM Killerによってプロセスが終了させられることがあります。Kubernetes上ではコンテナの終了理由がOOMKilledと表示されることがあります。</p>
+<p>Javaでは、メモリlimitをJVMヒープサイズと同じにしてはいけません。JVMプロセスはヒープ以外にもMetaspace、スレッドスタック、Direct Buffer、JITコード、ネイティブライブラリなどでメモリを使用します。例えばlimitが1GiBなら、ヒープを1GiBに設定すると、ヒープ外の領域を含めた合計が上限を超える危険があります。</p>
+<div class="code"># Java起動オプションの例（値は環境に合わせて調整）
+-XX:MaxRAMPercentage=65</div>
+<p>MaxRAMPercentageなどを使う場合も、コンテナが認識するメモリ量、JDKのバージョン、実際のネイティブメモリ使用量を確認します。固定の割合をそのまま全環境に適用できるわけではありません。</p>
+<h3>4. requestsとlimitsの組み合わせ</h3>
+<ul>
+<li>requestsだけを設定：配置判断の基準はできるが、コンテナの使用量上限は別途考慮が必要。</li>
+<li>requestsとlimitsを同じ値にする：資源の予測はしやすい一方、CPUの一時的なバーストを抑える可能性がある。</li>
+<li>requestsを小さくlimitsを大きくする：余裕があるNodeでバーストできるが、Node全体が過負荷になるリスクを考える。</li>
+<li>メモリrequestsを実態より小さくする：Podが過密配置され、Nodeのメモリ圧迫や退避につながる可能性がある。</li>
+</ul>
+<p>特にメモリは、requestsを実際の通常時・ピーク時の使用量から大きく外さないことが重要です。Node全体の容量と、同じNode上に配置される他Podの使用量も考慮します。</p>
+<h3>5. Java・PayaraなどのWebアプリで起こる症状</h3>
+<p>CPU limitが小さすぎると、申込APIや帳票生成などCPUを使う処理がthrottlingされ、応答時間が延びることがあります。メモリlimitが小さすぎると、アクセス集中や大きなレスポンス生成、メモリリークなどをきっかけにコンテナがOOMKilledになる可能性があります。</p>
+<p>Podが再起動すると、一時的にそのPodへの通信が失敗したり、readiness probeが失敗してServiceの転送先から外れたりします。再起動を繰り返す場合はCrashLoopBackOffとして観測されることもあります。CrashLoopBackOff自体は原因ではなく、コンテナが繰り返し起動・終了している状態を示す表示です。</p>
+<h3>6. kubectlでの確認方法</h3>
+<div class="code"># Podの状態・再起動回数・終了理由
+kubectl get pod -n &lt;namespace&gt;
+
+# 詳細イベントやLast Stateを確認
+kubectl describe pod &lt;pod名&gt; -n &lt;namespace&gt;
+
+# コンテナの現在のログ
+kubectl logs &lt;pod名&gt; -n &lt;namespace&gt;
+
+# 前回終了したコンテナのログ
+kubectl logs &lt;pod名&gt; -n &lt;namespace&gt; --previous
+
+# 利用可能な場合、PodのCPU・メモリ使用量
+kubectl top pod -n &lt;namespace&gt;</div>
+<p>describeのLast StateにReason: OOMKilledがないか、Eventsにメモリ不足やProbe失敗がないか確認します。kubectl topは瞬間的な値の確認に便利ですが、過去のピークやCPU throttlingの詳細を調べるにはPrometheusなどのメトリクス基盤が必要です。</p>
+<h3>7. 実務での調整手順</h3>
+<ol>
+<li>本番相当の負荷試験でCPU・メモリの使用量とピークを測定する。</li>
+<li>Pod単位だけでなく、コンテナ単位・Node単位の余力も確認する。</li>
+<li>CPU throttling、OOMKilled、再起動回数、応答時間、エラー率を関連付ける。</li>
+<li>requestsを実測に基づいて設定し、スケジューリングに無理がないか確認する。</li>
+<li>limitsはアプリケーションの特性とNode全体の保護を考慮して設定する。</li>
+<li>変更後に同じ負荷条件で再試験し、性能と安定性を比較する。</li>
+</ol>
+<p>JMeterで一定のリクエスト数を流す場合、CPU使用率だけでなく、スレッドプールの待ち、DB接続待ち、GC時間、CPU throttlingを同じ時間軸で見ると原因を切り分けやすくなります。</p>
+<h3>今日のまとめ</h3>
+<ul>
+<li>requestsは主にPodの配置判断に使われ、limitsはコンテナの使用上限を定める。</li>
+<li>CPU limitに達するとthrottlingされ、処理遅延につながることがある。</li>
+<li>メモリlimitを超えるとOOMKilledになる可能性がある。</li>
+<li>Javaのメモリはヒープだけではないため、JVMヒープをコンテナlimitいっぱいに設定しない。</li>
+<li>kubectl describe、logs --previous、kubectl topと監視メトリクスを組み合わせて調査する。</li>
+</ul>
+<div class="note">Podの再起動やAPI遅延が発生したら、Javaの例外だけでなく、Kubernetesのrequests・limits、OOMKilled、CPU throttlingを確認すると、アプリケーション外側の原因を見つけられます。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1430,6 +1502,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#k8s-resources01')showArticle('k8s-resources01');
 if(location.hash==='#http-cache02')showArticle('http-cache02');
 if(location.hash==='#thread-pool01')showArticle('thread-pool01');
 if(location.hash==='#ssrf05')showArticle('ssrf05');
