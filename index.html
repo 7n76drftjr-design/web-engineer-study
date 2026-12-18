@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>20 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>21 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全20件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全21件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-19"><div class="meta"><span class="pill">データベース</span><span>DATABASE 02</span><span class="date">2026.12.19</span><span>約15分</span></div><h3>データベースのトランザクションとは？ ACID・ロック・デッドロックを理解する</h3><p>複数のSQLをひとまとまりとして扱うトランザクション、ACID特性、COMMIT・ROLLBACK、分離レベル、ロック競合とデッドロックの原因・調査方法をJava/Springの申込処理に沿って解説します。</p><a class="read" href="#db-transaction02" onclick="showArticle('db-transaction02')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-18"><div class="meta"><span class="pill">Kubernetes・運用</span><span>K8S 01</span><span class="date">2026.12.18</span><span>約15分</span></div><h3>Kubernetesのrequests・limitsとは？ CPU制限とOOMKilledの仕組み</h3><p>PodのCPU・メモリを予約・制限するrequestsとlimits、CPU throttling、OOMKilled、JVMヒープとの関係、kubectlや監視での調査方法をJavaアプリの実務例で解説します。</p><a class="read" href="#k8s-resources01" onclick="showArticle('k8s-resources01')">講座を読む →</a></article>
 <article class="lesson" data-category="web" data-date="2026-12-17"><div class="meta"><span class="pill">HTTP・キャッシュ</span><span>WEB 02</span><span class="date">2026.12.17</span><span>約15分</span></div><h3>HTTPキャッシュとは？ Cache-Control・ETagでWebを高速化する仕組み</h3><p>ブラウザやCDNがレスポンスを再利用する仕組み、Freshness・Validation、Cache-Control・ETag・304の関係、APIや個人情報を扱う画面での注意点をJava・Springの実務例で解説します。</p><a class="read" href="#http-cache02" onclick="showArticle('http-cache02')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-16"><div class="meta"><span class="pill">Java・バックエンド</span><span>JAVA 01</span><span class="date">2026.12.16</span><span>約15分</span></div><h3>Javaのスレッドプールとは？ Webリクエストを処理する仕組み</h3><p>Servletコンテナのリクエストスレッド、ExecutorService、キュー、スレッド枯渇の原因、タイムアウトや監視の考え方をSpring・Payaraの実務例で解説します。</p><a class="read" href="#thread-pool01" onclick="showArticle('thread-pool01')">講座を読む →</a></article>
@@ -1473,6 +1474,99 @@ kubectl top pod -n &lt;namespace&gt;</div>
 </ul>
 <div class="note">Podの再起動やAPI遅延が発生したら、Javaの例外だけでなく、Kubernetesのrequests・limits、OOMKilled、CPU throttlingを確認すると、アプリケーション外側の原因を見つけられます。</div>
 </section>
+<section id="db-transaction02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">データベース</span><span>DATABASE 02</span><span>2026.12.19</span><span>約15分</span></div>
+<h2>データベースのトランザクションとは？ ACID・ロック・デッドロックを理解する</h2>
+<p>Webアプリケーションでは、1回の操作で複数のSQLを実行することがあります。例えばクレジットカードの申込を受け付ける場合、申込情報を登録し、受付履歴を記録し、必要に応じて関連テーブルを更新します。この途中で一部だけ成功すると、データの整合性が崩れます。そこで使うのが<strong>トランザクション</strong>です。複数の処理をひとまとまりとして扱い、すべて成功させるか、失敗時には変更を取り消す考え方です。</p>
+<h3>1. COMMITとROLLBACK</h3>
+<p>トランザクションの開始後にSQLを実行し、最後にCOMMITすると変更が確定します。途中で問題が起きた場合はROLLBACKし、そのトランザクション内の変更を取り消します。</p>
+<div class="code">BEGIN;
+
+INSERT INTO applications (application_id, status)
+VALUES (1001, 'RECEIVED');
+
+INSERT INTO application_history (application_id, event)
+VALUES (1001, '受付');
+
+COMMIT;</div>
+<p>2つ目のINSERTでエラーになった場合、アプリケーションがROLLBACKすれば、1つ目のINSERTも確定前の変更として取り消せます。実際のSQL構文や自動コミットの扱いはDB製品・接続設定によって異なります。</p>
+<div class="note">トランザクションは「複数SQLを実行する機能」というより、「途中失敗によって不完全な状態を残さないための境界」と捉えると理解しやすくなります。</div>
+<h3>2. ACID特性</h3>
+<p>トランザクションの信頼性を説明する代表的な性質がACIDです。</p>
+<ul>
+<li><strong>Atomicity（原子性）：</strong>すべて実行するか、すべて取り消す。申込本体だけ登録され履歴が欠ける、といった中途半端な状態を防ぎます。</li>
+<li><strong>Consistency（一貫性）：</strong>制約や業務ルールを満たした状態から、満たした状態へ移る。主キー・外部キー・NOT NULL制約なども一貫性を支えます。</li>
+<li><strong>Isolation（分離性）：</strong>同時実行中のトランザクション同士が、互いの途中状態に不適切に干渉しないようにする性質です。</li>
+<li><strong>Durability（永続性）：</strong>COMMITした結果が、障害後も失われないようにする性質です。</li>
+</ul>
+<p>特にWebアプリではIsolationが性能と整合性の両方に関係します。分離を強くすると競合を防ぎやすくなる一方、ロック待ちが増える場合があります。</p>
+<h3>3. 同時アクセスで何が起こるか</h3>
+<p>例えば在庫が残り1個の商品に、利用者AとBがほぼ同時に注文したとします。両方が「在庫は1」と読み取り、それぞれ注文可能と判断してから在庫を減らすと、在庫がマイナスになるなどの競合が起こり得ます。これは典型的な同時実行制御の問題です。</p>
+<div class="code">利用者A                  利用者B
+在庫を読む（1）           在庫を読む（1）
+注文可能と判断            注文可能と判断
+在庫を1減らす             在庫を1減らす
+注文を確定                注文を確定</div>
+<p>対策の一つは、対象行をロックして更新を直列化することです。SQLではSELECT ... FOR UPDATEを使う方式があります。別の方法として、在庫数が1以上の場合だけ減算する条件付きUPDATEを実行し、更新件数が1件だった場合だけ成功と判断する方法もあります。</p>
+<div class="code">UPDATE inventory
+SET quantity = quantity - 1
+WHERE product_id = 10
+  AND quantity &gt; 0;</div>
+<p>このSQLでは、更新件数が0なら在庫不足などで更新できなかったと判断できます。読み取りと更新を別々に行うより、条件をDB側の更新処理にまとめられます。業務要件に応じて、適切なロック・制約・再試行方針を選びます。</p>
+<h3>4. 分離レベルとよくある現象</h3>
+<p>トランザクション分離レベルは、同時実行時にどのような読み取り結果を許容するかを定めます。代表的な現象は次のとおりです。</p>
+<ul>
+<li><strong>Dirty Read：</strong>別トランザクションがまだCOMMITしていない変更を読む。</li>
+<li><strong>Non-repeatable Read：</strong>同じ行を同じトランザクション内で2回読んだとき、間に別トランザクションが更新・確定したため値が変わる。</li>
+<li><strong>Phantom Read：</strong>同じ検索条件を再実行したとき、別トランザクションのINSERTなどにより該当行の集合が変わる。</li>
+</ul>
+<p>一般的なSQL標準ではREAD UNCOMMITTED、READ COMMITTED、REPEATABLE READ、SERIALIZABLEの順に分離が強くなります。ただし、実際に許される現象や実装はDB製品によって異なります。例えばPostgreSQLはMVCCを利用し、MySQLのInnoDBも独自のロック・一貫性読み取りの仕組みを持ちます。名前だけで挙動を決めつけず、利用DBの仕様を確認してください。</p>
+<h3>5. ロック待ちとデッドロック</h3>
+<p>あるトランザクションが更新対象の行をロックしている間、別のトランザクションはそのロックが解放されるまで待つことがあります。これがロック待ちです。待ち時間が長いとAPIの応答が遅くなり、接続プールやServletスレッドを占有し、サービス全体の遅延につながる可能性があります。</p>
+<p><strong>デッドロック</strong>は、複数のトランザクションがお互いのロック解放を待ち続ける状態です。</p>
+<div class="code">トランザクションA              トランザクションB
+行Xをロック                    行Yをロック
+行Yをロックしようとして待つ    行Xをロックしようとして待つ
+
+AはBのY解放を待つ
+BはAのX解放を待つ
+→ 待ちが循環する（デッドロック）</div>
+<p>DBはデッドロックを検出すると、通常はどちらか一方を失敗させて循環を解消します。アプリケーション側では例外が発生するため、トランザクション全体を安全に再実行できる設計か確認する必要があります。</p>
+<h3>6. Java・Springでのトランザクション管理</h3>
+<p>Springでは一般に@Transactionalを使い、サービス層の業務処理をトランザクション境界にします。</p>
+<div class="code">@Service
+public class ApplicationService {
+
+    @Transactional
+    public void submit(ApplicationRequest request) {
+        applicationRepository.save(toApplication(request));
+        historyRepository.save(toHistory(request));
+    }
+}</div>
+<p>この例では、通常はメソッドが正常終了するとCOMMITされ、未処理のRuntimeExceptionなどで異常終了するとROLLBACKされます。ただし、ロールバック対象となる例外のルール、checked exception、rollbackFor、例外をcatchして握りつぶした場合の挙動などを確認してください。また、Springのプロキシ方式では同じクラス内から@Transactionalメソッドを直接呼び出す自己呼び出しなどに注意が必要です。</p>
+<p>トランザクション内で外部API呼び出しや長いファイル処理を行うと、DBロックを保持する時間が長くなります。可能な限りトランザクションを短くし、外部通信のタイムアウトや再試行を含めて処理全体を設計します。DB更新と外部システム連携を完全に同一トランザクションにできない場合は、Outboxパターンや補償処理などを検討します。</p>
+<h3>7. 実務での調査ポイント</h3>
+<ol>
+<li>APIの応答時間、タイムアウト、DB接続プールの使用状況を確認し、アプリケーション全体の遅延かDB待ちかを切り分ける。</li>
+<li>DBのロック待ち・ブロッキングセッション・デッドロックログを確認する。取得方法はDB製品ごとに異なる。</li>
+<li>どのSQLがどの順序で実行されたか、トランザクション開始から終了までの時間をログやトレースで追う。</li>
+<li>同じテーブル・行を複数処理が異なる順序で更新していないか確認する。</li>
+<li>トランザクション内に外部API呼び出し、ファイルI/O、不要な待機処理が含まれていないか確認する。</li>
+<li>デッドロック時の再試行は、回数上限・待機時間・冪等性を設計し、無制限に繰り返さない。</li>
+<li>負荷試験で同時実行数を上げ、ロック待ち時間・デッドロック件数・APIレイテンシを観測する。</li>
+</ol>
+<h3>今日のまとめ</h3>
+<ul>
+<li>トランザクションは複数のDB操作をひとまとまりとして扱い、COMMITまたはROLLBACKする仕組み。</li>
+<li>ACIDは原子性・一貫性・分離性・永続性を表す。</li>
+<li>同時更新ではロックや条件付きUPDATEなどで競合を制御する。</li>
+<li>ロック待ちは遅延につながり、デッドロックは相互待ちの循環によって発生する。</li>
+<li>Springの@Transactionalは便利だが、例外ルール・プロキシ・トランザクションの長さに注意する。</li>
+<li>調査ではSQL実行順、DBロック情報、APIレイテンシ、接続プールを合わせて確認する。</li>
+</ul>
+<div class="note">申込APIがタイムアウトしたり、同時アクセス時だけ失敗したりする場合は、Javaの処理時間だけでなく、トランザクション境界・DBロック・SQLの実行順を追うと原因を絞り込めます。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1502,6 +1596,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#db-transaction02')showArticle('db-transaction02');
 if(location.hash==='#k8s-resources01')showArticle('k8s-resources01');
 if(location.hash==='#http-cache02')showArticle('http-cache02');
 if(location.hash==='#thread-pool01')showArticle('thread-pool01');
