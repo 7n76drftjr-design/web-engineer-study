@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>21 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>22 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全21件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全22件のレッスン</div>
+<article class="lesson" data-category="backend" data-date="2026-12-20"><div class="meta"><span class="pill">API設計・バックエンド</span><span>API 02</span><span class="date">2026.12.20</span><span>約15分</span></div><h3>ページネーションとは？ 大量データを安全・効率よく取得するAPI設計</h3><p>一覧APIで全件を返さず、ページ単位で取得する仕組みを解説。Offset方式とCursor方式の違い、SQL・Spring・Vueでの実装、性能・整合性・入力値検証の注意点を学びます。</p><a class="read" href="#api-pagination02" onclick="showArticle('api-pagination02')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-19"><div class="meta"><span class="pill">データベース</span><span>DATABASE 02</span><span class="date">2026.12.19</span><span>約15分</span></div><h3>データベースのトランザクションとは？ ACID・ロック・デッドロックを理解する</h3><p>複数のSQLをひとまとまりとして扱うトランザクション、ACID特性、COMMIT・ROLLBACK、分離レベル、ロック競合とデッドロックの原因・調査方法をJava/Springの申込処理に沿って解説します。</p><a class="read" href="#db-transaction02" onclick="showArticle('db-transaction02')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-18"><div class="meta"><span class="pill">Kubernetes・運用</span><span>K8S 01</span><span class="date">2026.12.18</span><span>約15分</span></div><h3>Kubernetesのrequests・limitsとは？ CPU制限とOOMKilledの仕組み</h3><p>PodのCPU・メモリを予約・制限するrequestsとlimits、CPU throttling、OOMKilled、JVMヒープとの関係、kubectlや監視での調査方法をJavaアプリの実務例で解説します。</p><a class="read" href="#k8s-resources01" onclick="showArticle('k8s-resources01')">講座を読む →</a></article>
 <article class="lesson" data-category="web" data-date="2026-12-17"><div class="meta"><span class="pill">HTTP・キャッシュ</span><span>WEB 02</span><span class="date">2026.12.17</span><span>約15分</span></div><h3>HTTPキャッシュとは？ Cache-Control・ETagでWebを高速化する仕組み</h3><p>ブラウザやCDNがレスポンスを再利用する仕組み、Freshness・Validation、Cache-Control・ETag・304の関係、APIや個人情報を扱う画面での注意点をJava・Springの実務例で解説します。</p><a class="read" href="#http-cache02" onclick="showArticle('http-cache02')">講座を読む →</a></article>
@@ -1567,6 +1568,99 @@ public class ApplicationService {
 </ul>
 <div class="note">申込APIがタイムアウトしたり、同時アクセス時だけ失敗したりする場合は、Javaの処理時間だけでなく、トランザクション境界・DBロック・SQLの実行順を追うと原因を絞り込めます。</div>
 </section>
+<section id="api-pagination02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">API設計・バックエンド</span><span>API 02</span><span>2026.12.20</span><span>約15分</span></div>
+<h2>ページネーションとは？ 大量データを安全・効率よく取得するAPI設計</h2>
+<p>申込履歴、取引一覧、検索結果など、データが増え続ける画面で全件を一度に取得すると、レスポンスが大きくなり、DB・Javaサーバー・ネットワーク・ブラウザに負荷がかかります。そこで使うのが<strong>ページネーション（Pagination）</strong>です。データを小さな単位に分け、必要な範囲だけ取得する設計です。</p>
+<h3>1. なぜ全件取得してはいけないのか</h3>
+<p>例えば申込履歴が数十万件ある利用者に対し、APIが全件をJSONで返すと、DBは大量の行を読み、Javaはオブジェクトを生成し、通信量も増えます。Vue側も大量のDOMを描画することになり、画面表示が遅くなる可能性があります。最初の画面で必要なのが最新20件なら、まず20件だけ取得する方が合理的です。</p>
+<div class="note">ページネーションは画面上の「次へ」ボタンだけの話ではありません。DB検索件数、APIレスポンスサイズ、通信量、画面描画量を制御するためのAPI設計です。</div>
+<h3>2. Offset方式（ページ番号方式）</h3>
+<p>Offset方式は、何件目から何件取得するかを指定します。例えば1ページ20件なら、1ページ目はoffset=0、2ページ目はoffset=20、3ページ目はoffset=40です。APIではpageとsizeを受け取り、内部でoffsetを計算する設計がよく使われます。</p>
+<div class="code">GET /api/applications?page=0&amp;size=20
+
+-- SQLのイメージ
+SELECT application_id, status, created_at
+FROM applications
+ORDER BY created_at DESC, application_id DESC
+LIMIT 20 OFFSET 0;</div>
+<p>page=0は先頭ページ、size=20は1ページの件数です。SQLのLIMIT・OFFSET構文はDB製品によって異なる場合があります。必ずORDER BYで並び順を固定してください。並び順が指定されていないSQLの結果順は保証されません。</p>
+<h3>3. Offset方式の注意点</h3>
+<p>大きなOFFSETでは、DBが先頭から多くの行を読み飛ばす必要があり、後ろのページほど処理が重くなることがあります。また、ページを移動している間に新しい申込が追加されると、行の位置がずれて重複や取りこぼしが起こる場合があります。</p>
+<p>例えば1ページ目を取得した後、先頭に新しいデータが挿入されてから2ページ目をOFFSET=20で取得すると、前のページで見た行が再び含まれる可能性があります。更新頻度が高い一覧や非常に大きなデータセットでは、別方式を検討します。</p>
+<h3>4. Cursor方式（キーセットページネーション）</h3>
+<p>Cursor方式は「何件目」ではなく、「前回最後に取得したデータの位置」を基準に次のデータを取得します。例えばcreated_atとapplication_idを並び順のキーにし、最後の行の値より後にあるデータを取得します。</p>
+<div class="code">-- 前ページの最後の行より古いデータを取得
+SELECT application_id, status, created_at
+FROM applications
+WHERE
+  created_at &lt; :lastCreatedAt
+  OR (
+    created_at = :lastCreatedAt
+    AND application_id &lt; :lastApplicationId
+  )
+ORDER BY created_at DESC, application_id DESC
+LIMIT 20;</div>
+<p>created_atだけでは同じ時刻の行が複数存在する可能性があります。そのため、application_idのような一意な補助キーを加え、順序が一意になるようにします。Cursorにはこの最後の行のキー情報を含め、次のAPI呼び出しで渡します。</p>
+<p>Cursor方式は深いページでもOFFSETのように大量の行を読み飛ばさずに済むため、大規模・高頻度更新の一覧に向いています。一方、任意のページ番号へ直接移動しにくく、カーソルの生成・検証や検索条件との整合性を設計する必要があります。</p>
+<h3>5. Spring・JavaでのAPI設計</h3>
+<p>Spring Dataを利用する場合、Pageableを受け取る方法があります。Pageは総件数などの情報を含み、Sliceは次ページが存在するかを中心に扱います。総件数のCOUNTクエリが重い場合は、要件に応じてSliceなどを検討します。</p>
+<div class="code">@GetMapping("/api/applications")
+public Page&lt;ApplicationDto&gt; list(
+        @PageableDefault(size = 20) Pageable pageable) {
+    return applicationService.findApplications(pageable);
+}</div>
+<p>これは概念を示す例です。実際には利用者の権限に応じた検索条件を必ず適用し、認可された申込だけを返す必要があります。pageやsizeをクライアントの値のまま無制限に受け入れず、最大件数を設定してください。例えばsizeの上限を100件にするなど、システムの負荷と画面要件に合わせて制限します。</p>
+<h3>6. Vue側ではどう使うか</h3>
+<p>Vueでは現在のページ番号・取得件数・総ページ数などを状態として保持し、ページ移動時にAPIを再呼び出しします。検索条件が変わったら、通常はページを先頭に戻します。</p>
+<div class="code">const page = ref(0);
+const size = 20;
+const items = ref([]);
+const totalPages = ref(0);
+
+async function loadApplications() {
+  const response = await axios.get('/api/applications', {
+    params: { page: page.value, size }
+  });
+  items.value = response.data.content;
+  totalPages.value = response.data.totalPages;
+}
+
+async function nextPage() {
+  if (page.value + 1 &lt; totalPages.value) {
+    page.value++;
+    await loadApplications();
+  }
+}</div>
+<p>実際の画面では通信中の二重操作を防ぐloading状態、APIエラー時の表示、検索条件変更時のpageリセットも実装します。連続クリックで古いリクエストのレスポンスが後から届く場合は、リクエストのキャンセルやリクエスト識別によって古い結果で画面が上書きされないようにします。</p>
+<h3>7. セキュリティ・性能上の注意点</h3>
+<ul>
+<li><strong>sizeの上限：</strong>size=100000などの巨大な値を許すと、DB・メモリ・通信に負荷をかけられます。サーバー側で上限を強制します。</li>
+<li><strong>認可：</strong>ページ番号や検索条件を変えて他人のデータにアクセスできないよう、利用者・組織単位の認可条件をサーバー側で必ず適用します。</li>
+<li><strong>SQLの安全性：</strong>検索条件はプレースホルダーやORMのパラメータバインドを利用します。ORDER BYの列名や方向を動的に組み立てる場合、許可リストで選択肢を限定します。</li>
+<li><strong>安定したソート：</strong>同じ値があり得るソート列だけでなく、一意キーを追加して順序を決定します。</li>
+<li><strong>インデックス：</strong>WHERE条件とORDER BYに合うインデックスを検討し、実行計画で確認します。</li>
+<li><strong>Cursorの改ざん：</strong>クライアントに返すカーソルに内部情報を含める場合は、必要最小限にし、改ざん検知や署名を検討します。カーソル自体を認可の代わりにしてはいけません。</li>
+</ul>
+<h3>8. 実務での選び方・調査方法</h3>
+<ul>
+<li>管理画面などで件数が比較的少なく、ページ番号・総ページ数が必要ならOffset方式が扱いやすい。</li>
+<li>大量データを時系列で順に読み進める画面や、更新頻度が高い一覧ではCursor方式が有力。</li>
+<li>遅い場合はAPI応答時間だけでなく、SQL実行時間、COUNTクエリ、実行計画、インデックス、レスポンスサイズを確認する。</li>
+<li>負荷試験では先頭ページだけでなく、深いページ、size上限、検索条件ありのケースも測定する。</li>
+<li>同時にデータが追加・削除される状況で、重複・欠落が許容されるかを業務要件として確認する。</li>
+</ul>
+<h3>今日のまとめ</h3>
+<ul>
+<li>ページネーションは大量データを小分けに取得し、DB・API・画面の負荷を抑える設計。</li>
+<li>Offset方式はページ番号で指定しやすいが、深いページや更新中の一覧で課題がある。</li>
+<li>Cursor方式は前回の位置を基準に取得し、大規模データに向くが任意ページ移動には不向き。</li>
+<li>ORDER BYの安定化、size上限、認可条件、SQLパラメータ化が重要。</li>
+<li>SpringのPage・SliceやVueのページ状態を、画面要件とデータ量に合わせて選ぶ。</li>
+</ul>
+<div class="note">一覧APIが遅いときは、単にJava側の処理を速くするのではなく、全件取得していないか、OFFSETが大きすぎないか、COUNTやORDER BYに適切なインデックスがあるかを確認しましょう。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1596,6 +1690,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#api-pagination02')showArticle('api-pagination02');
 if(location.hash==='#db-transaction02')showArticle('db-transaction02');
 if(location.hash==='#k8s-resources01')showArticle('k8s-resources01');
 if(location.hash==='#http-cache02')showArticle('http-cache02');
