@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>22 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>23 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全22件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全23件のレッスン</div>
+<article class="lesson" data-category="security" data-date="2026-12-21"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 06</span><span class="date">2026.12.21</span><span>約15分</span></div><h3>パストラバーサルとは？ ファイル読み取り攻撃とJavaでの防御</h3><p>ファイル名やパスの入力を悪用し、公開対象外のファイルを読み取られる脆弱性を解説。発生原因、攻撃の考え方、Javaでの正規化・許可リスト・権限分離、確認方法を学びます。</p><a class="read" href="#path-traversal06" onclick="showArticle('path-traversal06')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-20"><div class="meta"><span class="pill">API設計・バックエンド</span><span>API 02</span><span class="date">2026.12.20</span><span>約15分</span></div><h3>ページネーションとは？ 大量データを安全・効率よく取得するAPI設計</h3><p>一覧APIで全件を返さず、ページ単位で取得する仕組みを解説。Offset方式とCursor方式の違い、SQL・Spring・Vueでの実装、性能・整合性・入力値検証の注意点を学びます。</p><a class="read" href="#api-pagination02" onclick="showArticle('api-pagination02')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-19"><div class="meta"><span class="pill">データベース</span><span>DATABASE 02</span><span class="date">2026.12.19</span><span>約15分</span></div><h3>データベースのトランザクションとは？ ACID・ロック・デッドロックを理解する</h3><p>複数のSQLをひとまとまりとして扱うトランザクション、ACID特性、COMMIT・ROLLBACK、分離レベル、ロック競合とデッドロックの原因・調査方法をJava/Springの申込処理に沿って解説します。</p><a class="read" href="#db-transaction02" onclick="showArticle('db-transaction02')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-18"><div class="meta"><span class="pill">Kubernetes・運用</span><span>K8S 01</span><span class="date">2026.12.18</span><span>約15分</span></div><h3>Kubernetesのrequests・limitsとは？ CPU制限とOOMKilledの仕組み</h3><p>PodのCPU・メモリを予約・制限するrequestsとlimits、CPU throttling、OOMKilled、JVMヒープとの関係、kubectlや監視での調査方法をJavaアプリの実務例で解説します。</p><a class="read" href="#k8s-resources01" onclick="showArticle('k8s-resources01')">講座を読む →</a></article>
@@ -1661,6 +1662,76 @@ async function nextPage() {
 </ul>
 <div class="note">一覧APIが遅いときは、単にJava側の処理を速くするのではなく、全件取得していないか、OFFSETが大きすぎないか、COUNTやORDER BYに適切なインデックスがあるかを確認しましょう。</div>
 </section>
+<section id="path-traversal06" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 06</span><span>2026.12.21</span><span>約15分</span></div>
+<h2>パストラバーサルとは？ ファイル読み取り攻撃とJavaでの防御</h2>
+<p>パストラバーサル（Path Traversal）は、ファイルを扱うWebアプリケーションで、利用者から受け取ったファイル名やパスを十分に検証せず使うことで、意図したディレクトリの外にアクセスされる脆弱性です。例えば「本人がダウンロードできる申込書だけを返す」機能が、入力値をそのままファイルパスに連結していると、アプリケーションが読み取れる別のファイルに到達される可能性があります。</p>
+<div class="note">本質は「../という文字列が危険」というだけではありません。利用者が指定できる値によって、サーバーがアクセスするファイルの範囲を制御できてしまうことが問題です。</div>
+<h3>1. どのように発生するのか</h3>
+<p>例えば、次のようなダウンロード処理を考えます。アプリケーションは申込書を <code>/srv/app/files</code> 配下から取得するつもりです。</p>
+<div class="code">String name = request.getParameter("file");
+Path path = Paths.get("/srv/app/files", name);
+return Files.readAllBytes(path);</div>
+<p>この実装では、入力値が本当に許可されたファイル名か、最終的なパスが許可ディレクトリ内に収まるかを確認していません。攻撃者が親ディレクトリへ移動する表現などを含めると、意図しないファイルを指す可能性があります。OS、パス区切り文字、URLデコードの回数、アプリケーションの実装によって挙動は異なるため、単純な文字列置換だけでは防げません。</p>
+<h3>2. 何が危険なのか</h3>
+<ul>
+<li><strong>機密情報の漏えい：</strong>設定ファイル、ログ、バックアップ、アプリケーションの内部ファイルなど、プロセス権限で読める情報が漏れる可能性があります。</li>
+<li><strong>認証情報の漏えい：</strong>設定ファイル等に秘密情報が平文で保存されていれば、DB接続情報やAPIキーの漏えいにつながることがあります。</li>
+<li><strong>情報収集：</strong>内部構成やファイル配置が分かり、別の攻撃の足掛かりになる場合があります。</li>
+<li><strong>ファイル操作への発展：</strong>アップロードや削除などの機能と組み合わさると、意図しない場所への書き込み・削除につながる場合があります。</li>
+</ul>
+<p>実際に何が可能かは、Webアプリケーションを実行するOSユーザーの権限、コンテナのマウント、ファイル権限、対象機能が読み取りか書き込みかによって変わります。</p>
+<h3>3. Javaでの基本対策：正規化して許可ディレクトリ内か確認する</h3>
+<p>パスを組み立てた後に正規化し、許可する基準ディレクトリを絶対パスとして正規化したうえで、その配下にあることを確認します。</p>
+<div class="code">Path base = Paths.get("/srv/app/files")
+                  .toAbsolutePath()
+                  .normalize();
+
+Path target = base.resolve(fileName).normalize();
+
+if (!target.startsWith(base)) {
+    throw new AccessDeniedException("Invalid file path");
+}
+
+if (!Files.isRegularFile(target)) {
+    throw new NoSuchFileException("File not found");
+}
+
+byte[] content = Files.readAllBytes(target);</div>
+<p><code>normalize()</code>は <code>.</code> や <code>..</code> などを整理し、<code>startsWith(base)</code>で正規化後のパスが基準ディレクトリ配下かを確認します。文字列の <code>startsWith</code> ではなくPathのメソッドを使い、パス要素として比較することが重要です。</p>
+<p>ただし、この例だけで全ての状況を防げるわけではありません。シンボリックリンクが許可ディレクトリの外を指す場合や、検査後にファイルが差し替えられる競合（TOCTOU）があり得ます。可能なら、利用者からパスそのものを受け取らず、DB上のファイルIDを受け取ってサーバー側で保存先を決める設計を優先します。</p>
+<h3>4. さらに安全にする設計</h3>
+<ul>
+<li><strong>ファイルID方式：</strong>クライアントはファイル名・パスではなくランダムなIDを送信し、サーバーはDBから所有者・保存先・公開可否を解決する。</li>
+<li><strong>許可リスト：</strong>必要なファイル名や拡張子、ファイル種別だけを許可する。拡張子だけで安全性を判断しない。</li>
+<li><strong>保存場所の分離：</strong>公開ファイルと秘密ファイルを別ディレクトリ・別ストレージに分け、Web公開ディレクトリの外に秘密ファイルを置く。</li>
+<li><strong>最小権限：</strong>Payara等のJavaプロセスが、アプリケーションに不要なOSファイルを読めないようにする。</li>
+<li><strong>認可：</strong>パスが正しくても、その利用者が対象ファイルを閲覧できるかをサーバー側で毎回確認する。</li>
+<li><strong>安全なエラー：</strong>ファイルの実パスやOS内部情報をレスポンスに含めず、詳細はアクセス制御されたログに記録する。</li>
+</ul>
+<h3>5. Spring・Vueの実務で考える</h3>
+<p>Vueの画面でファイル名を隠したり、選択肢を制限したりするだけでは防御になりません。ブラウザの通信は利用者が自由に変更できるため、Java側で入力値とアクセス権を検証します。</p>
+<p>例えば <code>GET /api/applications/{applicationId}/documents/{documentId}</code> のようなAPIなら、サーバー側でログイン利用者がその申込を閲覧できるか、文書IDがその申込に紐づくか、文書がダウンロード可能な状態かを確認します。IDを推測困難にするだけでは認可対策になりません。</p>
+<h3>6. 確認・調査方法</h3>
+<ol>
+<li>ファイルを開く・ダウンロードする・削除する・保存する機能を洗い出し、クライアント入力がパスに使われていないかコードを追う。</li>
+<li><code>Paths.get</code>、<code>resolve</code>、<code>File</code>、<code>Files.readAllBytes</code>、<code>Files.copy</code>などの利用箇所を検索する。</li>
+<li>許可ディレクトリ外を指す入力、区切り文字やエンコード差異、存在しないファイル、シンボリックリンクを含むテストを、許可された検証環境で行う。</li>
+<li>異なる利用者のファイルIDを指定しても取得できないことを確認し、認可のテストも行う。</li>
+<li>コンテナ・Pod内の実行ユーザー、ボリュームマウント、ファイル権限を確認し、アプリケーションが読める範囲を最小化する。</li>
+<li>レスポンスに絶対パスやスタックトレースが出ていないか、ログに秘密情報が記録されていないかを確認する。</li>
+</ol>
+<h3>今日のまとめ</h3>
+<ul>
+<li>パストラバーサルは、入力値を通じて意図した範囲外のファイルへアクセスされる脆弱性。</li>
+<li>文字列置換だけに頼らず、サーバー側でパスを正規化し、許可範囲を検証する。</li>
+<li>ファイルID方式・許可リスト・保存場所の分離・最小権限を組み合わせる。</li>
+<li>パスの検証と、利用者がそのファイルを閲覧できるかという認可は別々に確認する。</li>
+<li>Vueの画面制御ではなく、Java/API・OS・コンテナの各層で防御する。</li>
+</ul>
+<div class="note">ファイルダウンロード機能を調査するときは、入力値から最終的なPathがどう作られ、Javaプロセスの権限でどこまでアクセスできるかを追跡することが重要です。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1690,6 +1761,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#path-traversal06')showArticle('path-traversal06');
 if(location.hash==='#api-pagination02')showArticle('api-pagination02');
 if(location.hash==='#db-transaction02')showArticle('db-transaction02');
 if(location.hash==='#k8s-resources01')showArticle('k8s-resources01');
