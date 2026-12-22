@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>24 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>25 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全24件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全25件のレッスン</div>
+<article class="lesson" data-category="security" data-date="2026-12-23"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 07</span><span class="date">2026.12.23</span><span>約15分</span></div><h3>SSRFとは？ サーバーを踏み台にする攻撃とJava/Springでの対策</h3><p>ユーザー指定URLをサーバーが取得する機能に潜むSSRFを解説。内部ネットワーク・クラウドメタデータへの影響、送信先制限、DNS Rebinding、リダイレクト対策、Javaでの実装方針と確認方法を学びます。</p><a class="read" href="#ssrf07" onclick="showArticle('ssrf07')">講座を読む →</a></article>
 <article class="lesson" data-category="web" data-date="2026-12-22"><div class="meta"><span class="pill">HTTPS・ネットワーク</span><span>WEB 03</span><span class="date">2026.12.22</span><span>約15分</span></div><h3>HTTPSのTLSハンドシェイクとは？ 暗号化通信が始まるまで</h3><p>ブラウザとJava APIの間で証明書を検証し、暗号鍵を安全に共有する流れを解説。TLS 1.2・1.3、証明書、SNI、ALPN、障害調査のポイントを整理します。</p><a class="read" href="#tls-handshake01" onclick="showArticle('tls-handshake01')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-21"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 06</span><span class="date">2026.12.21</span><span>約15分</span></div><h3>パストラバーサルとは？ ファイル読み取り攻撃とJavaでの防御</h3><p>ファイル名やパスの入力を悪用し、公開対象外のファイルを読み取られる脆弱性を解説。発生原因、攻撃の考え方、Javaでの正規化・許可リスト・権限分離、確認方法を学びます。</p><a class="read" href="#path-traversal06" onclick="showArticle('path-traversal06')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-20"><div class="meta"><span class="pill">API設計・バックエンド</span><span>API 02</span><span class="date">2026.12.20</span><span>約15分</span></div><h3>ページネーションとは？ 大量データを安全・効率よく取得するAPI設計</h3><p>一覧APIで全件を返さず、ページ単位で取得する仕組みを解説。Offset方式とCursor方式の違い、SQL・Spring・Vueでの実装、性能・整合性・入力値検証の注意点を学びます。</p><a class="read" href="#api-pagination02" onclick="showArticle('api-pagination02')">講座を読む →</a></article>
@@ -1797,6 +1798,73 @@ Payara / Java API</div>
 <div class="note">「HTTPSなのに接続できない」ときは、Javaの処理に入る前のTLSハンドシェイクで失敗していないかを切り分けましょう。ブラウザ・ロードバランサー・Nginx・PayaraのどこがTLSを担当しているかを把握すると調査が速くなります。</div>
 </section>
 
+<section id="ssrf07" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 07</span><span>2026.12.23</span><span>約15分</span></div>
+<h2>SSRFとは？ サーバーを踏み台にする攻撃とJava/Springでの対策</h2>
+<p>SSRF（Server-Side Request Forgery／サーバーサイドリクエストフォージェリ）は、利用者が指定した接続先などをもとにサーバーがHTTPリクエストを送る機能を悪用し、本来アクセスさせるべきでない内部システムやクラウドのメタデータサービスへ、サーバー自身からアクセスさせる脆弱性です。</p>
+<div class="note">重要なのは「ブラウザがどこへ接続するか」ではなく、「Javaサーバーが利用者の入力を使って、どこへ通信するか」です。</div>
+<h3>1. どんな機能が危険になるのか</h3>
+<p>例えば、プロフィール画像をURLから取り込む機能、外部サイトのプレビュー、URLからPDFを生成する機能、Webhookの送信先登録などです。サーバーが入力URLへアクセスする設計では、その接続先を利用者が制御できないか確認する必要があります。</p>
+<div class="code">String imageUrl = request.getParameter("url");
+URL url = new URL(imageUrl);
+try (InputStream in = url.openStream()) {
+    // 取得した画像を保存する
+}</div>
+<p>この例は、入力値を検証せずにサーバーからURLへ接続しています。攻撃者が外部サイトではなく内部向けの宛先を指定すると、アプリケーションのネットワーク権限で内部サービスへ到達される可能性があります。</p>
+<h3>2. 何が起きるのか</h3>
+<ul>
+<li><strong>内部サービスへのアクセス：</strong>社内API、管理画面、監視システムなど、インターネットから直接到達できないサービスにサーバー経由で接続される可能性があります。</li>
+<li><strong>クラウド認証情報への接近：</strong>クラウドのインスタンスメタデータサービスが不適切に保護されている場合、認証情報などを取得される危険があります。</li>
+<li><strong>内部構成の漏えい：</strong>応答内容や応答時間の差から、内部ネットワークやサービスの存在を推測される場合があります。</li>
+<li><strong>内部サービスへの不正操作：</strong>サーバーが高い権限で内部APIを呼べる場合、情報取得だけでなく状態変更につながることがあります。</li>
+</ul>
+<p>影響は、サーバーのネットワーク経路、実行権限、接続先サービスの認証・認可、レスポンスの扱いによって変わります。</p>
+<h3>3. 最も有効な設計：任意URLを受け取らない</h3>
+<p>可能なら、利用者から完全なURLを受け取る設計を避けます。例えば連携先を選択するだけでよいなら、サーバー側で管理した連携先IDを受け取り、登録済みの接続先へだけ通信します。</p>
+<div class="code">GET /api/integrations/partner-a/preview</div>
+<p>サーバー側で <code>partner-a</code> を許可リストと照合し、接続先ホスト・ポート・パスをサーバー設定から組み立てます。利用者が指定した任意のホストへは接続しません。</p>
+<h3>4. やむを得ず外部URLへ接続する場合</h3>
+<ul>
+<li><strong>送信先を許可リスト化：</strong>業務上必要なホスト名を完全一致で許可し、部分一致や単純な末尾一致に頼らない。</li>
+<li><strong>スキーム・ポートを限定：</strong>通常はHTTPSだけにするなど、必要なプロトコルとポート以外を拒否する。</li>
+<li><strong>IPアドレスも検査：</strong>DNS解決後のIPv4・IPv6アドレスを確認し、loopback、link-local、private、multicast、その他の特殊用途アドレスを拒否する。社内サービスを許可する場合は必要な範囲だけを明示する。</li>
+<li><strong>DNS Rebindingに注意：</strong>検査時に解決したIPと実際の接続時のIPが異ならないよう、検証済みアドレスへの接続を強制する。検査後にHTTPクライアントが再度DNS解決するだけでは不十分。</li>
+<li><strong>リダイレクトを無効化：</strong>許可された公開ホストから内部IPへのリダイレクトで制限を回避されないよう、自動追従を無効にする。業務上必要な場合は各遷移先を同じ基準で再検証する。</li>
+<li><strong>タイムアウト・応答サイズを制限：</strong>接続時間、読み取り時間、最大レスポンスサイズを設定し、リソース枯渇を防ぐ。</li>
+<li><strong>ネットワークでも遮断：</strong>Podやサーバーから不要な内部ネットワーク・メタデータ宛てへの通信をファイアウォールやNetworkPolicy等で制限する。</li>
+</ul>
+<p>URLはパーサーごとに解釈が異なる場合があります。文字列の正規表現だけで安全性を判断せず、信頼できるURLライブラリを使い、曖昧な入力は拒否します。ホスト名の許可リストと、接続先IPの検証・接続時の固定を組み合わせます。</p>
+<h3>5. Java・Springでの実装方針</h3>
+<p>Javaでは <code>RestClient</code>、<code>WebClient</code>、Apache HttpClientなどを利用できますが、HTTPクライアントを変更するだけでSSRF対策が完了するわけではありません。接続先ポリシーをHTTPクライアントの接続処理に組み込み、DNS解決後のアドレス検査、検証済みIPへの接続、TLSのホスト名検証維持、リダイレクト制御を一貫して行います。</p>
+<div class="note">IPアドレスへ直接接続する実装でも、TLS証明書検証やSNIに使うホスト名を失ってはいけません。検証済みIPへ接続しつつ、元の許可済みホスト名でHostヘッダー・SNI・証明書検証を行う設計が必要です。</div>
+<p>単純な <code>InetAddress.getByName()</code> で一度IPを調べるだけでは、接続時に再解決される可能性があります。HTTPクライアントのDNSリゾルバーや接続先解決の仕組みを利用し、検査した宛先と実際の接続先を一致させてください。IPv4だけでなくIPv6も対象にします。</p>
+<h3>6. AWS・Kubernetesでの追加防御</h3>
+<ul>
+<li><strong>AWS：</strong>EC2を利用する場合、IMDSv2を必須化し、不要なインスタンスメタデータアクセスを抑制する。これは多層防御であり、アプリケーション側の送信先制御の代替ではありません。</li>
+<li><strong>Kubernetes：</strong>NetworkPolicy等でPodから到達できる宛先を必要最小限にする。クラスタやCNIの実際のポリシー適用状況も確認する。</li>
+<li><strong>実行権限：</strong>アプリケーションに不要なクラウド権限や内部API権限を与えない。</li>
+<li><strong>監視：</strong>想定外の宛先、拒否された接続、異常な応答サイズやタイムアウトを記録・監視する。URLに認証情報や秘密情報が含まれる場合はログへ出さない。</li>
+</ul>
+<h3>7. 実務での確認方法</h3>
+<ol>
+<li>URLを受け取ってサーバーから通信する機能を洗い出す。画像取得、プレビュー、PDF変換、Webhook、外部API連携などが対象。</li>
+<li>入力URLがどのHTTPクライアントに渡り、DNS解決・接続・リダイレクトがどこで行われるかコードを追う。</li>
+<li>許可されたテスト環境で、許可外ホスト、localhost、プライベート・link-localアドレス、IPv6、リダイレクト先が拒否されることを確認する。</li>
+<li>DNS応答が変化した場合でも、検証していないIPへ接続しないことを確認する。</li>
+<li>接続タイムアウト、応答サイズ上限、エラー時のリソース解放を確認する。</li>
+<li>PodのNetworkPolicy、クラウドのメタデータ設定、IAM権限、内部サービス側の認証・認可を確認する。</li>
+</ol>
+<h3>今日のまとめ</h3>
+<ul>
+<li>SSRFは、サーバーに意図しない宛先へ通信させる脆弱性。</li>
+<li>任意URLを受け取らず、連携先IDなどからサーバー側で接続先を決める設計が第一候補。</li>
+<li>必要な場合はホスト許可リスト、DNS解決後のIP検証、接続先固定、リダイレクト制御を組み合わせる。</li>
+<li>AWSのIMDSv2やKubernetesのNetworkPolicyは重要な多層防御。</li>
+<li>Javaのコードだけでなく、Pod・クラウド・ネットワークの出口制御まで確認する。</li>
+</ul>
+<div class="note">「サーバーがURLを取得する機能」はSSRFの入口になり得ます。入力検証だけで終わらせず、実際にサーバーが接続できるネットワーク範囲を最小化することが重要です。</div>
+</section>
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -1826,6 +1894,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#ssrf07')showArticle('ssrf07');
 if(location.hash==='#tls-handshake01')showArticle('tls-handshake01');
 if(location.hash==='#path-traversal06')showArticle('path-traversal06');
 if(location.hash==='#api-pagination02')showArticle('api-pagination02');
