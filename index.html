@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>28 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>29 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全28件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-27">2026年12月27日</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全29件のレッスン</div>
+<article class="lesson" data-category="infra" data-date="2026-12-27"><div class="meta"><span class="pill">監視・ログ</span><span>OBSERVABILITY 01</span><span class="date">2026.12.27</span><span>約15分</span></div><h3>分散トレーシングとは？ 複数のAPIをまたぐ障害調査</h3><p>Trace ID・Span ID、OpenTelemetry、Java・Nginx・Kubernetesをまたぐ遅延の切り分けを学びます。</p><a class="read" href="#distributed-tracing01" onclick="showArticle('distributed-tracing01')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-26"><div class="meta"><span class="pill">データベース・Java</span><span>DATABASE 03</span><span class="date">2026.12.26</span><span>約15分</span></div><h3>DB接続プールとは？ Java APIの接続枯渇と性能調査</h3><p>Connection Poolの仕組み、JDBC・HikariCP・Payara、接続待ち、KubernetesのPod数とDB接続上限、JMeter・Grafanaでの調査を解説します。</p><a class="read" href="#db-connection-pool03" onclick="showArticle('db-connection-pool03')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-25"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 09</span><span class="date">2026.12.25</span><span>約15分</span></div><h3>XSS（クロスサイトスクリプティング）とは？ Vue・Javaで防ぐ出力処理</h3><p>入力値がブラウザでHTMLやJavaScriptとして実行されるXSSを解説。Stored・Reflected・DOM-basedの違い、Vueのv-html、Java側の出力エスケープ、HTMLサニタイズ、CSP、実務での確認方法を学びます。</p><a class="read" href="#xss09" onclick="showArticle('xss09')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-24"><div class="meta"><span class="pill">認証・認可</span><span>SECURITY 08</span><span class="date">2026.12.24</span><span>約15分</span></div><h3>認可不備とは？ Spring Securityで防ぐIDOR・権限チェック漏れ</h3><p>ログイン済みでも他人の申込情報を見られてしまう認可不備を解説。認証と認可の違い、IDOR、URL・API単位とデータ単位の認可、Spring Securityのメソッド認可、テスト・ログの確認方法を学びます。</p><a class="read" href="#authorization08" onclick="showArticle('authorization08')">講座を読む →</a></article>
@@ -2008,6 +2009,34 @@ spring.datasource.hikari.connection-timeout=3000</div>
 <h3>今日のまとめ</h3><p>接続プールはDB接続を再利用する仕組み。接続を確実に返却し、SQLの遅延と接続取得待ちを分けて調査する。Pod数とDB接続上限を合わせて設計することが重要だ。</p>
 </section>
 
+<section id="distributed-tracing01" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">監視・ログ</span><span>OBSERVABILITY 01</span><span>2026.12.27</span><span>約15分</span></div>
+<h2>分散トレーシングとは？ 複数のAPIをまたぐ障害調査</h2>
+<p>Distributed Tracing（ディストリビューテッド・トレーシング）は分散した処理を追跡する仕組みだ。Distributedは分散された、Tracingは追跡を意味する。申込APIが遅いとき、Java自身が遅いのか、DBや外部審査APIを待っているのかを一つのリクエスト単位で調べられる。</p>
+<h3>1. ログ・メトリクス・トレース</h3><p>ログは個々の出来事、メトリクスはCPUや応答時間などの集計値、トレースは一連の処理の経路と所要時間を記録する。Grafanaでp95応答時間が悪化したことを発見し、トレースで遅い処理を特定し、ログで例外の詳細を確認するという使い分けができる。</p>
+<h3>2. Trace IDとSpan ID</h3><p>Trace（トレース）は一連の処理全体、Span（スパン）はその中の個別処理区間だ。同じトレースの各スパンはTrace IDを共有し、個別のSpan IDと親スパンの情報で関係を表す。</p>
+<div class="code">申込API全体       0 ───────────────── 900ms
+  DB検索         20 ─ 100ms
+  外部審査API   110 ─────────── 810ms
+  DB登録        820 ─ 870ms</div>
+<p>これは説明用の架空データだ。外部審査APIが700msを占めていることが分かる。並列処理ではスパンが重なるため、各時間の単純合計は全体時間と一致しない。</p>
+<h3>3. サービス間でIDを引き継ぐ</h3><p>W3C Trace ContextではHTTPのtraceparentヘッダーを使ってコンテキストを伝える。形式はversion、trace-id、parent-id、trace-flagsの順だ。受信サービスはコンテキストを抽出し、新しいスパンを作り、次の通信に伝える。各サービスが別々のTrace IDを発行すると経路が分断される。</p>
+<h3>4. Javaでの導入</h3><p>OpenTelemetry（オープンテレメトリー）はテレメトリーを収集・送信するための標準的な仕組みだ。Java Agentによる自動計装を利用する例を示す。AgentとCollectorを用意し、対応バージョンや計装対象を確認する。</p>
+<div class="code">export OTEL_SERVICE_NAME=application-api
+export OTEL_TRACES_EXPORTER=otlp
+export OTEL_EXPORTER_OTLP_PROTOCOL=http/protobuf
+export OTEL_EXPORTER_OTLP_ENDPOINT=http://otel-collector:4318
+export OTEL_METRICS_EXPORTER=none
+export OTEL_LOGS_EXPORTER=none
+java -javaagent:/opt/otel/opentelemetry-javaagent.jar -jar app.jar</div>
+<p>Spring Bootの起動例だ。PayaraではJVM起動オプションにAgentを追加する方法がある。WAR自体をjava -jarで実行するわけではない。HTTPクライアントやJDBCの対応状況、非同期処理でのコンテキスト伝播も確認する。Vue側の計装は別途必要であり、ブラウザから別オリジンへヘッダーを送る場合はCORS設定にも注意する。</p>
+<h3>5. Kubernetesと監視基盤</h3><p>各PodのAgentからOpenTelemetry Collectorへデータを送り、TempoやJaegerなどのバックエンドへ転送する。AWSでも対応するCollectorや監視サービスを利用できる。Collectorのキューや送信失敗も監視し、計装によるCPU・メモリ負荷を測る。Nginxがトレースヘッダーを破棄していないかも確認する。</p>
+<h3>6. 実務での調査</h3><p>JMeterで申込シナリオを実行し、Grafanaでp95やエラー率の悪化時刻を確認する。遅いトレースを選び、DBスパン、外部HTTPスパン、アプリ内部処理を比較する。DBが遅い場合はSQLやロック、接続取得待ちも別途調べる。外部APIが遅い場合は接続・読み取りタイムアウトや相手側の処理を確認する。ログにTrace IDを付与すると関連ログを検索しやすい。</p>
+<h3>7. セキュリティとサンプリング</h3><p>トレース属性にカード番号、アクセストークン、セッションID、申込本文を記録しない。SQLやURLの属性にも秘密情報が含まれないよう設定する。外部からのTrace IDは認証・認可に使わず、信頼境界で伝播方針を定める。全件収集はコストが増えるためサンプリングを検討するが、低い収集率では障害トレースを取り逃す可能性がある。エラーや遅延を優先するテールサンプリングも選択肢だ。</p>
+<h3>今日のまとめ</h3><p>メトリクスで異常を見つけ、トレースで遅い区間を特定し、ログで原因を深掘りする。Trace IDとSpan IDを使ってサービス間の処理を結び付けることが、分散システムの障害調査に役立つ。</p>
+</section>
+
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -2037,6 +2066,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#distributed-tracing01')showArticle('distributed-tracing01');
 if(location.hash==='#db-connection-pool03')showArticle('db-connection-pool03');
 if(location.hash==='#xss09')showArticle('xss09');
 if(location.hash==='#authorization08')showArticle('authorization08');
