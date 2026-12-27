@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>29 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>30 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-27">2026年12月27日</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全29件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-28">2026年12月28日</option><option value="2026-12-27">2026年12月27日</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全30件のレッスン</div>
+<article class="lesson" data-category="infra" data-date="2026-12-28"><div class="meta"><span class="pill">Kubernetes・ネットワーク</span><span>K8S 02</span><span class="date">2026.12.28</span><span>約15分</span></div><h3>Kubernetes ServiceとDNSとは？ Podが入れ替わっても通信できる仕組み</h3><p>ClusterIP、Service DNS、EndpointSlice、targetPort、Java APIの接続障害を解説します。</p><a class="read" href="#k8s-service-dns02" onclick="showArticle('k8s-service-dns02')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-27"><div class="meta"><span class="pill">監視・ログ</span><span>OBSERVABILITY 01</span><span class="date">2026.12.27</span><span>約15分</span></div><h3>分散トレーシングとは？ 複数のAPIをまたぐ障害調査</h3><p>Trace ID・Span ID、OpenTelemetry、Java・Nginx・Kubernetesをまたぐ遅延の切り分けを学びます。</p><a class="read" href="#distributed-tracing01" onclick="showArticle('distributed-tracing01')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-26"><div class="meta"><span class="pill">データベース・Java</span><span>DATABASE 03</span><span class="date">2026.12.26</span><span>約15分</span></div><h3>DB接続プールとは？ Java APIの接続枯渇と性能調査</h3><p>Connection Poolの仕組み、JDBC・HikariCP・Payara、接続待ち、KubernetesのPod数とDB接続上限、JMeter・Grafanaでの調査を解説します。</p><a class="read" href="#db-connection-pool03" onclick="showArticle('db-connection-pool03')">講座を読む →</a></article>
 <article class="lesson" data-category="security" data-date="2026-12-25"><div class="meta"><span class="pill">Webセキュリティ</span><span>SECURITY 09</span><span class="date">2026.12.25</span><span>約15分</span></div><h3>XSS（クロスサイトスクリプティング）とは？ Vue・Javaで防ぐ出力処理</h3><p>入力値がブラウザでHTMLやJavaScriptとして実行されるXSSを解説。Stored・Reflected・DOM-basedの違い、Vueのv-html、Java側の出力エスケープ、HTMLサニタイズ、CSP、実務での確認方法を学びます。</p><a class="read" href="#xss09" onclick="showArticle('xss09')">講座を読む →</a></article>
@@ -2037,6 +2038,47 @@ java -javaagent:/opt/otel/opentelemetry-javaagent.jar -jar app.jar</div>
 <h3>今日のまとめ</h3><p>メトリクスで異常を見つけ、トレースで遅い区間を特定し、ログで原因を深掘りする。Trace IDとSpan IDを使ってサービス間の処理を結び付けることが、分散システムの障害調査に役立つ。</p>
 </section>
 
+<section id="k8s-service-dns02" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Kubernetes・ネットワーク</span><span>K8S 02</span><span>2026.12.28</span><span>約15分</span></div><h2>Kubernetes ServiceとDNSとは？ Podが入れ替わっても通信できる仕組み</h2>
+<p>Podは再作成されるとIPアドレスが変わることがある。Java APIの接続先にPodのIPを直接設定すると、デプロイ後に通信できなくなる可能性がある。Service（サービス：提供する機能・役務）は、変化するPod群に安定した接続先を提供するKubernetesのリソースだ。</p>
+<h3>1. ServiceとPodの関係</h3><p>例えばNginxからPayaraのAPIへ接続する。Serviceはラベルのselectorで対象Podを選び、通常は準備完了のエンドポイントに通信を振り分ける。Podが増減してもService名を変更する必要はない。</p><div class="code">Nginx → application-api:80 → Service (ClusterIP)
+                              ├→ Pod A:8080
+                              └→ Pod B:8080</div>
+<p>ClusterIP（クラスターIP）は通常クラスタ内部で利用する仮想IPだ。Serviceの実装はkube-proxyやネットワーク基盤に依存し、Service自体が独立したHTTPサーバーとして動くわけではない。</p>
+<h3>2. YAMLの読み方</h3><div class="code">apiVersion: v1
+kind: Service
+metadata:
+  name: application-api
+  namespace: stg1
+spec:
+  type: ClusterIP
+  selector:
+    app: application-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080</div><p>portはService側の受付ポート、targetPortはPod側の宛先ポート。selectorとPodのlabelsが一致し、Javaが8080で待ち受けている必要がある。containerPortを書くだけでアプリが待ち受けるわけではない。</p>
+<h3>3. DNSによる名前解決</h3><p>DNS（Domain Name System、ドメイン・ネーム・システム）は名前からIPなどを調べる仕組み。一般的なクラスタではCoreDNSがService名を解決する。同じnamespaceならapplication-api、別namespaceならapplication-api.stg1、完全修飾名ならapplication-api.stg1.svc.cluster.localを利用できる。cluster.localは一般的な設定例であり変更可能だ。通常のClusterIP ServiceはService IPを返し、headless Serviceは条件に応じてPodのIPを返す。</p>
+<h3>4. Java・Vue・Nginxとの関係</h3><div class="code">HttpClient client = HttpClient.newBuilder()
+    .connectTimeout(Duration.ofSeconds(2))
+    .build();
+HttpRequest request = HttpRequest.newBuilder()
+    .uri(URI.create("http://application-api.stg1/health"))
+    .timeout(Duration.ofSeconds(5))
+    .GET().build();
+HttpResponse&lt;String&gt; response =
+    client.send(request, HttpResponse.BodyHandlers.ofString());</div><p>Java 11以降の例。例外処理は省略した。タイムアウト値は説明用。Vueは利用者のブラウザで動くため、通常はクラスタ内部のService名を解決できない。Vueは公開された同一オリジンの/apiなどを呼び、NginxやIngressが内部Serviceへ転送する。Springでも接続先URLを環境別設定にする。AWS EKSでも基本は同じだが、外部公開はLoadBalancerやIngressなどの構成に依存する。</p>
+<h3>5. EndpointSliceと障害調査</h3><p>EndpointSlice（エンドポイント・スライス）はServiceの接続先IPやポート、準備状態などを管理するリソースだ。Serviceが存在しても、selector不一致やreadiness失敗で利用可能な接続先がない場合がある。</p><div class="code">kubectl -n stg1 get svc application-api
+kubectl -n stg1 get pods -l app=application-api -o wide
+kubectl -n stg1 get endpointslice -l kubernetes.io/service-name=application-api -o yaml
+kubectl -n stg1 exec &lt;caller-pod&gt; -- nslookup application-api.stg1
+kubectl -n stg1 exec &lt;caller-pod&gt; -- curl -v --max-time 5 http://application-api.stg1/health</div><p>nslookupやcurlがコンテナに入っている場合の例。許可された検証環境で実施する。名前解決失敗ならDNS、接続先がないならselectorやreadiness、接続拒否なら待受ポート、タイムアウトならNetworkPolicyや経路・処理遅延を確認する。HTTP 503だけでは原因を断定できないためNginxやJavaのログも確認する。</p>
+<h3>6. セキュリティと運用</h3><p>ClusterIPは外部公開を目的としないが、認証・認可の代わりではない。NetworkPolicy対応のネットワーク基盤で必要な通信だけを許可し、DNSへの通信も考慮する。内部APIにも必要な認証とTLSを適用する。ローリング更新中の既存接続は切断されることがあるため、適切な終了処理と安全な再試行を設計する。</p>
+<h3>今日のまとめ</h3><p>Pod IPを固定の接続先にせずService名を利用する。portとtargetPort、selector、EndpointSlice、DNSを順に確認すると、通信障害を切り分けやすい。</p>
+<p>参考：<a href="https://kubernetes.io/docs/concepts/services-networking/service/">Kubernetes Service</a>・<a href="https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/">DNS for Services and Pods</a></p>
+</section>
+
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -2066,6 +2108,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#k8s-service-dns02')showArticle('k8s-service-dns02');
 if(location.hash==='#distributed-tracing01')showArticle('distributed-tracing01');
 if(location.hash==='#db-connection-pool03')showArticle('db-connection-pool03');
 if(location.hash==='#xss09')showArticle('xss09');
