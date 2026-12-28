@@ -31,13 +31,14 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 <div class="wrap">
 <header><div class="brand">WEB <span>ENGINEER</span> STUDY</div><div class="tag">DAILY LEARNING · 07:00</div></header>
 <section class="hero"><div class="eyebrow">LEARN THE WEB, STEP BY STEP</div><h1>Web Engineerのための<br>実践知識ノート</h1><p>Webの仕組みからインフラ、データベース、クラウドまで。日々の業務とつながる知識を、基礎から少しずつ積み上げていく学習サイトです。</p></section>
-<div class="stats"><div class="stat"><small>公開レッスン</small><strong>30 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
+<div class="stats"><div class="stat"><small>公開レッスン</small><strong>31 <span style="font-size:12px;color:var(--muted)">LESSONS</span></strong></div><div class="stat"><small>更新ペース</small><strong>毎日</strong></div><div class="stat"><small>学習スタイル</small><strong>解説中心</strong></div></div>
 <div id="home" class="layout"><main><div class="section-head"><h2>学習アーカイブ</h2><small>NEWEST FIRST</small></div>
 <div class="search-tools" role="search" aria-label="学習記事の検索と絞り込み">
 <input id="lessonSearch" type="search" placeholder="キーワードで検索（例：CORS、SQL、認証）" aria-label="キーワード検索">
 <select id="categoryFilter" aria-label="カテゴリで絞り込む"><option value="">すべてのカテゴリ</option><option value="web">Web・HTTP</option><option value="security">セキュリティ</option><option value="network">ネットワーク</option><option value="backend">Java・Spring</option><option value="infra">インフラ</option></select>
-<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-28">2026年12月28日</option><option value="2026-12-27">2026年12月27日</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
-</div><div class="result-count" id="resultCount" aria-live="polite">全30件のレッスン</div>
+<select id="dateFilter" aria-label="日付で絞り込む"><option value="">すべての日付</option><option value="2026-12-29">2026年12月29日</option><option value="2026-12-28">2026年12月28日</option><option value="2026-12-27">2026年12月27日</option><option value="2026-12-26">2026年12月26日</option><option value="2026-12-25">2026年12月25日</option><option value="2026-12-24">2026年12月24日</option><option value="2026-12-23">2026年12月23日</option><option value="2026-12-22">2026年12月22日</option><option value="2026-12-19">2026年12月19日</option><option value="2026-12-21">2026年12月21日</option><option value="2026-12-20">2026年12月20日</option><option value="2026-12-18">2026年12月18日</option><option value="2026-12-17">2026年12月17日</option><option value="2026-12-16">2026年12月16日</option><option value="2026-12-15">2026年12月15日</option><option value="2026-12-14">2026年12月14日</option><option value="2026-12-13">2026年12月13日</option><option value="2026-12-12">2026年12月12日</option><option value="2026-12-11">2026年12月11日</option><option value="2026-12-09">2026年12月9日</option><option value="2026-12-08">2026年12月8日</option><option value="2026-12-07">2026年12月7日</option><option value="2026-12-06">2026年12月6日</option><option value="2026-12-05">2026年12月5日</option><option value="2026-12-04">2026年12月4日</option><option value="2026-12-03">2026年12月3日</option><option value="2026-12-02">2026年12月2日</option><option value="2026-12-01">2026年12月1日</option><option value="2026-11-28">2026年11月28日</option></select>
+</div><div class="result-count" id="resultCount" aria-live="polite">全31件のレッスン</div>
+<article class="lesson" data-category="security" data-date="2026-12-29"><div class="meta"><span class="pill">Webセキュリティ・CI/CD</span><span>SECURITY 10</span><span class="date">2026.12.29</span><span>約15分</span></div><h3>依存ライブラリの脆弱性とは？ SCA・SBOMでJavaとVueを守る</h3><p>直接・推移的依存関係、CVE、SCA、SBOM、Maven・npm・Harborのスキャンと安全な更新を学びます。</p><a class="read" href="#dependency-sbom10" onclick="showArticle('dependency-sbom10')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-28"><div class="meta"><span class="pill">Kubernetes・ネットワーク</span><span>K8S 02</span><span class="date">2026.12.28</span><span>約15分</span></div><h3>Kubernetes ServiceとDNSとは？ Podが入れ替わっても通信できる仕組み</h3><p>ClusterIP、Service DNS、EndpointSlice、targetPort、Java APIの接続障害を解説します。</p><a class="read" href="#k8s-service-dns02" onclick="showArticle('k8s-service-dns02')">講座を読む →</a></article>
 <article class="lesson" data-category="infra" data-date="2026-12-27"><div class="meta"><span class="pill">監視・ログ</span><span>OBSERVABILITY 01</span><span class="date">2026.12.27</span><span>約15分</span></div><h3>分散トレーシングとは？ 複数のAPIをまたぐ障害調査</h3><p>Trace ID・Span ID、OpenTelemetry、Java・Nginx・Kubernetesをまたぐ遅延の切り分けを学びます。</p><a class="read" href="#distributed-tracing01" onclick="showArticle('distributed-tracing01')">講座を読む →</a></article>
 <article class="lesson" data-category="backend" data-date="2026-12-26"><div class="meta"><span class="pill">データベース・Java</span><span>DATABASE 03</span><span class="date">2026.12.26</span><span>約15分</span></div><h3>DB接続プールとは？ Java APIの接続枯渇と性能調査</h3><p>Connection Poolの仕組み、JDBC・HikariCP・Payara、接続待ち、KubernetesのPod数とDB接続上限、JMeter・Grafanaでの調査を解説します。</p><a class="read" href="#db-connection-pool03" onclick="showArticle('db-connection-pool03')">講座を読む →</a></article>
@@ -2079,6 +2080,41 @@ kubectl -n stg1 exec &lt;caller-pod&gt; -- curl -v --max-time 5 http://applicati
 <p>参考：<a href="https://kubernetes.io/docs/concepts/services-networking/service/">Kubernetes Service</a>・<a href="https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/">DNS for Services and Pods</a></p>
 </section>
 
+<section id="dependency-sbom10" class="article">
+<a class="back" href="#" onclick="hideArticle()">← アーカイブに戻る</a>
+<div class="meta"><span class="pill">Webセキュリティ・CI/CD</span><span>SECURITY 10</span><span>2026.12.29</span><span>約15分</span></div>
+<h2>依存ライブラリの脆弱性とは？ SCA・SBOMでJavaとVueを守る</h2>
+<p>自分のJavaコードに問題がなくても、利用しているライブラリに脆弱性があればアプリケーションが影響を受ける。例えば外部入力を解析するライブラリの欠陥によって、不正な入力から情報漏えいやサービス停止、条件によっては任意コード実行が発生することがある。</p>
+<h3>1. 直接依存と推移的依存</h3><p>Dependency（ディペンデンシー）は依存関係。直接指定したライブラリだけでなく、そのライブラリが利用する別のライブラリもビルドに含まれることがある。Transitive Dependency（トランジティブ・ディペンデンシー）は推移的依存関係という意味だ。</p>
+<div class="code">申込API
+ └─ ライブラリA（直接依存）
+     └─ ライブラリB（推移的依存）
+         └─ ライブラリC（推移的依存）</div>
+<p>架空の例でCに脆弱性が判明した場合、Aしかpom.xmlに記載していなくても影響を受ける可能性がある。実際に解決されたバージョンと実行環境を確認する。</p>
+<h3>2. CVE・CVSS・SCA・SBOM</h3><p>CVE（Common Vulnerabilities and Exposures、コモン・バルネラビリティーズ・アンド・エクスポージャーズ）は公開された脆弱性を識別する番号体系。CVSS（Common Vulnerability Scoring System、コモン・バルネラビリティ・スコアリング・システム）は深刻度を評価する仕組みだ。SCA（Software Composition Analysis、ソフトウェア・コンポジション・アナリシス）は構成要素を分析する手法。SBOM（Software Bill of Materials、ソフトウェア・ビル・オブ・マテリアルズ）はソフトウェアの部品表だ。SBOMは構成を記録するもので、単独で安全性を保証するものではない。</p>
+<h3>3. Java・Spring・Payaraでの調査</h3><div class="code">mvn dependency:tree
+mvn dependency:tree -Dincludes=org.apache.logging.log4j:log4j-core
+jar tf target/application.war | grep 'WEB-INF/lib/'</div>
+<p>Mavenの依存ツリーで実際に選択されたバージョンと導入経路を調べる。WARの名前は実際の成果物に合わせる。Payaraが提供するライブラリはWARに含まれない場合もあるので、サーバー本体やJDK、コンテナの構成も別途確認する。Spring Bootでは管理されている依存バージョンとの互換性を考え、修正版の親BOMや直接依存の更新を優先して検討する。</p>
+<h3>4. Vue・npmでの調査</h3><div class="code">npm ci
+npm ls --all
+npm audit
+npm audit --omit=dev</div>
+<p>package-lock.jsonを使って再現性のあるインストールを行い、依存関係と既知の脆弱性を調べる。開発用依存もビルド時に実行されるため無視しない。npm audit fix --forceは破壊的変更を伴うことがあるため、変更内容を確認せず実行しない。監査先への情報送信は組織のルールに従う。</p>
+<h3>5. CI/CD・Harbor・Kubernetes</h3><div class="code">GitHub Actions / Jenkins
+  → Maven・npmでビルド
+  → 依存関係スキャン・SBOM生成
+  → Dockerイメージ作成
+  → イメージスキャン
+  → Harborへ登録
+  → ポリシー確認後にKubernetesへデプロイ</div>
+<p>Harborでは対応するスキャナーを設定してイメージの脆弱性を検査できる。Javaの依存だけでなくOSパッケージ、JDK、Nginx、Payaraも対象にする。CycloneDXなどのSBOMをリリースごとに保存し、実際のイメージdigestと対応付ける。AWS ECRでも設定に応じてイメージスキャンを利用できる。新しい脆弱性はリリース後にも判明するため定期的な再評価が必要だ。</p>
+<h3>6. 検知後の対応</h3><p>対象バージョン、実際の配置、脆弱な機能への到達性、外部公開状況、悪用の有無を確認する。CVSSだけで優先順位を決めない。修正版に更新するか不要な依存を削除し、修正できない場合は機能停止や通信制限などの暫定対策を検討する。例外は責任者・期限・根拠を記録する。</p>
+<p>更新後はUT・IT・起動確認・APIの回帰確認を行い、再ビルドした成果物を再スキャンする。Kubernetesで稼働中のPodが新しいイメージdigestに切り替わったことも確認する。スキャン結果がゼロでも未知の脆弱性や検出漏れはあり得る。</p>
+<h3>今日のまとめ</h3><p>直接依存だけでなく推移的依存と実際の実行環境を把握する。SCAで既知の問題を検知し、SBOMで影響範囲を追跡する。修正・再ビルド・再デプロイ・再確認までが脆弱性対応だ。</p>
+<p>参考：<a href="https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html">OWASP Vulnerable Dependency Management</a>・<a href="https://cheatsheetseries.owasp.org/cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.html">OWASP Dependency Graph &amp; SBOM</a></p>
+</section>
+
 <div id="emptyState" class="empty-state">条件に一致する記事がありません。検索語や絞り込み条件を変えてみてください。</div>
 <footer class="footer">WEB ENGINEER STUDY · 基礎から実務につながる知識を毎日少しずつ。</footer>
 </div>
@@ -2108,6 +2144,7 @@ function filterLessons(){
 
 function showArticle(id='day01'){document.getElementById('home').style.display='none';document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
 function hideArticle(){document.querySelectorAll('.article').forEach(el=>el.classList.remove('active'));document.getElementById('home').style.display='grid';window.scrollTo(0,0)}
+if(location.hash==='#dependency-sbom10')showArticle('dependency-sbom10');
 if(location.hash==='#k8s-service-dns02')showArticle('k8s-service-dns02');
 if(location.hash==='#distributed-tracing01')showArticle('distributed-tracing01');
 if(location.hash==='#db-connection-pool03')showArticle('db-connection-pool03');
